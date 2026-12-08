@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="ygd" viewBox="0 0 1152 1222" width="1152" height="1222" role="img" aria-labelledby="t d">
+<title id="t">One call, its log row and its replay</title>
+<desc id="d">A sequence diagram of one agent call, its log row and a replay. The agent host starts the door with an agent id and token; the door checks the registry. After listing tools, the host calls a read tool and the door checks tool, role, purpose and arguments. If refused, it writes a refusal row and returns an error with nothing read. If allowed, it reads at a committed load, hashes the answer and inserts the log row before answering; if that write fails, no answer is sent. Next: a command that replays the call against the same load and compares the answer hash.</desc>
+<style>.ygd{--bg:#eeebe3;--ink:#15140f;--ink2:#5c5a53;--edge:#15140f;--panel:#e5e2db;--acc:#ff5a1f;--accink:#b8390a;--ok:#656e54;--warn:#9e4e2a;--ash:#6e6c64}
+@media (prefers-color-scheme:dark){.ygd:not(.light){--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}}
+.ygd.dark{--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}
+.ygd .bg{fill:var(--bg)}
+.ygd .panel{fill:var(--panel);stroke:var(--edge);stroke-width:1}
+.ygd .plain{fill:var(--bg);stroke:var(--edge);stroke-width:1}
+.ygd .gate{fill:var(--bg);stroke:var(--ink);stroke-width:2}
+.ygd .docbox{fill:none;stroke:var(--edge);stroke-width:1;stroke-dasharray:6 4}
+.ygd .lane{fill:none;stroke:var(--edge);stroke-width:1}
+.ygd .laneband{fill:var(--panel);fill-opacity:.55;stroke:none}
+.ygd .bnd{fill:none;stroke:var(--ash);stroke-width:1.5;stroke-dasharray:12 3 2 3}
+.ygd .life{stroke:var(--ash);stroke-width:1;stroke-dasharray:12 3 2 3;fill:none}
+.ygd .rule{stroke:var(--edge);stroke-width:1;fill:none}
+.ygd .ln{fill:none;stroke:var(--ink);stroke-width:1.5}
+.ygd .ln.des{stroke-dasharray:6 4}
+.ygd .ln.dot{stroke-dasharray:1.5 4}
+.ygd .ln.out{stroke:var(--ink2);stroke-dasharray:12 5}
+.ygd .head{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linejoin:miter;stroke-linecap:square}
+.ygd .head.out{stroke:var(--ink2)}
+.ygd .acc{fill:var(--acc);stroke:none}
+.ygd text{fill:var(--ink);font-family:Archivo, 'Helvetica Neue', Arial, sans-serif}
+.ygd .s14{font-size:14px;font-weight:500}
+.ygd .s13{font-size:13px;font-weight:400}
+.ygd .s12{font-size:12px;font-weight:400;fill:var(--ink2)}
+.ygd .s12i{font-size:12px;font-weight:400}
+.ygd .m12{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;fill:var(--ink2)}
+.ygd .m12i{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+.ygd .halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.ygd .acct{fill:var(--accink)}
+</style>
+<rect class="bg" x="0" y="0" width="1152" height="1222"/>
+<path class="rule" d="M0,0.5 L1152,0.5 M0,32.5 L1152,32.5"/>
+<text class="m12i" x="24" y="21">FIG-04 · One call, its log row and its replay</text>
+<text class="m12" x="1128" y="21" text-anchor="end">v1 · 2026-12-02</text>
+<text class="m12i" x="24" y="52">SEQUENCE · SOLID LINES TESTED ON INVENTED COMPANY DATA · DASHED LINES: NEXT</text>
+<g class="node" data-node="0"><rect class="plain" x="32" y="68" width="136" height="52"/><text class="s14" x="42" y="90">Your agent</text><text class="s14" x="42" y="108">host</text></g>
+<g class="node" data-node="1"><rect class="plain" x="262" y="68" width="136" height="52"/><text class="s14" x="272" y="90">Read-only door</text></g>
+<g class="node" data-node="2"><rect class="plain" x="472" y="68" width="136" height="52"/><text class="s14" x="482" y="90">Agent registry</text><text class="s14" x="482" y="108">files</text></g>
+<g class="node" data-node="3"><rect class="plain" x="662" y="68" width="136" height="52"/><text class="s14" x="672" y="90">History store</text></g>
+<g class="node" data-node="4"><rect class="plain" x="842" y="68" width="136" height="52"/><text class="s14" x="852" y="90">Call log</text></g>
+<g class="node" data-node="5"><rect class="plain" x="992" y="68" width="136" height="52"/><text class="s14" x="1002" y="90">Auditor</text></g>
+<path class="life" d="M100,120 L100,1124"/>
+<path class="life" d="M330,120 L330,1124"/>
+<path class="life" d="M540,120 L540,1124"/>
+<path class="life" d="M730,120 L730,1124"/>
+<path class="life" d="M910,120 L910,1124"/>
+<path class="life" d="M1060,120 L1060,1124"/>
+<path class="ln" d="M100,160 L330,160"/>
+<path class="head" d="M322,152 L330,160 L322,168"/>
+<text class="s12i halo" x="215" y="152" text-anchor="middle">start with agent id and token</text>
+<path class="ln" d="M330,210 L540,210"/>
+<path class="head" d="M532,202 L540,210 L532,218"/>
+<text class="s12i halo" x="435" y="186" text-anchor="middle">check token hash and</text>
+<text class="s12i halo" x="435" y="202" text-anchor="middle">registry entry</text>
+<path class="ln" d="M330,244 L364,244 L364,264 L330,264"/>
+<path class="head" d="M338,256 L330,264 L338,272"/>
+<text class="s12i halo" x="376" y="258">confirm the read-only login</text>
+<path class="ln" d="M330,292 L100,292"/>
+<path class="head" d="M108,284 L100,292 L108,300"/>
+<text class="s12i halo" x="215" y="284" text-anchor="middle">accept the start, or refuse it</text>
+<path class="ln" d="M100,326 L330,326"/>
+<path class="head" d="M322,318 L330,326 L322,334"/>
+<text class="s12i halo" x="215" y="318" text-anchor="middle">list tools</text>
+<path class="ln" d="M330,376 L100,376"/>
+<path class="head" d="M108,368 L100,376 L108,384"/>
+<text class="s12i halo" x="215" y="352" text-anchor="middle">tools for this role, narrowed</text>
+<text class="s12i halo" x="215" y="368" text-anchor="middle">by purpose</text>
+<path class="ln" d="M100,410 L330,410"/>
+<path class="head" d="M322,402 L330,410 L322,418"/>
+<text class="s12i halo" x="215" y="402" text-anchor="middle">call a read tool with arguments</text>
+<path class="ln" d="M330,460 L540,460"/>
+<path class="head" d="M532,452 L540,460 L532,468"/>
+<text class="s12i halo" x="435" y="436" text-anchor="middle">check tool, role, purpose,</text>
+<text class="s12i halo" x="435" y="452" text-anchor="middle">argument schema</text>
+<path class="ln" d="M330,534 L910,534"/>
+<path class="head" d="M902,526 L910,534 L902,542"/>
+<text class="s12i halo" x="620" y="526" text-anchor="middle">refusal row</text>
+<path class="ln" d="M330,568 L100,568"/>
+<path class="head" d="M108,560 L100,568 L108,576"/>
+<text class="s12i halo" x="215" y="560" text-anchor="middle">error code, nothing read</text>
+<path class="rule" d="M40,588 L1112,588" stroke-dasharray="6 4"/>
+<text class="m12 halo" x="1104" y="583" text-anchor="end">allowed</text>
+<path class="ln" d="M330,626 L730,626"/>
+<path class="head" d="M722,618 L730,626 L722,634"/>
+<text class="s12i halo" x="530" y="618" text-anchor="middle">read at a committed load</text>
+<path class="ln" d="M730,660 L330,660"/>
+<path class="head" d="M338,652 L330,660 L338,668"/>
+<text class="s12i halo" x="530" y="652" text-anchor="middle">rows and load id</text>
+<path class="ln" d="M330,694 L364,694 L364,714 L330,714"/>
+<path class="head" d="M338,706 L330,714 L338,722"/>
+<text class="s12i halo" x="376" y="708">build the canonical answer, hash it</text>
+<path class="ln" d="M330,742 L910,742"/>
+<path class="head" d="M902,734 L910,742 L902,750"/>
+<text class="s12i halo" x="620" y="734" text-anchor="middle">insert row with the answer hash</text>
+<circle class="acc" cx="330" cy="742" r="6"/>
+<rect class="lane" x="40" y="468" width="1072" height="290"/>
+<rect class="plain" x="40" y="468" width="116.96" height="20"/>
+<text class="m12i" x="47" y="482">ALT · refused</text>
+<path class="ln" d="M330,830 L100,830"/>
+<path class="head" d="M108,822 L100,830 L108,838"/>
+<text class="s12i halo" x="215" y="822" text-anchor="middle">no answer: the door stops</text>
+<path class="rule" d="M40,850 L1112,850" stroke-dasharray="6 4"/>
+<text class="m12 halo" x="1104" y="845" text-anchor="end">log row written</text>
+<path class="ln" d="M330,904 L100,904"/>
+<path class="head" d="M108,896 L100,904 L108,912"/>
+<text class="s12i halo" x="215" y="880" text-anchor="middle">answer with load id and</text>
+<text class="s12i halo" x="215" y="896" text-anchor="middle">coverage</text>
+<rect class="lane" x="40" y="782" width="1072" height="142"/>
+<rect class="plain" x="40" y="782" width="180.32" height="20"/>
+<text class="m12i" x="47" y="796">ALT · log write fails</text>
+<path class="rule" d="M24,952 L1128,952"/>
+<text class="m12" x="24" y="970">Replay and audit</text>
+<path class="ln" d="M1060,998 L910,998"/>
+<path class="head" d="M918,990 L910,998 L918,1006"/>
+<text class="s12i halo" x="985" y="990" text-anchor="middle">read the logged row</text>
+<path class="ln des" d="M1060,1032 L330,1032"/>
+<path class="head" d="M338,1024 L330,1032 L338,1040"/>
+<text class="s12i halo" x="695" y="1024" text-anchor="middle">Next: replay with the same arguments and load id</text>
+<path class="ln des" d="M330,1066 L730,1066"/>
+<path class="head" d="M722,1058 L730,1066 L722,1074"/>
+<text class="s12i halo" x="530" y="1058" text-anchor="middle">Next: read at the same load</text>
+<path class="ln des" d="M330,1100 L1060,1100"/>
+<path class="head" d="M1052,1092 L1060,1100 L1052,1108"/>
+<text class="s12i halo" x="695" y="1092" text-anchor="middle">Next: answer hash matches, or differs</text>
+<path class="rule" d="M24,1144 L1128,1144"/>
+<path class="ln" d="M24,1158 L60,1158"/>
+<text class="s12i" x="68" y="1162">Tested on invented company data</text>
+<path class="ln des" d="M309.9,1158 L345.9,1158"/>
+<text class="s12i" x="353.9" y="1162">Next: planned, not yet built</text>
+<text class="s12i" x="575.1" y="1162">Orange dot: the log row, written before the answer leaves</text>
+<text class="s12" x="1128" y="1204" text-anchor="end">Labels as of 2 December 2026.</text>
+</svg>

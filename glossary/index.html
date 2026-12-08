@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Glossary · Ygdra</title>
 <meta name="description" content="The terms we use, one definition each: context sovereignty, the competitive advantage levels of AI, compounding context, tacit knowledge, the record, one door.">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://ygdra.ai/glossary/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ygdra">
@@ -25,26 +25,28 @@
 <meta name="twitter:image:alt" content="Context sovereignty. Your understanding stays yours. The Ygdra device: a gold tree drawn as an engineering ground section, reaching down to three water shafts.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon-180.png">
 <link rel="preload" href="/fonts/Archivo-400-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/InstrumentSerif-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/site-v13.css">
+<link rel="stylesheet" href="/css/site-v20.css">
 </head>
 <body>
+
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head"><div class="wrap">
-  <a class="brand" href="/"><picture><source srcset="/img/ygdra-lockup-horizontal-one-colour-birch.svg" media="(prefers-color-scheme: dark)"><img src="/img/ygdra-lockup-horizontal-one-colour-tar.svg" alt="Ygdra, home" width="120" height="40"></picture></a>
+  <a class="brand" href="/"><picture><img src="/img/ygdra-lockup-horizontal-one-colour-birch.svg" alt="Ygdra, home" width="168" height="56"></picture></a>
+  <a class="lang-link" href="/fi/" lang="fi" hreflang="fi">Suomeksi</a>
   <nav class="nav" aria-label="Main"><ul>
-    <li><a href="/context-sovereignty/">Context sovereignty</a></li>
-    <li><a href="/levels/">Levels</a></li>
-    <li><a href="/notes/">Notes</a></li>
+    <li><a href="/how-it-works/">How it works</a></li>
+    <li><a href="/papers/">Papers</a></li>
+    <li><a href="/licensing/">Licensing</a></li>
     <li><a href="/about/">About</a></li>
-    <li class="lang"><a href="/fi/" lang="fi" hreflang="fi">Suomeksi</a></li>
   </ul></nav>
 </div></header>
 
 <main id="main" class="doc"><div class="wrap">
   <header class="doc-head">
-    <p class="tb"><span>YGD · GLOSSARY-00</span><span class="tb-title" aria-hidden="true">Glossary</span><span>Web v1.3</span><span>2026-11-03</span></p>
+    <p class="tb"><span>YGD · GLOSSARY-00</span><span class="tb-title" aria-hidden="true">Glossary</span><span>Web v2.0</span><span>2026-12-08</span></p>
     <h1 class="doc-title">Glossary</h1>
     <p class="standfirst">One definition per term, so that every text uses them the same way. Terms marked “own term” are ones we define and intend to be known for.</p>
   </header>
@@ -71,7 +73,7 @@
         <span class="no">G-03</span>
         <div><h2 class="term">Compounding context</h2><span class="tag">Own term</span></div>
         <div class="def">
-          <p>A company’s written-down understanding grows fuller with every piece of work that adds to it, and each later piece of work starts from everything the earlier ones left. It is why the record is worth more each year while the agents that use it stay replaceable.</p>
+          <p>A company’s written-down understanding grows fuller with every piece of work that adds to it, and each later piece of work starts from everything the earlier ones left. The idea is that the record grows worth more with use while the agents that use it stay replaceable.</p>
         </div>
       </li>
       <li id="tacit-knowledge">
@@ -85,14 +87,70 @@
         <span class="no">G-05</span>
         <div><h2 class="term">The record</h2><span class="tag">Own term</span></div>
         <div class="def">
-          <p>A company’s written-down understanding of its products and its work: structures, variants, rules, decisions, and the reasons and evidence behind them. It is owned by the company, held where the company decides, in open formats any person and any model can read, beside its PLM, ERP and ECAD systems and not inside them. Switch off every agent and every app, and the record stays.</p>
+          <p>A company’s written-down understanding of its products and its work: structures, variants, rules, decisions, and the reasons and evidence behind them. It is owned by the company, held where the company decides, in open formats any person and any model can read, beside its PLM, ERP and ECAD systems and not inside them. Designed so that, with every agent and every app switched off, the record stays.</p>
         </div>
       </li>
       <li id="one-door">
         <span class="no">G-06</span>
         <div><h2 class="term">One door</h2><span class="tag">Own term</span></div>
         <div class="def">
-          <p>The single, controlled way AI agents reach the record. A door built this way registers every agent before first use, makes every answer carry its evidence, and leaves a person answering for every release. It can be a Model Context Protocol server: MCP connects models to tools and data, and says nothing about who owns what is behind the door.</p>
+          <p>The single, controlled way AI agents reach the record. A door designed this way registers every agent before first use, makes every answer carry its evidence, and leaves a person answering for every release. It can be a Model Context Protocol server: MCP connects models to tools and data, and says nothing about who owns what is behind the door.</p>
+        </div>
+      </li>
+      <li id="ygdra-core">
+        <span class="no">G-07</span>
+        <div><h2 class="term">Ygdra Core</h2></div>
+        <div class="def">
+          <p>A verified record of a company’s engineering and business data, with its history, and one read-only door that programs and AI agents read it through, under a data contract. It holds no model and builds no agent.</p>
+        </div>
+      </li>
+      <li id="customer-installation">
+        <span class="no">G-08</span>
+        <div><h2 class="term">Customer installation</h2></div>
+        <div class="def">
+          <p>One deployment of Ygdra Core for one customer: in the customer’s cloud account, hosted by Ygdra, or on one machine for a demonstration. Nothing is shared between customers.</p>
+        </div>
+      </li>
+      <li id="data-contract">
+        <span class="no">G-09</span>
+        <div><h2 class="term">Data contract</h2></div>
+        <div class="def">
+          <p>A versioned, hashed list of the objects, views, purposes and consumers that an installation serves. The read API and the agent tools are generated from it.</p>
+        </div>
+      </li>
+      <li id="evidence-label">
+        <span class="no">G-10</span>
+        <div><h2 class="term">Evidence label</h2></div>
+        <div class="def">
+          <p>The small label on a claim: Planned, Demonstrated, and later Tested, Pilot and In use. A claim moves up only when its record exists. <a href="/how-it-works/#ladder">The ladder</a>.</p>
+        </div>
+      </li>
+      <li id="capture-set">
+        <span class="no">G-11</span>
+        <div><h2 class="term">Capture set</h2></div>
+        <div class="def">
+          <p>A bundle of source data delivered to the loader, with a manifest that lists every file and its checksum. The loader refuses a set on any mismatch.</p>
+        </div>
+      </li>
+      <li id="as-of-read">
+        <span class="no">G-12</span>
+        <div><h2 class="term">As-of read</h2></div>
+        <div class="def">
+          <p>A read that names one committed data load, so the answer about that load never changes. The same call on the same load returns the same answer hash.</p>
+        </div>
+      </li>
+      <li id="mcp">
+        <span class="no">G-13</span>
+        <div><h2 class="term">Model Context Protocol (MCP)</h2></div>
+        <div class="def">
+          <p>An open standard for connecting AI models to tools and data. Agents reach Ygdra Core through an MCP server, the read-only door. MCP says nothing about who owns the data behind it.</p>
+        </div>
+      </li>
+      <li id="call-log">
+        <span class="no">G-14</span>
+        <div><h2 class="term">Call log</h2></div>
+        <div class="def">
+          <p>The record of every answer and refusal at the door: one row per call, written before the answer is sent, insert-only. A row holds the caller, the tool, the arguments, the outcome and a hash of the answer.</p>
         </div>
       </li>
     </ol>
@@ -101,12 +159,8 @@
 <div class="ground" aria-hidden="true"></div>
 
 <footer class="site-foot"><div class="wrap">
-  <span><a href="mailto:hello@ygdra.ai">hello@ygdra.ai</a></span>
-  <span><a href="https://www.linkedin.com/company/ygdra-ai/">LinkedIn</a></span>
-  <span><a href="/glossary/" aria-current="page" class="acc-mark">Glossary</a></span>
-  <span><a href="/questions/">Questions</a></span>
-  <span>This site sets no cookies and runs no analytics.</span>
-  <span>© 2026 Ygdra</span>
+  <div class="foot-grid"><div><h2>The product</h2><ul><li><a href="/how-it-works/">How it works</a></li><li><a href="/questions/">Questions</a></li><li><a href="/licensing/">Licensing</a></li></ul></div><div><h2>Papers</h2><ul><li><a href="/papers/">All papers</a></li><li><a href="/papers/records-that-outlast-the-tools/">Records that outlast the tools</a></li><li><a href="/papers/operating-model/">The operating model in brief</a></li><li><a href="/notes/">Notes</a></li></ul></div><div><h2>Ideas</h2><ul><li><a href="/context-sovereignty/">Context sovereignty</a></li><li><a href="/levels/">Levels of AI</a></li><li><a href="/glossary/" aria-current="page" class="acc-mark">Glossary</a></li></ul></div><div><h2>Company</h2><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul></div></div>
+  <div class="fine"><a href="mailto:hello@ygdra.ai">hello@ygdra.ai</a><a href="https://www.linkedin.com/company/ygdra-ai/">LinkedIn</a><span>This site sets no cookies and runs no analytics.</span><span>© 2026 Ygdra</span></div>
 </div></footer>
 </body>
 </html>

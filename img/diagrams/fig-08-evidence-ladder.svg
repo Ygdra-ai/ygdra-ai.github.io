@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="ygd" viewBox="0 0 1152 834" width="1152" height="834" role="img" aria-labelledby="t d">
+<title id="t">The evidence ladder</title>
+<desc id="d">A five-rung evidence ladder showing how far each claim is backed. Rung 1, Planned: 'Designed to' or 'Next', true once a specification, card or build-list row exists. Rung 2, Demonstrated: 'Tested on invented company data', true once a named test or dated demo record exists. This site uses rungs 1 and 2. Rung 3, Tested, needs a logged test run with model, date and counts. Rungs 4, running at a manufacturer, and 5, running at customer installations, need customer gate records. A claim moves up only when its evidence record exists.</desc>
+<style>.ygd{--bg:#eeebe3;--ink:#15140f;--ink2:#5c5a53;--edge:#15140f;--panel:#e5e2db;--acc:#ff5a1f;--accink:#b8390a;--ok:#656e54;--warn:#9e4e2a;--ash:#6e6c64}
+@media (prefers-color-scheme:dark){.ygd:not(.light){--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}}
+.ygd.dark{--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}
+.ygd .bg{fill:var(--bg)}
+.ygd .panel{fill:var(--panel);stroke:var(--edge);stroke-width:1}
+.ygd .plain{fill:var(--bg);stroke:var(--edge);stroke-width:1}
+.ygd .gate{fill:var(--bg);stroke:var(--ink);stroke-width:2}
+.ygd .docbox{fill:none;stroke:var(--edge);stroke-width:1;stroke-dasharray:6 4}
+.ygd .lane{fill:none;stroke:var(--edge);stroke-width:1}
+.ygd .laneband{fill:var(--panel);fill-opacity:.55;stroke:none}
+.ygd .bnd{fill:none;stroke:var(--ash);stroke-width:1.5;stroke-dasharray:12 3 2 3}
+.ygd .life{stroke:var(--ash);stroke-width:1;stroke-dasharray:12 3 2 3;fill:none}
+.ygd .rule{stroke:var(--edge);stroke-width:1;fill:none}
+.ygd .ln{fill:none;stroke:var(--ink);stroke-width:1.5}
+.ygd .ln.des{stroke-dasharray:6 4}
+.ygd .ln.dot{stroke-dasharray:1.5 4}
+.ygd .ln.out{stroke:var(--ink2);stroke-dasharray:12 5}
+.ygd .head{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linejoin:miter;stroke-linecap:square}
+.ygd .head.out{stroke:var(--ink2)}
+.ygd .acc{fill:var(--acc);stroke:none}
+.ygd text{fill:var(--ink);font-family:Archivo, 'Helvetica Neue', Arial, sans-serif}
+.ygd .s14{font-size:14px;font-weight:500}
+.ygd .s13{font-size:13px;font-weight:400}
+.ygd .s12{font-size:12px;font-weight:400;fill:var(--ink2)}
+.ygd .s12i{font-size:12px;font-weight:400}
+.ygd .m12{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;fill:var(--ink2)}
+.ygd .m12i{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+.ygd .halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.ygd .acct{fill:var(--accink)}
+</style>
+<rect class="bg" x="0" y="0" width="1152" height="834"/>
+<path class="rule" d="M0,0.5 L1152,0.5 M0,32.5 L1152,32.5"/>
+<text class="m12i" x="24" y="21">FIG-08 · The evidence ladder</text>
+<text class="m12" x="1128" y="21" text-anchor="end">v1 · 2026-12-02</text>
+<text class="m12i" x="24" y="52">HOW EVERY CLAIM IN THESE DIAGRAMS IS LABELLED</text>
+<g class="node" data-node="0"><rect class="panel" x="24" y="584" width="368" height="108"/><text class="m12" x="34" y="602">Rung 1 · in use on this site</text><text class="s14" x="34" y="620">Planned</text><text class="s12" x="34" y="640">Label: “Designed to …” or “Next: …”</text><text class="s12" x="34" y="656">Becomes true when a specification, card or</text><text class="s12" x="34" y="672">build-list row exists.</text></g>
+<g class="node" data-node="1"><rect class="panel" x="200" y="456" width="368" height="108"/><text class="m12" x="210" y="474">Rung 2 · in use on this site</text><text class="s14" x="210" y="492">Demonstrated</text><text class="s12" x="210" y="512">Label: “Tested on invented company data: the test”</text><text class="s12" x="210" y="528">Becomes true when a named acceptance test or a</text><text class="s12" x="210" y="544">dated demo record exists.</text></g>
+<g class="node" data-node="2"><rect class="docbox" x="376" y="328" width="368" height="116"/><text class="m12" x="386" y="346">Rung 3 · label shown with its record</text><text class="s14" x="386" y="364">Tested</text><text class="s12" x="386" y="384">Label: “Tested against attacking agents built on a</text><text class="s12" x="386" y="400">named model (date): N of N attempts refused”</text><text class="s12" x="386" y="416">Becomes true when a test run is logged with model,</text><text class="s12" x="386" y="432">date and counts.</text></g>
+<g class="node" data-node="3"><rect class="docbox" x="552" y="200" width="368" height="108"/><text class="m12" x="562" y="218">Rung 4 · label shown with its record</text><text class="s14" x="562" y="236">Running at a manufacturer</text><text class="s12" x="562" y="256">Label: “Running at a sector manufacturer”</text><text class="s12" x="562" y="272">Becomes true when a customer gate record exists.</text></g>
+<g class="node" data-node="4"><rect class="docbox" x="728" y="72" width="368" height="108"/><text class="m12" x="738" y="90">Rung 5 · label shown with its record</text><text class="s14" x="738" y="108">Running at customer installations</text><text class="s12" x="738" y="128">Label: “Running at N customer installations”</text><text class="s12" x="738" y="144">Becomes true when a customer gate record exists</text><text class="s12" x="738" y="160">for each installation.</text></g>
+<circle class="acc" cx="568" cy="456" r="6"/>
+<path class="ln" d="M354,584 L354,564"/>
+<path class="head" d="M346,572 L354,564 L362,572"/>
+<path class="ln" d="M530,456 L530,444"/>
+<path class="head" d="M522,452 L530,444 L538,452"/>
+<path class="ln" d="M706,328 L706,308"/>
+<path class="head" d="M698,316 L706,308 L714,316"/>
+<path class="ln" d="M882,200 L882,180"/>
+<path class="head" d="M874,188 L882,180 L890,188"/>
+<text class="s12i" x="24" y="726">A claim moves up one rung only when its evidence record exists. It never moves up by rewording.</text>
+<path class="rule" d="M24,756 L1128,756"/>
+<rect class="docbox" x="24" y="763" width="36" height="14"/>
+<text class="s12i" x="68" y="774">A label that appears only with its evidence record</text>
+<text class="s12i" x="441" y="774">Orange dot: the highest rung this site uses</text>
+<text class="s12" x="1128" y="816" text-anchor="end">Labels as of 2 December 2026.</text>
+</svg>

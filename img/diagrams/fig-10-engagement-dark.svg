@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="ygd dark" viewBox="0 0 1152 1018" width="1152" height="1018" role="img" aria-labelledby="t d">
+<title id="t">A first engagement, from entry gates to day 30 after exit</title>
+<desc id="d">A swimlane diagram, labelled Planned, of a first engagement from entry gates to day 30 after exit. The delivery lead checks eight gates: one source, one owner, read-only access, no person-level data, one question, a trusted check, a sponsor, a fit with the scope. The sponsor signs a charter naming success, the decision rule, the exit and data after a stop. The platform engineer installs and connects one source view and sign-in. Tests run refusal cases and agreed questions on a sealed hold-out set. The sponsor decides: go, extend once, or stop. A dry-run drill comes midway, a final drill at exit, and a check at day 30.</desc>
+<style>.ygd{--bg:#eeebe3;--ink:#15140f;--ink2:#5c5a53;--edge:#15140f;--panel:#e5e2db;--acc:#ff5a1f;--accink:#b8390a;--ok:#656e54;--warn:#9e4e2a;--ash:#6e6c64}
+@media (prefers-color-scheme:dark){.ygd:not(.light){--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}}
+.ygd.dark{--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}
+.ygd .bg{fill:var(--bg)}
+.ygd .panel{fill:var(--panel);stroke:var(--edge);stroke-width:1}
+.ygd .plain{fill:var(--bg);stroke:var(--edge);stroke-width:1}
+.ygd .gate{fill:var(--bg);stroke:var(--ink);stroke-width:2}
+.ygd .docbox{fill:none;stroke:var(--edge);stroke-width:1;stroke-dasharray:6 4}
+.ygd .lane{fill:none;stroke:var(--edge);stroke-width:1}
+.ygd .laneband{fill:var(--panel);fill-opacity:.55;stroke:none}
+.ygd .bnd{fill:none;stroke:var(--ash);stroke-width:1.5;stroke-dasharray:12 3 2 3}
+.ygd .life{stroke:var(--ash);stroke-width:1;stroke-dasharray:12 3 2 3;fill:none}
+.ygd .rule{stroke:var(--edge);stroke-width:1;fill:none}
+.ygd .ln{fill:none;stroke:var(--ink);stroke-width:1.5}
+.ygd .ln.des{stroke-dasharray:6 4}
+.ygd .ln.dot{stroke-dasharray:1.5 4}
+.ygd .ln.out{stroke:var(--ink2);stroke-dasharray:12 5}
+.ygd .head{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linejoin:miter;stroke-linecap:square}
+.ygd .head.out{stroke:var(--ink2)}
+.ygd .acc{fill:var(--acc);stroke:none}
+.ygd text{fill:var(--ink);font-family:Archivo, 'Helvetica Neue', Arial, sans-serif}
+.ygd .s14{font-size:14px;font-weight:500}
+.ygd .s13{font-size:13px;font-weight:400}
+.ygd .s12{font-size:12px;font-weight:400;fill:var(--ink2)}
+.ygd .s12i{font-size:12px;font-weight:400}
+.ygd .m12{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;fill:var(--ink2)}
+.ygd .m12i{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+.ygd .halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.ygd .acct{fill:var(--accink)}
+</style>
+<rect class="bg" x="0" y="0" width="1152" height="1018"/>
+<path class="rule" d="M0,0.5 L1152,0.5 M0,32.5 L1152,32.5"/>
+<text class="m12i" x="24" y="21">FIG-10 · A first engagement, from entry gates to day 30 after exit</text>
+<text class="m12" x="1128" y="21" text-anchor="end">v1 · 2026-12-02</text>
+<text class="m12i" x="24" y="52">DESIGNED · THE EXIT IS REHEARSED BEFORE IT IS NEEDED</text>
+<rect class="laneband" x="24" y="72" width="1104" height="150"/>
+<rect class="lane" x="24" y="72" width="1104" height="150"/>
+<text class="m12" x="34" y="94">Sponsor</text>
+<rect class="lane" x="24" y="222" width="1104" height="150"/>
+<text class="m12" x="34" y="244">Delivery lead</text>
+<text class="m12" x="34" y="260">and consultant</text>
+<rect class="laneband" x="24" y="372" width="1104" height="150"/>
+<rect class="lane" x="24" y="372" width="1104" height="150"/>
+<text class="m12" x="34" y="394">Platform</text>
+<text class="m12" x="34" y="410">engineer</text>
+<rect class="lane" x="24" y="522" width="1104" height="150"/>
+<text class="m12" x="34" y="544">Security lead</text>
+<text class="m12" x="34" y="560">and data owner</text>
+<rect class="laneband" x="24" y="672" width="1104" height="150"/>
+<rect class="lane" x="24" y="672" width="1104" height="150"/>
+<text class="m12" x="34" y="694">Exit drill, in</text>
+<text class="m12" x="34" y="710">parallel</text>
+<path class="rule" d="M172,72 L172,822"/>
+<g class="node" data-node="0"><rect class="gate" x="184" y="230" width="136" height="134"/><text class="m12" x="194" y="248">Gate</text><text class="s14" x="194" y="266">Eight entry</text><text class="s14" x="194" y="284">gates</text><text class="s12" x="194" y="304">All eight hold</text><text class="s12" x="194" y="320">before a</text><text class="s12" x="194" y="336">charter. See the</text><text class="s12" x="194" y="352">list below.</text></g>
+<g class="node" data-node="1"><rect class="panel" x="344" y="96" width="136" height="102"/><text class="s14" x="354" y="118">Charter signed</text><text class="s12" x="354" y="138">Success,</text><text class="s12" x="354" y="154">decision rule,</text><text class="s12" x="354" y="170">exit, data after</text><text class="s12" x="354" y="186">a stop</text></g>
+<g class="node" data-node="2"><rect class="panel" x="504" y="395" width="136" height="104"/><text class="s14" x="514" y="417">Environment</text><text class="s14" x="514" y="435">ready</text><text class="s12" x="514" y="455">Install, connect</text><text class="s12" x="514" y="471">one source view,</text><text class="s12" x="514" y="487">connect sign-in</text></g>
+<g class="node" data-node="3"><rect class="panel" x="664" y="546" width="136" height="102"/><text class="s14" x="674" y="568">Tests run</text><text class="s12" x="674" y="588">Refusal tests;</text><text class="s12" x="674" y="604">agreed questions</text><text class="s12" x="674" y="620">on a sealed</text><text class="s12" x="674" y="636">hold-out set</text></g>
+<g class="node" data-node="4"><rect class="gate" x="824" y="105" width="136" height="84"/><text class="m12" x="834" y="123">Person decides</text><text class="s14" x="834" y="141">Readout</text><text class="s12" x="834" y="161">Go, extend once,</text><text class="s12" x="834" y="177">or stop</text></g>
+<circle class="acc" cx="960" cy="105" r="6"/>
+<g class="node" data-node="5"><rect class="panel" x="504" y="696" width="136" height="102"/><text class="s14" x="514" y="718">Drill: dry run</text><text class="s12" x="514" y="738">Midway: revoke</text><text class="s12" x="514" y="754">keys, lapse</text><text class="s12" x="514" y="770">grants, export,</text><text class="s12" x="514" y="786">delete copies</text></g>
+<g class="node" data-node="6"><rect class="panel" x="824" y="712" width="136" height="70"/><text class="s14" x="834" y="734">Drill: final</text><text class="s12" x="834" y="754">At exit, with</text><text class="s12" x="834" y="770">everyone</text></g>
+<g class="node" data-node="7"><rect class="panel" x="984" y="562" width="136" height="70"/><text class="s14" x="994" y="584">Day-30 check</text><text class="s12" x="994" y="604">No supplier</text><text class="s12" x="994" y="620">access remains</text></g>
+<path class="ln des" d="M320,297 L412,297 L412,198"/>
+<path class="head" d="M404,206 L412,198 L420,206"/>
+<path class="ln des" d="M480,147 L572,147 L572,395"/>
+<path class="head" d="M564,387 L572,395 L580,387"/>
+<path class="ln des" d="M640,447 L732,447 L732,546"/>
+<path class="head" d="M724,538 L732,546 L740,538"/>
+<path class="ln des" d="M800,597 L864,597 L864,189"/>
+<path class="head" d="M856,197 L864,189 L872,197"/>
+<path class="ln des" d="M572,499 L572,696"/>
+<path class="head" d="M564,688 L572,696 L580,688"/>
+<text class="s12i halo" x="580" y="569">midway</text>
+<path class="ln des" d="M640,747 L824,747"/>
+<path class="head" d="M816,739 L824,747 L816,755"/>
+<path class="ln des" d="M924,189 L924,712"/>
+<path class="head" d="M916,704 L924,712 L932,704"/>
+<path class="ln des" d="M960,747 L1052,747 L1052,632"/>
+<path class="head" d="M1044,640 L1052,632 L1060,640"/>
+<text class="m12i" x="24" y="850">The eight entry gates</text>
+<g class="co"><rect class="plain" x="24" y="874" width="20" height="20"/><text class="m12i" x="34" y="888" text-anchor="middle">1</text></g>
+<text class="s12i" x="52" y="888">One source.</text>
+<g class="co"><rect class="plain" x="24" y="900" width="20" height="20"/><text class="m12i" x="34" y="914" text-anchor="middle">2</text></g>
+<text class="s12i" x="52" y="914">One owner.</text>
+<g class="co"><rect class="plain" x="300" y="874" width="20" height="20"/><text class="m12i" x="310" y="888" text-anchor="middle">3</text></g>
+<text class="s12i" x="328" y="888">Read-only access.</text>
+<g class="co"><rect class="plain" x="300" y="900" width="20" height="20"/><text class="m12i" x="310" y="914" text-anchor="middle">4</text></g>
+<text class="s12i" x="328" y="914">No person-level data.</text>
+<g class="co"><rect class="plain" x="576" y="874" width="20" height="20"/><text class="m12i" x="586" y="888" text-anchor="middle">5</text></g>
+<text class="s12i" x="604" y="888">One question.</text>
+<g class="co"><rect class="plain" x="576" y="900" width="20" height="20"/><text class="m12i" x="586" y="914" text-anchor="middle">6</text></g>
+<text class="s12i" x="604" y="914">A trusted check.</text>
+<g class="co"><rect class="plain" x="852" y="874" width="20" height="20"/><text class="m12i" x="862" y="888" text-anchor="middle">7</text></g>
+<text class="s12i" x="880" y="888">A sponsor.</text>
+<g class="co"><rect class="plain" x="852" y="900" width="20" height="20"/><text class="m12i" x="862" y="914" text-anchor="middle">8</text></g>
+<text class="s12i" x="880" y="914">It fits the scope.</text>
+<path class="rule" d="M24,940 L1128,940"/>
+<path class="ln des" d="M24,954 L60,954"/>
+<text class="s12i" x="68" y="958">Planned</text>
+<rect class="gate" x="144.3" y="947" width="36" height="14"/>
+<text class="s12i" x="188.3" y="958">A person decides</text>
+<text class="s12i" x="326.7" y="958">Orange dot: the readout, go, extend once, or stop</text>
+<text class="s12" x="1128" y="1000" text-anchor="end">Labels as of 2 December 2026.</text>
+</svg>

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Context sovereignty · Ygdra</title>
 <meta name="description" content="Context sovereignty means a company owns the understanding its AI agents work from. Models and agents can be replaced. The understanding stays.">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://ygdra.ai/context-sovereignty/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Ygdra">
@@ -25,26 +25,28 @@
 <meta name="twitter:image:alt" content="Context sovereignty. Your understanding stays yours. The Ygdra device: a gold tree drawn as an engineering ground section, reaching down to three water shafts.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon-180.png">
 <link rel="preload" href="/fonts/Archivo-400-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/InstrumentSerif-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/site-v13.css">
+<link rel="stylesheet" href="/css/site-v20.css">
 </head>
 <body>
+
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head"><div class="wrap">
-  <a class="brand" href="/"><picture><source srcset="/img/ygdra-lockup-horizontal-one-colour-birch.svg" media="(prefers-color-scheme: dark)"><img src="/img/ygdra-lockup-horizontal-one-colour-tar.svg" alt="Ygdra, home" width="120" height="40"></picture></a>
+  <a class="brand" href="/"><picture><img src="/img/ygdra-lockup-horizontal-one-colour-birch.svg" alt="Ygdra, home" width="168" height="56"></picture></a>
+  <a class="lang-link" href="/fi/" lang="fi" hreflang="fi">Suomeksi</a>
   <nav class="nav" aria-label="Main"><ul>
-    <li><a href="/context-sovereignty/" aria-current="page" class="acc-mark">Context sovereignty</a></li>
-    <li><a href="/levels/">Levels</a></li>
-    <li><a href="/notes/">Notes</a></li>
+    <li><a href="/how-it-works/">How it works</a></li>
+    <li><a href="/papers/">Papers</a></li>
+    <li><a href="/licensing/">Licensing</a></li>
     <li><a href="/about/">About</a></li>
-    <li class="lang"><a href="/fi/" lang="fi" hreflang="fi">Suomeksi</a></li>
   </ul></nav>
 </div></header>
 
 <main id="main" class="doc"><div class="wrap">
   <header class="doc-head">
-    <p class="tb"><span>YGD · GLOSSARY-01</span><span class="tb-title" aria-hidden="true">Context sovereignty</span><span>Web v1.3</span><span>2026-11-03</span></p>
+    <p class="tb"><span>YGD · GLOSSARY-01</span><span class="tb-title" aria-hidden="true">Context sovereignty</span><span>Web v2.0</span><span>2026-12-08</span></p>
     <h1 class="doc-title">Context sovereignty</h1>
     <p class="promise">Your understanding stays yours.</p>
     <div class="inshort">
@@ -75,10 +77,10 @@
     </div>
   </section>
 </div>
-<section class="band band-ground" aria-label="The point"><div class="wrap">
+<section class="band" aria-label="The point"><div class="wrap">
   <p class="label">The point</p>
   <p class="statement">Models and agents can be replaced. The understanding stays.</p>
-</div><div class="ground" aria-hidden="true"></div></section>
+</div></section>
 <div class="wrap">
   <section class="sec" aria-labelledby="h-test">
     <div class="sec-meta"><span class="no">03</span></div>
@@ -94,22 +96,35 @@
       <p class="more">Take this list to any vendor, including us.</p>
     </div>
   </section>
-  <section class="sec" aria-labelledby="h-mcp">
+<section class="sec" aria-labelledby="h-own">
     <div class="sec-meta"><span class="no">04</span></div>
+    <div class="body">
+      <h2 id="h-own">Our own door against the third question</h2>
+      <p>We ask every vendor these questions, so here is our own door against the third. Each line carries the evidence it stands on.</p>
+      <div class="tbl-wrap"><table class="tbl"><caption>Our own door against the third question</caption><thead><tr><th scope="col">The question asks for</th><th scope="col">What the door does</th><th scope="col">Label</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Every agent registered before first use</th><td data-h="What the door does">An agent that is not in the registry does not start.</td><td data-h="Label"><span class="ev ev-demonstrated">Demonstrated</span></td></tr>
+          <tr><th scope="row">Every answer carries its evidence</th><td data-h="What the door does">Tested at the door on invented company data: each answer is logged with its hash and its data load. Next: the same log for the read API.</td><td data-h="Label"><span class="ev ev-demonstrated">Demonstrated</span></td></tr>
+          <tr><th scope="row">A person answers for every release</th><td data-h="What the door does">Tested on invented company data: agents cannot write, and changes arrive only as acts a person files. Designed: a data owner’s signed approval of what agents may read.</td><td data-h="Label"><span class="ev ev-demonstrated">Demonstrated</span> <span class="ev ev-planned">Planned</span></td></tr>
+        </tbody></table></div>
+    </div>
+  </section>
+  <section class="sec" aria-labelledby="h-mcp">
+    <div class="sec-meta"><span class="no">05</span></div>
     <div class="body">
       <h2 id="h-mcp">How it relates to MCP</h2>
       <p>Context sovereignty is a governance and ownership practice, not a new protocol. The door it calls for can be a Model Context Protocol server. MCP is the open standard for connecting models to tools and data; it says nothing about who owns the context behind the door.</p>
     </div>
   </section>
   <section class="sec" aria-labelledby="h-elsewhere">
-    <div class="sec-meta"><span class="no">05</span></div>
+    <div class="sec-meta"><span class="no">06</span></div>
     <div class="body">
       <h2 id="h-elsewhere">Elsewhere</h2>
       <p>The term appears in AI writing and vendor glossaries, usually meaning that sensitive data stays within an organisation’s jurisdiction while governed context is served to models. Nordic readers will also hear the EU debate on cloud and data sovereignty, which is about where data is hosted. Our use is narrower and stronger on one point: the record itself is portable and owned, not merely kept in place.</p>
     </div>
   </section>
   <section class="sec" aria-labelledby="h-related">
-    <div class="sec-meta"><span class="no">06</span></div>
+    <div class="sec-meta"><span class="no">07</span></div>
     <div class="body">
       <h2 id="h-related">Related</h2>
       <p><a href="/levels/">Competitive advantage levels of AI</a></p>
@@ -120,12 +135,8 @@
 <div class="ground" aria-hidden="true"></div>
 
 <footer class="site-foot"><div class="wrap">
-  <span><a href="mailto:hello@ygdra.ai">hello@ygdra.ai</a></span>
-  <span><a href="https://www.linkedin.com/company/ygdra-ai/">LinkedIn</a></span>
-  <span><a href="/glossary/">Glossary</a></span>
-  <span><a href="/questions/">Questions</a></span>
-  <span>This site sets no cookies and runs no analytics.</span>
-  <span>© 2026 Ygdra</span>
+  <div class="foot-grid"><div><h2>The product</h2><ul><li><a href="/how-it-works/">How it works</a></li><li><a href="/questions/">Questions</a></li><li><a href="/licensing/">Licensing</a></li></ul></div><div><h2>Papers</h2><ul><li><a href="/papers/">All papers</a></li><li><a href="/papers/records-that-outlast-the-tools/">Records that outlast the tools</a></li><li><a href="/papers/operating-model/">The operating model in brief</a></li><li><a href="/notes/">Notes</a></li></ul></div><div><h2>Ideas</h2><ul><li><a href="/context-sovereignty/" aria-current="page" class="acc-mark">Context sovereignty</a></li><li><a href="/levels/">Levels of AI</a></li><li><a href="/glossary/">Glossary</a></li></ul></div><div><h2>Company</h2><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul></div></div>
+  <div class="fine"><a href="mailto:hello@ygdra.ai">hello@ygdra.ai</a><a href="https://www.linkedin.com/company/ygdra-ai/">LinkedIn</a><span>This site sets no cookies and runs no analytics.</span><span>© 2026 Ygdra</span></div>
 </div></footer>
 </body>
 </html>

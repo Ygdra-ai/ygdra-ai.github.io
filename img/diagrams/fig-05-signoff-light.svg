@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="ygd light" viewBox="0 0 1152 1180" width="1152" height="1180" role="img" aria-labelledby="t d">
+<title id="t">Contract lifecycle and sign-off</title>
+<desc id="d">A swimlane diagram, labelled Planned, of how a data contract is signed and switched on, across six roles. The requester states one question and one purpose; a gate asks whether to draft, default no. The developer drafts on synthetic data and runs checks. The data owner reads the contract sheet; the data-protection role checks personal-data views. Then a person, the data owner, signs the version, consumers, purposes and review date; real data enters only here. The platform owner writes the registry entry and tests refused cases. The steward reviews monthly; any change returns to the reading step. At the end the data owner retires the purposes.</desc>
+<style>.ygd{--bg:#eeebe3;--ink:#15140f;--ink2:#5c5a53;--edge:#15140f;--panel:#e5e2db;--acc:#ff5a1f;--accink:#b8390a;--ok:#656e54;--warn:#9e4e2a;--ash:#6e6c64}
+@media (prefers-color-scheme:dark){.ygd:not(.light){--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}}
+.ygd.dark{--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}
+.ygd .bg{fill:var(--bg)}
+.ygd .panel{fill:var(--panel);stroke:var(--edge);stroke-width:1}
+.ygd .plain{fill:var(--bg);stroke:var(--edge);stroke-width:1}
+.ygd .gate{fill:var(--bg);stroke:var(--ink);stroke-width:2}
+.ygd .docbox{fill:none;stroke:var(--edge);stroke-width:1;stroke-dasharray:6 4}
+.ygd .lane{fill:none;stroke:var(--edge);stroke-width:1}
+.ygd .laneband{fill:var(--panel);fill-opacity:.55;stroke:none}
+.ygd .bnd{fill:none;stroke:var(--ash);stroke-width:1.5;stroke-dasharray:12 3 2 3}
+.ygd .life{stroke:var(--ash);stroke-width:1;stroke-dasharray:12 3 2 3;fill:none}
+.ygd .rule{stroke:var(--edge);stroke-width:1;fill:none}
+.ygd .ln{fill:none;stroke:var(--ink);stroke-width:1.5}
+.ygd .ln.des{stroke-dasharray:6 4}
+.ygd .ln.dot{stroke-dasharray:1.5 4}
+.ygd .ln.out{stroke:var(--ink2);stroke-dasharray:12 5}
+.ygd .head{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linejoin:miter;stroke-linecap:square}
+.ygd .head.out{stroke:var(--ink2)}
+.ygd .acc{fill:var(--acc);stroke:none}
+.ygd text{fill:var(--ink);font-family:Archivo, 'Helvetica Neue', Arial, sans-serif}
+.ygd .s14{font-size:14px;font-weight:500}
+.ygd .s13{font-size:13px;font-weight:400}
+.ygd .s12{font-size:12px;font-weight:400;fill:var(--ink2)}
+.ygd .s12i{font-size:12px;font-weight:400}
+.ygd .m12{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;fill:var(--ink2)}
+.ygd .m12i{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+.ygd .halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.ygd .acct{fill:var(--accink)}
+</style>
+<rect class="bg" x="0" y="0" width="1152" height="1180"/>
+<path class="rule" d="M0,0.5 L1152,0.5 M0,32.5 L1152,32.5"/>
+<text class="m12i" x="24" y="21">FIG-05 · Contract lifecycle and sign-off</text>
+<text class="m12" x="1128" y="21" text-anchor="end">v1 · 2026-12-02</text>
+<text class="m12i" x="24" y="52">DESIGNED · EVERY LINE IS DASHED · NO STEP IS AVAILABLE AS A PRODUCT FEATURE YET</text>
+<rect class="laneband" x="24" y="72" width="1104" height="160"/>
+<rect class="lane" x="24" y="72" width="1104" height="160"/>
+<text class="m12" x="34" y="94">Requester</text>
+<rect class="lane" x="24" y="232" width="1104" height="160"/>
+<text class="m12" x="34" y="254">Developer</text>
+<rect class="laneband" x="24" y="392" width="1104" height="160"/>
+<rect class="lane" x="24" y="392" width="1104" height="160"/>
+<text class="m12" x="34" y="414">Data owner</text>
+<rect class="lane" x="24" y="552" width="1104" height="160"/>
+<text class="m12" x="34" y="574">Data-protection</text>
+<text class="m12" x="34" y="590">role</text>
+<rect class="laneband" x="24" y="712" width="1104" height="160"/>
+<rect class="lane" x="24" y="712" width="1104" height="160"/>
+<text class="m12" x="34" y="734">Platform owner</text>
+<rect class="lane" x="24" y="872" width="1104" height="160"/>
+<text class="m12" x="34" y="894">Steward</text>
+<path class="rule" d="M172,72 L172,1032"/>
+<g class="node" data-node="0"><rect class="gate" x="184" y="94" width="136" height="116"/><text class="m12" x="194" y="112">Gate</text><text class="s14" x="194" y="130">Question</text><text class="s12" x="194" y="150">One question,</text><text class="s12" x="194" y="166">one purpose, its</text><text class="s12" x="194" y="182">users, on one</text><text class="s12" x="194" y="198">page</text></g>
+<g class="node" data-node="1"><rect class="panel" x="184" y="277" width="136" height="70"/><text class="s14" x="194" y="299">Draft</text><text class="s12" x="194" y="319">Draft views on</text><text class="s12" x="194" y="335">synthetic data</text></g>
+<g class="node" data-node="2"><rect class="panel" x="344" y="261" width="136" height="102"/><text class="s14" x="354" y="283">Check</text><text class="s12" x="354" y="303">Contract check,</text><text class="s12" x="354" y="319">registry check,</text><text class="s12" x="354" y="335">same answer</text><text class="s12" x="354" y="351">twice</text></g>
+<g class="node" data-node="3"><rect class="docbox" x="184" y="430" width="136" height="84"/><text class="m12" x="194" y="448">Document</text><text class="s14" x="194" y="466">Contract sheet</text><text class="s12" x="194" y="486">Today: a sheet</text><text class="s12" x="194" y="502">signed by hand</text></g>
+<g class="node" data-node="4"><rect class="panel" x="344" y="437" width="136" height="70"/><text class="s14" x="354" y="459">Read</text><text class="s12" x="354" y="479">Read the</text><text class="s12" x="354" y="495">contract sheet</text></g>
+<g class="node" data-node="5"><rect class="gate" x="504" y="557" width="136" height="150"/><text class="m12" x="514" y="575">Gate</text><text class="s14" x="514" y="593">Personal-data</text><text class="s14" x="514" y="611">review</text><text class="s12" x="514" y="631">Each</text><text class="s12" x="514" y="647">personal-data</text><text class="s12" x="514" y="663">view points to</text><text class="s12" x="514" y="679">the record of</text><text class="s12" x="514" y="695">processing</text></g>
+<g class="node" data-node="6"><rect class="gate" x="664" y="406" width="136" height="132"/><text class="m12" x="674" y="424">Person signs</text><text class="s14" x="674" y="442">Sign</text><text class="s12" x="674" y="462">Version,</text><text class="s12" x="674" y="478">consumers,</text><text class="s12" x="674" y="494">purposes, review</text><text class="s12" x="674" y="510">date. Real data</text><text class="s12" x="674" y="526">enters here.</text></g>
+<circle class="acc" cx="800" cy="406" r="6"/>
+<g class="node" data-node="7"><rect class="docbox" x="824" y="421" width="136" height="102"/><text class="m12" x="834" y="439">Document</text><text class="s14" x="834" y="457">Sign-off</text><text class="s14" x="834" y="475">record</text><text class="s12" x="834" y="495">Generated from</text><text class="s12" x="834" y="511">the signed sheet</text></g>
+<g class="node" data-node="8"><rect class="gate" x="664" y="734" width="136" height="116"/><text class="m12" x="674" y="752">Gate</text><text class="s14" x="674" y="770">Switch on</text><text class="s12" x="674" y="790">Write the</text><text class="s12" x="674" y="806">registry entry;</text><text class="s12" x="674" y="822">test refused</text><text class="s12" x="674" y="838">cases</text></g>
+<g class="node" data-node="9"><rect class="panel" x="824" y="909" width="136" height="86"/><text class="s14" x="834" y="931">Operate</text><text class="s12" x="834" y="951">Monthly grant</text><text class="s12" x="834" y="967">review; change</text><text class="s12" x="834" y="983">procedure</text></g>
+<g class="node" data-node="10"><rect class="panel" x="984" y="429" width="136" height="86"/><text class="s14" x="994" y="451">Retire</text><text class="s12" x="994" y="471">End sign-off,</text><text class="s12" x="994" y="487">retire purposes,</text><text class="s12" x="994" y="503">remove entries</text></g>
+<path class="ln des" d="M252,210 L252,277"/>
+<path class="head" d="M244,269 L252,277 L260,269"/>
+<path class="ln des" d="M320,312 L344,312"/>
+<path class="head" d="M336,304 L344,312 L336,320"/>
+<path class="ln des" d="M412,363 L412,437"/>
+<path class="head" d="M404,429 L412,437 L420,429"/>
+<path class="ln dot" d="M320,472 L344,472"/>
+<path class="head" d="M336,464 L344,472 L336,480"/>
+<path class="ln des" d="M480,472 L572,472 L572,557"/>
+<path class="head" d="M564,549 L572,557 L580,549"/>
+<path class="ln des" d="M640,632 L704,632 L704,538"/>
+<path class="head" d="M696,546 L704,538 L712,546"/>
+<path class="ln des" d="M764,538 L764,734"/>
+<path class="head" d="M756,726 L764,734 L772,726"/>
+<path class="ln dot" d="M800,472 L824,472"/>
+<path class="head" d="M816,464 L824,472 L816,480"/>
+<path class="ln des" d="M800,792 L892,792 L892,909"/>
+<path class="head" d="M884,901 L892,909 L900,901"/>
+<path class="ln des" d="M960,952 L1052,952 L1052,515"/>
+<path class="head" d="M1044,523 L1052,515 L1060,523"/>
+<path class="ln des" d="M824,952 L412,952 L412,507"/>
+<path class="head" d="M404,515 L412,507 L420,515"/>
+<text class="s12i halo" x="420" y="944">back to Read on any change</text>
+<text class="s12i" x="24" y="1060">Gate defaults: go to draft, no · sheet complete, no · sign, never signed by default · switch on, off.</text>
+<path class="rule" d="M24,1102 L1128,1102"/>
+<path class="ln des" d="M24,1116 L60,1116"/>
+<text class="s12i" x="68" y="1120">Planned</text>
+<path class="ln dot" d="M144.3,1116 L180.3,1116"/>
+<text class="s12i" x="188.3" y="1120">Document handed over</text>
+<rect class="gate" x="354.3" y="1109" width="36" height="14"/>
+<text class="s12i" x="398.3" y="1120">Gate: a person decides</text>
+<rect class="docbox" x="578.1" y="1109" width="36" height="14"/>
+<text class="s12i" x="622.1" y="1120">Document</text>
+<text class="s12i" x="705.3" y="1120">Orange dot: a person signs</text>
+<text class="s12" x="1128" y="1162" text-anchor="end">Labels as of 2 December 2026.</text>
+</svg>

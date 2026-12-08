@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="ygd" viewBox="0 0 1152 1038" width="1152" height="1038" role="img" aria-labelledby="t d">
+<title id="t">Ninety days from personal tools to governed access</title>
+<desc id="d">A timeline diagram, labelled Planned, of ninety days from personal AI tools to governed access: four phases, six roles. Before day 0: pick the company tool, pass the seat check, sign the no-blame terms, inform staff representatives. Days 0 to 30: message and rules, seats, tool register, anonymous survey. Days 31 to 60: tolerated tools end; representatives are consulted before any log count; questions needing company data are listed. Days 61 to 90: the data owner signs one data contract for one question, the first appearance of Ygdra Core. Each phase ends at a gate with a default. A leak is contained within 48 hours.</desc>
+<style>.ygd{--bg:#eeebe3;--ink:#15140f;--ink2:#5c5a53;--edge:#15140f;--panel:#e5e2db;--acc:#ff5a1f;--accink:#b8390a;--ok:#656e54;--warn:#9e4e2a;--ash:#6e6c64}
+@media (prefers-color-scheme:dark){.ygd:not(.light){--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}}
+.ygd.dark{--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}
+.ygd .bg{fill:var(--bg)}
+.ygd .panel{fill:var(--panel);stroke:var(--edge);stroke-width:1}
+.ygd .plain{fill:var(--bg);stroke:var(--edge);stroke-width:1}
+.ygd .gate{fill:var(--bg);stroke:var(--ink);stroke-width:2}
+.ygd .docbox{fill:none;stroke:var(--edge);stroke-width:1;stroke-dasharray:6 4}
+.ygd .lane{fill:none;stroke:var(--edge);stroke-width:1}
+.ygd .laneband{fill:var(--panel);fill-opacity:.55;stroke:none}
+.ygd .bnd{fill:none;stroke:var(--ash);stroke-width:1.5;stroke-dasharray:12 3 2 3}
+.ygd .life{stroke:var(--ash);stroke-width:1;stroke-dasharray:12 3 2 3;fill:none}
+.ygd .rule{stroke:var(--edge);stroke-width:1;fill:none}
+.ygd .ln{fill:none;stroke:var(--ink);stroke-width:1.5}
+.ygd .ln.des{stroke-dasharray:6 4}
+.ygd .ln.dot{stroke-dasharray:1.5 4}
+.ygd .ln.out{stroke:var(--ink2);stroke-dasharray:12 5}
+.ygd .head{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linejoin:miter;stroke-linecap:square}
+.ygd .head.out{stroke:var(--ink2)}
+.ygd .acc{fill:var(--acc);stroke:none}
+.ygd text{fill:var(--ink);font-family:Archivo, 'Helvetica Neue', Arial, sans-serif}
+.ygd .s14{font-size:14px;font-weight:500}
+.ygd .s13{font-size:13px;font-weight:400}
+.ygd .s12{font-size:12px;font-weight:400;fill:var(--ink2)}
+.ygd .s12i{font-size:12px;font-weight:400}
+.ygd .m12{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;fill:var(--ink2)}
+.ygd .m12i{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+.ygd .halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.ygd .acct{fill:var(--accink)}
+</style>
+<rect class="bg" x="0" y="0" width="1152" height="1038"/>
+<path class="rule" d="M0,0.5 L1152,0.5 M0,32.5 L1152,32.5"/>
+<text class="m12i" x="24" y="21">FIG-07 · Ninety days from personal tools to governed access</text>
+<text class="m12" x="1128" y="21" text-anchor="end">v1 · 2026-12-02</text>
+<text class="m12i" x="24" y="52">DESIGNED · DAY 0 NEEDS NO YGDRA · YGDRA CORE APPEARS ONLY IN THE LAST PHASE</text>
+<text class="m12i" x="188" y="76">Prepare · two weeks before</text>
+<text class="m12i" x="424" y="76">Days 0 to 30</text>
+<text class="m12i" x="660" y="76">Days 31 to 60</text>
+<text class="m12i" x="896" y="76">Days 61 to 90</text>
+<rect class="laneband" x="24" y="88" width="1104" height="100"/>
+<rect class="lane" x="24" y="88" width="1104" height="100"/>
+<text class="m12" x="34" y="110">Sponsor</text>
+<rect class="lane" x="24" y="188" width="1104" height="100"/>
+<text class="m12" x="34" y="210">Programme lead</text>
+<rect class="laneband" x="24" y="288" width="1104" height="100"/>
+<rect class="lane" x="24" y="288" width="1104" height="100"/>
+<text class="m12" x="34" y="310">Security lead</text>
+<rect class="lane" x="24" y="388" width="1104" height="100"/>
+<text class="m12" x="34" y="410">Data owner</text>
+<rect class="laneband" x="24" y="488" width="1104" height="100"/>
+<rect class="lane" x="24" y="488" width="1104" height="100"/>
+<text class="m12" x="34" y="510">HR lead and</text>
+<text class="m12" x="34" y="526">staff</text>
+<text class="m12" x="34" y="542">representatives</text>
+<rect class="lane" x="24" y="588" width="1104" height="100"/>
+<text class="m12" x="34" y="610">Staff</text>
+<path class="rule" d="M172,88 L172,688"/>
+<g class="node" data-node="0"><rect class="panel" x="184" y="121" width="200" height="34"/><text class="s14" x="194" y="143">Pick the company tool</text></g>
+<g class="node" data-node="1"><rect class="panel" x="184" y="321" width="200" height="34"/><text class="s14" x="194" y="343">Pass the seat check</text></g>
+<g class="node" data-node="2"><rect class="panel" x="184" y="503" width="200" height="70"/><text class="s14" x="194" y="525">Sign the no-blame</text><text class="s14" x="194" y="543">terms; inform staff</text><text class="s14" x="194" y="561">representatives</text></g>
+<g class="node" data-node="3"><rect class="panel" x="420" y="203" width="200" height="70"/><text class="s14" x="430" y="225">Message and rules out;</text><text class="s14" x="430" y="243">start the tool</text><text class="s14" x="430" y="261">register</text></g>
+<g class="node" data-node="4"><rect class="panel" x="420" y="321" width="200" height="34"/><text class="s14" x="430" y="343">Seats on</text></g>
+<g class="node" data-node="5"><rect class="panel" x="420" y="612" width="200" height="52"/><text class="s14" x="430" y="634">Answer the anonymous</text><text class="s14" x="430" y="652">survey</text></g>
+<g class="node" data-node="6"><rect class="panel" x="656" y="221" width="200" height="34"/><text class="s14" x="666" y="243">Tolerated tools end</text></g>
+<g class="node" data-node="7"><rect class="panel" x="656" y="412" width="200" height="52"/><text class="s14" x="666" y="434">List the questions</text><text class="s14" x="666" y="452">that need company data</text></g>
+<g class="node" data-node="8"><rect class="panel" x="656" y="503" width="200" height="70"/><text class="s14" x="666" y="525">Consult</text><text class="s14" x="666" y="543">representatives before</text><text class="s14" x="666" y="561">any log count</text></g>
+<g class="node" data-node="9"><rect class="panel" x="892" y="221" width="200" height="34"/><text class="s14" x="902" y="243">Read the measures</text></g>
+<g class="node" data-node="10"><rect class="panel" x="892" y="405" width="200" height="66"/><text class="m12" x="902" y="423">Ygdra Core enters</text><text class="s14" x="902" y="441">Sign one data contract</text><text class="s14" x="902" y="459">for one question</text></g>
+<circle class="acc" cx="1092" cy="405" r="6"/>
+<g class="node" data-node="11"><rect class="panel" x="892" y="512" width="200" height="52"/><text class="s14" x="902" y="534">Review with</text><text class="s14" x="902" y="552">representatives</text></g>
+<text class="m12i" x="24" y="738">Gate at the end of each phase</text>
+<g class="node" data-node="12"><rect class="gate" x="184" y="754" width="200" height="96"/><text class="m12" x="194" y="772">Gate</text><text class="s14" x="194" y="790">Start on day 0?</text><text class="s12" x="194" y="810">Default: move two weeks if</text><text class="s12" x="194" y="826">anything is unsigned</text></g>
+<g class="node" data-node="13"><rect class="gate" x="420" y="754" width="200" height="96"/><text class="m12" x="430" y="772">Gate</text><text class="s14" x="430" y="790">Accept register</text><text class="s14" x="430" y="808">decisions?</text><text class="s12" x="430" y="828">Default: accept</text></g>
+<g class="node" data-node="14"><rect class="gate" x="656" y="754" width="200" height="96"/><text class="m12" x="666" y="772">Gate</text><text class="s14" x="666" y="790">Governed agents for</text><text class="s14" x="666" y="808">listed questions?</text><text class="s12" x="666" y="828">Default: one question</text></g>
+<g class="node" data-node="15"><rect class="gate" x="892" y="754" width="200" height="96"/><text class="m12" x="902" y="772">Gate</text><text class="s14" x="902" y="790">Keep, extend or pull</text><text class="s14" x="902" y="808">back?</text><text class="s12" x="902" y="828">Default: keep</text></g>
+<path class="ln des" d="M384,802 L420,802"/>
+<path class="head" d="M412,794 L420,802 L412,810"/>
+<path class="ln des" d="M620,802 L656,802"/>
+<path class="head" d="M648,794 L656,802 L648,810"/>
+<path class="ln des" d="M856,802 L892,802"/>
+<path class="head" d="M884,794 L892,802 L884,810"/>
+<g class="node" data-node="16"><rect class="docbox" x="184" y="878" width="436" height="68"/><text class="m12" x="194" y="896">Side path</text><text class="s14" x="194" y="914">A leak is found</text><text class="s12" x="194" y="934">Contain within 48 hours, then rejoin the plan. At any time.</text></g>
+<path class="rule" d="M24,960 L1128,960"/>
+<path class="ln des" d="M24,974 L60,974"/>
+<text class="s12i" x="68" y="978">Planned</text>
+<rect class="gate" x="144.3" y="967" width="36" height="14"/>
+<text class="s12i" x="188.3" y="978">Gate: a person decides, with a default</text>
+<rect class="docbox" x="478.5" y="967" width="36" height="14"/>
+<text class="s12i" x="522.5" y="978">Side path</text>
+<text class="s12i" x="612.6" y="978">Orange dot: where Ygdra Core first appears</text>
+<text class="s12" x="1128" y="1020" text-anchor="end">Labels as of 2 December 2026.</text>
+</svg>

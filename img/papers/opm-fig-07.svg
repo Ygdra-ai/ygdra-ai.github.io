@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="ygd dark" viewBox="0 0 480 489" width="480" height="489" role="img" aria-labelledby="t-h-fig-07-hero-dark d-h-fig-07-hero-dark">
+<title id="t-h-fig-07-hero-dark">Every writer appends to its own file; one program with no model writes everything derived; history can only grow.</title>
+<desc id="d-h-fig-07-hero-dark">On the left, event files and a signers registry. In the middle, the highlighted record writer. On the right, a receipt ledger and the derived board, tracker plan and notices. Below, a dashed proposer whose events are recorded as proposals only.</desc>
+<metadata>generator: tools/build_figures.py · data: tools/data/fig07_record.json · figure FIG-07 · level hero · theme dark · claims C-20, C-21, C-22, C-23, C-24, C-44, C-10 · v1.3 2026-12-04</metadata>
+<style>.ygd{--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ash:#6e6c64}
+.ygd .bg{fill:var(--bg)}
+.ygd .built{fill:var(--panel);stroke:var(--edge);stroke-width:1}
+.ygd .plain{fill:var(--bg);stroke:var(--edge);stroke-width:1}
+.ygd .planned{fill:var(--bg);stroke:var(--edge);stroke-width:1.5;stroke-dasharray:6 4}
+.ygd .hatch{stroke:none}
+.ygd .grp{fill:none;stroke:var(--ink2);stroke-width:1}
+.ygd .emph{stroke-width:2.5}
+.ygd .bar{fill:var(--panel);stroke:none}
+.ygd .rule{stroke:var(--edge);stroke-width:1;fill:none}
+.ygd .life{stroke:var(--ink2);stroke-width:1;fill:none}
+.ygd .ln{fill:none;stroke:var(--ink);stroke-width:1.5}
+.ygd .ln.planned{stroke-dasharray:6 4}
+.ygd .ln.nohead{stroke-width:1.5}
+.ygd .head{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linejoin:miter;stroke-linecap:square}
+.ygd .acc{fill:var(--acc);stroke:none}
+.ygd text{fill:var(--ink);font-family:Archivo, 'Helvetica Neue', Arial, sans-serif}
+.ygd .t{font-size:18px;font-weight:500}
+.ygd .s{font-size:16px;font-weight:400;fill:var(--ink2)}
+.ygd .si{font-size:16px;font-weight:400}
+.ygd .num{font-size:46.8px;font-weight:500}
+.ygd .m{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:14px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;fill:var(--ink2)}
+.ygd .mi{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:14px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+.ygd .halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.ygd .halop{paint-order:stroke;stroke:var(--panel);stroke-width:4px;stroke-linejoin:round}
+</style>
+<defs><pattern id="h-fig-07-hero-dark" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0,0 L0,7" stroke="var(--ink2)" stroke-width="1.2" stroke-opacity=".55"/></pattern></defs>
+<rect class="bg" x="0" y="0" width="480" height="489"/>
+<path class="rule" d="M0,0.5 L480,0.5 M0,36.5 L480,36.5"/>
+<text class="mi" x="16" y="24.0">FIG-07 · Structure diagram</text>
+<text class="m" x="464" y="24.0" text-anchor="end">v1.3 · 2026-12-04</text>
+<text class="mi" x="16" y="62.0">DEMONSTRATED ON INVENTED EVENTS; NOT YET RUN ON</text>
+<text class="mi" x="16" y="82.0">THE PROGRAMME'S REAL BUS</text>
+<g class="node"><rect class="built" x="16.0" y="126.0" width="116.0" height="64.0"/><text class="t" x="26.0" y="151.0">event</text><text class="t" x="26.0" y="174.0">files</text></g>
+<g class="node"><rect class="built emph" x="182.0" y="126.0" width="116.0" height="64.0"/><text class="t" x="192.0" y="151.0">record</text><text class="t" x="192.0" y="174.0">writer</text></g>
+<circle class="acc" cx="298.0" cy="126.0" r="7"/>
+<g class="node"><rect class="built" x="348.0" y="126.0" width="116.0" height="64.0"/><text class="t" x="358.0" y="151.0">receipt</text><text class="t" x="358.0" y="174.0">ledger</text></g>
+<g class="node"><rect class="planned" x="16.0" y="260.0" width="116.0" height="41.0"/><text class="t" x="26.0" y="285.0">proposer</text></g>
+<path class="ln" d="M132.0,158.0 L182.0,158.0"/>
+<path class="head" d="M173.0,149.0 L182.0,158.0 L173.0,167.0"/>
+<path class="ln" d="M298.0,158.0 L348.0,158.0"/>
+<path class="head" d="M339.0,149.0 L348.0,158.0 L339.0,167.0"/>
+<path class="ln planned" d="M74.0,260.0 L74.0,190.0"/>
+<path class="head" d="M65.0,199.0 L74.0,190.0 L83.0,199.0"/>
+<text class="si halo" x="84.0" y="230.0">proposed events only</text>
+<path class="rule" d="M16.0,313.0 L464.0,313.0"/>
+<rect class="built" x="16.0" y="319.0" width="28" height="14"/>
+<text class="si" x="54.0" y="331.0">Shaded, solid outline: built, Demonstrated</text>
+<rect class="planned" x="16.0" y="347.0" width="28" height="14"/>
+<text class="si" x="54.0" y="359.0">Dashed: Planned, not built</text>
+<path class="ln" d="M16.0,383.0 L44.0,383.0"/>
+<path class="head" d="M35.0,374.0 L44.0,383.0 L35.0,392.0"/>
+<text class="si" x="54.0" y="387.0">Arrow: data</text>
+<text class="si" x="16.0" y="415.0">Status words are in the full figure</text>
+<text class="si" x="16.0" y="443.0">Dot and heavy outline: the record writer</text>
+<text class="s" x="464" y="475" text-anchor="end">Labels as of 4 December 2026.</text>
+</svg>

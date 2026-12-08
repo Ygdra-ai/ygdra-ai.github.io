@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="ygd dark" viewBox="0 0 1152 1022" width="1152" height="1022" role="img" aria-labelledby="t d">
+<title id="t">Inside one customer installation</title>
+<desc id="d">A container diagram of one customer installation inside a trust boundary. Contract and registry files generate the loader, the read API and the door; the registry admits agents. The loader loads capture sets into an insert-only history store and keeps a second copy. The history store feeds the read API and the read-only door. The door writes one row to an insert-only call log before it answers. A guarded write path changes the history store only for acts filed by people. A secret store hands over secrets by reference. Six numbered crossings include the hop from agent host to model provider, outside the installation.</desc>
+<style>.ygd{--bg:#eeebe3;--ink:#15140f;--ink2:#5c5a53;--edge:#15140f;--panel:#e5e2db;--acc:#ff5a1f;--accink:#b8390a;--ok:#656e54;--warn:#9e4e2a;--ash:#6e6c64}
+@media (prefers-color-scheme:dark){.ygd:not(.light){--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}}
+.ygd.dark{--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}
+.ygd .bg{fill:var(--bg)}
+.ygd .panel{fill:var(--panel);stroke:var(--edge);stroke-width:1}
+.ygd .plain{fill:var(--bg);stroke:var(--edge);stroke-width:1}
+.ygd .gate{fill:var(--bg);stroke:var(--ink);stroke-width:2}
+.ygd .docbox{fill:none;stroke:var(--edge);stroke-width:1;stroke-dasharray:6 4}
+.ygd .lane{fill:none;stroke:var(--edge);stroke-width:1}
+.ygd .laneband{fill:var(--panel);fill-opacity:.55;stroke:none}
+.ygd .bnd{fill:none;stroke:var(--ash);stroke-width:1.5;stroke-dasharray:12 3 2 3}
+.ygd .life{stroke:var(--ash);stroke-width:1;stroke-dasharray:12 3 2 3;fill:none}
+.ygd .rule{stroke:var(--edge);stroke-width:1;fill:none}
+.ygd .ln{fill:none;stroke:var(--ink);stroke-width:1.5}
+.ygd .ln.des{stroke-dasharray:6 4}
+.ygd .ln.dot{stroke-dasharray:1.5 4}
+.ygd .ln.out{stroke:var(--ink2);stroke-dasharray:12 5}
+.ygd .head{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linejoin:miter;stroke-linecap:square}
+.ygd .head.out{stroke:var(--ink2)}
+.ygd .acc{fill:var(--acc);stroke:none}
+.ygd text{fill:var(--ink);font-family:Archivo, 'Helvetica Neue', Arial, sans-serif}
+.ygd .s14{font-size:14px;font-weight:500}
+.ygd .s13{font-size:13px;font-weight:400}
+.ygd .s12{font-size:12px;font-weight:400;fill:var(--ink2)}
+.ygd .s12i{font-size:12px;font-weight:400}
+.ygd .m12{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;fill:var(--ink2)}
+.ygd .m12i{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+.ygd .halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.ygd .acct{fill:var(--accink)}
+</style>
+<rect class="bg" x="0" y="0" width="1152" height="1022"/>
+<path class="rule" d="M0,0.5 L1152,0.5 M0,32.5 L1152,32.5"/>
+<text class="m12i" x="24" y="21">FIG-02 · Inside one customer installation</text>
+<text class="m12" x="1128" y="21" text-anchor="end">v1 · 2026-12-02</text>
+<text class="m12i" x="24" y="52">C4 LEVEL 2 · SIX NUMBERED TRUST BOUNDARIES · SOLID LINES TESTED ON INVENTED COMPANY DATA</text>
+<rect class="bnd" x="188" y="96" width="680" height="584"/>
+<rect class="bg" x="198" y="87" width="210" height="18"/>
+<text class="m12" x="204" y="100">One customer installation</text>
+<g class="node" data-node="0"><rect class="panel" x="212" y="116" width="632" height="84"/><text class="m12" x="222" y="134">Files</text><text class="s14" x="222" y="152">Data contract and agent registry</text><text class="s12" x="222" y="172">Files in version control. The contract generates the loader tables, the read API and the</text><text class="s12" x="222" y="188">door's tools; the registry admits agents.</text></g>
+<g class="node" data-node="1"><rect class="panel" x="212" y="244" width="128" height="104"/><text class="m12" x="222" y="262">Container</text><text class="s14" x="222" y="280">Loader</text><text class="s12" x="222" y="300">checks and</text><text class="s12" x="222" y="316">loads capture</text><text class="s12" x="222" y="332">sets</text></g>
+<g class="node" data-node="2"><rect class="panel" x="380" y="244" width="128" height="104"/><text class="m12" x="390" y="262">Data store</text><text class="s14" x="390" y="280">History store</text><text class="s12" x="390" y="300">insert-only;</text><text class="s12" x="390" y="316">as-of reads</text></g>
+<g class="node" data-node="3"><rect class="panel" x="548" y="244" width="128" height="104"/><text class="m12" x="558" y="262">Container</text><text class="s14" x="558" y="280">Read API</text><text class="s12" x="558" y="300">GET only. Next:</text><text class="s12" x="558" y="316">logs like the</text><text class="s12" x="558" y="332">door</text></g>
+<g class="node" data-node="4"><rect class="panel" x="716" y="244" width="128" height="104"/><text class="m12" x="726" y="262">Container</text><text class="s14" x="726" y="280">Read-only</text><text class="s14" x="726" y="298">door</text><text class="s12" x="726" y="318">MCP; a local</text><text class="s12" x="726" y="334">process</text></g>
+<circle class="acc" cx="844" cy="244" r="6"/>
+<path class="ln" d="M276,200 L276,244"/>
+<path class="head" d="M268,236 L276,244 L284,236"/>
+<path class="ln" d="M612,200 L612,244"/>
+<path class="head" d="M604,236 L612,244 L620,236"/>
+<path class="ln" d="M780,200 L780,244"/>
+<path class="head" d="M772,236 L780,244 L788,236"/>
+<text class="s12i halo" x="284" y="226">generates</text>
+<text class="s12i halo" x="620" y="226">generates</text>
+<text class="s12i halo" x="788" y="226">generates, admits</text>
+<path class="ln" d="M340,274 L380,274"/>
+<path class="head" d="M372,266 L380,274 L372,282"/>
+<path class="ln" d="M508,274 L548,274"/>
+<path class="head" d="M540,266 L548,274 L540,282"/>
+<g class="node" data-node="5"><rect class="panel" x="212" y="400" width="128" height="104"/><text class="m12" x="222" y="418">Data store</text><text class="s14" x="222" y="436">Object store</text><text class="s12" x="222" y="456">second copy of</text><text class="s12" x="222" y="472">each set</text></g>
+<path class="ln" d="M276,348 L276,400"/>
+<path class="head" d="M268,392 L276,400 L284,392"/>
+<text class="s12i halo" x="284" y="384">second copy</text>
+<path class="ln" d="M480,348 L480,374 L606,374 a6,6 0 0 1 12,0 L756,374 L756,348"/>
+<path class="head" d="M748,356 L756,348 L764,356"/>
+<g class="node" data-node="6"><rect class="panel" x="716" y="400" width="128" height="104"/><text class="m12" x="726" y="418">Data store</text><text class="s14" x="726" y="436">Call log</text><text class="s12" x="726" y="456">insert-only; a</text><text class="s12" x="726" y="472">row before the</text><text class="s12" x="726" y="488">answer</text></g>
+<path class="ln" d="M816,348 L816,400"/>
+<path class="head" d="M808,392 L816,400 L824,392"/>
+<g class="node" data-node="7"><rect class="panel" x="380" y="536" width="128" height="118"/><text class="m12" x="390" y="554">Container</text><text class="s14" x="390" y="572">Guarded write</text><text class="s14" x="390" y="590">path</text><text class="s12" x="390" y="610">decision inbox;</text><text class="s12" x="390" y="626">acts filed by</text><text class="s12" x="390" y="642">people</text></g>
+<path class="ln" d="M410,536 L410,348"/>
+<path class="head" d="M402,356 L410,348 L418,356"/>
+<g class="node" data-node="8"><rect class="panel" x="212" y="536" width="128" height="104"/><text class="m12" x="222" y="554">Container</text><text class="s14" x="222" y="572">Secret store</text><text class="s12" x="222" y="592">secrets by</text><text class="s12" x="222" y="608">reference</text></g>
+<path class="ln dot" d="M340,566 L380,566"/>
+<path class="head" d="M372,558 L380,566 L372,574"/>
+<path class="ln dot" d="M212,616 L200,616 L200,324 L212,324"/>
+<path class="head" d="M204,316 L212,324 L204,332"/>
+<g class="node" data-node="9"><rect class="plain" x="16" y="222" width="148" height="104"/><text class="m12" x="26" y="240">External</text><text class="s14" x="26" y="258">Source systems</text><text class="s14" x="26" y="276">and capture</text><text class="s14" x="26" y="294">pipeline</text></g>
+<path class="ln" d="M164,274 L212,274"/>
+<path class="head" d="M204,266 L212,274 L204,282"/>
+<g class="co"><rect class="plain" x="178" y="264" width="20" height="20"/><text class="m12i" x="188" y="278" text-anchor="middle">1</text></g>
+<g class="node" data-node="10"><rect class="plain" x="16" y="514" width="148" height="104"/><text class="m12" x="26" y="532">External</text><text class="s14" x="26" y="550">Build and</text><text class="s14" x="26" y="568">deploy pipeline</text></g>
+<path class="ln" d="M164,566 L188,566"/>
+<path class="head" d="M180,558 L188,566 L180,574"/>
+<g class="co"><rect class="plain" x="166" y="534" width="20" height="20"/><text class="m12i" x="176" y="548" text-anchor="middle">6</text></g>
+<g class="node" data-node="11"><rect class="plain" x="380" y="710" width="128" height="84"/><text class="m12" x="390" y="728">External</text><text class="s14" x="390" y="746">Programs and</text><text class="s14" x="390" y="764">people</text></g>
+<g class="node" data-node="12"><rect class="plain" x="548" y="710" width="128" height="84"/><text class="m12" x="558" y="728">External</text><text class="s14" x="558" y="746">Your ingress</text><text class="s12" x="558" y="766">directory</text><text class="s12" x="558" y="782">sign-in</text></g>
+<path class="ln" d="M508,752 L548,752"/>
+<path class="head" d="M540,744 L548,752 L540,760"/>
+<path class="ln" d="M410,710 L410,654"/>
+<path class="head" d="M402,662 L410,654 L418,662"/>
+<path class="ln" d="M612,710 L612,348"/>
+<path class="head" d="M604,356 L612,348 L620,356"/>
+<g class="co"><rect class="plain" x="602" y="670" width="20" height="20"/><text class="m12i" x="612" y="684" text-anchor="middle">2</text></g>
+<g class="co"><rect class="plain" x="400" y="670" width="20" height="20"/><text class="m12i" x="410" y="684" text-anchor="middle">5</text></g>
+<g class="node" data-node="13"><rect class="plain" x="930" y="222" width="206" height="104"/><text class="m12" x="940" y="240">External</text><text class="s14" x="940" y="258">Your agent host</text><text class="s12" x="940" y="278">local MCP client</text></g>
+<path class="ln" d="M930,274 L844,274"/>
+<path class="head" d="M852,266 L844,274 L852,282"/>
+<g class="co"><rect class="plain" x="858" y="264" width="20" height="20"/><text class="m12i" x="868" y="278" text-anchor="middle">3</text></g>
+<g class="node" data-node="14"><rect class="plain" x="930" y="400" width="206" height="84"/><text class="m12" x="940" y="418">External</text><text class="s14" x="940" y="436">Model provider</text></g>
+<path class="ln out" d="M1033,326 L1033,400"/>
+<path class="head out" d="M1025,392 L1033,400 L1041,392"/>
+<g class="co"><rect class="plain" x="1023" y="353" width="20" height="20"/><text class="m12i" x="1033" y="367" text-anchor="middle">4</text></g>
+<g class="co"><rect class="plain" x="24" y="830" width="20" height="20"/><text class="m12i" x="34" y="844" text-anchor="middle">1</text></g>
+<text class="s12i" x="52" y="844">Capture sets and read-only SQL snapshots enter the loader.</text>
+<g class="co"><rect class="plain" x="24" y="856" width="20" height="20"/><text class="m12i" x="34" y="870" text-anchor="middle">2</text></g>
+<text class="s12i" x="52" y="870">A signed-in GET reaches the read API through your ingress.</text>
+<g class="co"><rect class="plain" x="24" y="882" width="20" height="20"/><text class="m12i" x="34" y="896" text-anchor="middle">3</text></g>
+<text class="s12i" x="52" y="896">The agent host starts the door as a local process with an agent token.</text>
+<g class="co"><rect class="plain" x="576" y="830" width="20" height="20"/><text class="m12i" x="586" y="844" text-anchor="middle">4</text></g>
+<text class="s12i" x="604" y="844">The agent host sends a prompt with answer rows to a model provider.</text>
+<text class="s12i" x="604" y="860">Governed by your agent platform, outside the installation.</text>
+<g class="co"><rect class="plain" x="576" y="872" width="20" height="20"/><text class="m12i" x="586" y="886" text-anchor="middle">5</text></g>
+<text class="s12i" x="604" y="886">Acts filed by people reach the write path, behind eight guards.</text>
+<g class="co"><rect class="plain" x="576" y="898" width="20" height="20"/><text class="m12i" x="586" y="912" text-anchor="middle">6</text></g>
+<text class="s12i" x="604" y="912">The build and deploy pipeline delivers policy-checked templates.</text>
+<path class="rule" d="M24,944 L1128,944"/>
+<path class="ln" d="M24,958 L60,958"/>
+<text class="s12i" x="68" y="962">Tested on invented company data</text>
+<path class="ln dot" d="M309.9,958 L345.9,958"/>
+<text class="s12i" x="353.9" y="962">By reference</text>
+<path class="ln out" d="M464.7,958 L500.7,958"/>
+<text class="s12i" x="508.7" y="962">Outside Ygdra Core</text>
+<rect class="bnd" x="660.9" y="952" width="36" height="12"/>
+<text class="s12i" x="704.9" y="962">Trust boundary</text>
+<text class="s12i" x="829.5" y="962">Orange dot: the door</text>
+<text class="s12" x="1128" y="1004" text-anchor="end">Labels as of 2 December 2026.</text>
+</svg>

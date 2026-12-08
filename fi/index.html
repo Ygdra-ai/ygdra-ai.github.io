@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ygdra · Context sovereignty</title>
 <meta name="description" content="Ainoa tekoälyetu, jota kilpailija ei voi ostaa, on oma ymmärryksenne tuotteistanne ja työstänne.">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://ygdra.ai/fi/">
 <link rel="alternate" hreflang="en" href="https://ygdra.ai/">
 <link rel="alternate" hreflang="fi" href="https://ygdra.ai/fi/">
@@ -29,26 +29,27 @@
 <meta name="twitter:image:alt" content="Context sovereignty. Your understanding stays yours. Ygdran tunnuskuva: kultainen puu teknisenä maaleikkauksena, joka ulottuu kolmeen vesikuiluun.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon-180.png">
 <link rel="preload" href="/fonts/Archivo-400-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/InstrumentSerif-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/site-v13.css">
+<link rel="stylesheet" href="/css/site-v20.css">
 </head>
-<body>
+<body class="home">
+
 <a class="skip" href="#main">Siirry sisältöön</a>
 <header class="site-head"><div class="wrap">
-  <a class="brand" href="/fi/" aria-current="page"><picture><source srcset="/img/ygdra-lockup-horizontal-one-colour-birch.svg" media="(prefers-color-scheme: dark)"><img src="/img/ygdra-lockup-horizontal-one-colour-tar.svg" alt="Ygdra, etusivu" width="120" height="40"></picture></a>
+  <a class="brand" href="/fi/" aria-current="page"><picture><img src="/img/ygdra-lockup-horizontal-one-colour-birch.svg" alt="Ygdra, etusivu" width="168" height="56"></picture></a>
+  <a class="lang-link" href="/" lang="en" hreflang="en">In English</a>
   <nav class="nav" aria-label="Päävalikko"><ul>
-    <li><a href="/context-sovereignty/" lang="en" hreflang="en">Context sovereignty<span class="en" aria-hidden="true">EN</span></a></li>
-    <li><a href="/levels/" lang="en" hreflang="en">Levels<span class="en" aria-hidden="true">EN</span></a></li>
-    <li><a href="/notes/" lang="en" hreflang="en">Notes<span class="en" aria-hidden="true">EN</span></a></li>
+    <li><a href="/how-it-works/" lang="en" hreflang="en">How it works<span class="en" aria-hidden="true">EN</span></a></li>
+    <li><a href="/papers/" lang="en" hreflang="en">Papers<span class="en" aria-hidden="true">EN</span></a></li>
     <li><a href="/fi/tietoa/">Tietoa</a></li>
-    <li class="lang"><a href="/" lang="en" hreflang="en">In English</a></li>
   </ul></nav>
 </div></header>
 
 <main id="main">
   <section class="hero" aria-labelledby="lead"><div class="wrap">
-    <p class="tb"><span>YGD · WEB-00 · FI</span><span class="tb-title" aria-hidden="true" lang="en">Context sovereignty</span><span>Web v1.3</span><span>2026-11-03</span></p>
+    <p class="tb"><span>YGD · WEB-00 · FI</span><span class="tb-title" aria-hidden="true" lang="en">Context sovereignty</span><span>Web v2.0</span><span>2026-12-08</span></p>
     <div class="hero-grid">
       <div>
         <p class="descriptor" lang="en">Governed AI agents on engineering data</p>
@@ -59,7 +60,7 @@
       <div class="hero-story">
         <p class="audience">Tilauksesta suunnitteleville ja valmistaville teollisuusyrityksille</p>
         <hr class="rule">
-        <p class="story"><span>Ainoa tekoälyetu, jota kilpailija ei voi ostaa, on oma ymmärryksenne tuotteistanne ja työstänne.</span><span>Me kirjaamme sen, panemme sen töihin ja huolehdimme, että se pysyy teidän.</span></p>
+        <p class="story"><span>Ainoa tekoälyetu, jota kilpailija ei voi ostaa, on oma ymmärryksenne tuotteistanne ja työstänne.</span><span><span data-review="fi-native">Me autamme kirjaamaan sen, panemaan sen töihin ja pitämään sen teidän omananne.</span></span></p>
         <ul class="next">
           <li><a href="/context-sovereignty/#h-test" hreflang="en">Neljä kysymystä mille tahansa tekoälytoimittajalle <span aria-hidden="true">→</span></a> <span class="en-tag" lang="en">EN</span></li>
           <li><a href="mailto:hello@ygdra.ai">hello@ygdra.ai</a></li>
@@ -69,11 +70,9 @@
     </div>
   </div></section>
 
-  <figure class="device-strip"><picture>
-    <source media="(max-width: 599px) and (prefers-color-scheme: dark)" srcset="/img/ygdra-device-crop600-dark.svg" width="600" height="480">
-    <source media="(max-width: 599px)" srcset="/img/ygdra-device-crop600.svg" width="600" height="480">
-    <source media="(prefers-color-scheme: dark)" srcset="/img/ygdra-device-wide-dark.svg" width="2400" height="480">
-    <img class="acc-asset" src="/img/ygdra-device-wide.svg" alt="Ygdran tunnuskuva: kultainen puu teknisenä maaleikkauksena. Maanpinnan alla se ulottuu kolmeen vesikuiluun, ja pieni vintturi laskee ämpärin kolmanteen." width="2400" height="480" decoding="async">
+  <figure class="device-strip ringstrip"><picture>
+    <source media="(max-width: 599px)" srcset="/img/ygdra-rings-crop600.svg" width="600" height="280">
+    <img class="acc-asset" src="/img/ygdra-rings-wide.svg" alt="Ygdran merkki suurena: kolme rengasta ylhäältä nähtynä, kuin kaivon reuna, ja siitä ulospäin leviäviä ohuita renkaita." width="2400" height="320" decoding="async">
   </picture></figure>
 
   <section class="band" aria-labelledby="h-argument"><div class="wrap">
@@ -115,28 +114,35 @@
     <ol class="schedule">
       <li><span class="no">01</span><span class="term">Ensin ymmärrys</span><span>Mitään ei automatisoida ennen kuin se on ymmärretty.</span></li>
       <li><span class="no">02</span><span class="term">Kirjataan yhdessä</span><span>Henkilöstönne tieto kirjataan yhdessä heidän kanssaan, heidän roolinsa nimissä. He pysyvät sen tekijöinä.</span></li>
-      <li><span class="no">03</span><span class="term">Siellä, missä päätätte</span><span>Avoimissa muodoissa, joita kuka tahansa ihminen ja mikä tahansa malli osaa lukea, PLM-, ERP- ja ECAD-järjestelmien rinnalla eikä niiden sisällä.</span></li>
-      <li><span class="no">04</span><span class="term">Yksi ovi agenteille</span><span>Rakennamme sen niin, että jokainen agentti rekisteröidään ennen ensimmäistä käyttöä ja jokainen vastaus tulee perusteineen.</span></li>
-      <li><span class="no">05</span><span class="term">Ihminen vastaa</span><span>Jokaisesta muutoksesta vastaa ihminen.</span></li>
-      <li><span class="no">06</span><span class="term">Teidän ilman meitäkin</span><span>Jos sammutatte jokaisen agentin ja jokaisen sovelluksen, kaikki kirjattu jää teille.</span></li>
+      <li><span class="no">03</span><span class="term">Siellä, missä päätätte</span><span><span data-review="fi-native">Suunniteltu pitämään tieto avoimissa muodoissa, joita kuka tahansa ihminen ja mikä tahansa malli osaa lukea, PLM-, ERP- ja ECAD-järjestelmien rinnalla eikä niiden sisällä.</span></span></li>
+      <li><span class="no">04</span><span class="term">Yksi ovi agenteille</span><span><span data-review="fi-native">Suunnittelemme sen niin, että jokainen agentti rekisteröidään ennen ensimmäistä käyttöä ja jokainen vastaus tulee perusteineen.</span></span></li>
+      <li><span class="no">05</span><span class="term">Ihminen vastaa</span><span><span data-review="fi-native">Jokaisesta julkaisusta vastaa ihminen.</span></span></li>
+      <li><span class="no">06</span><span class="term">Teidän ilman meitäkin</span><span><span data-review="fi-native">Suunniteltu niin, että jos sammutatte jokaisen agentin ja jokaisen sovelluksen, kaikki kirjattu jää teille.</span></span></li>
     </ol>
     <p class="more"><a href="/context-sovereignty/" hreflang="en">Context sovereignty, pitkä kuvaus (englanniksi) <span aria-hidden="true">→</span></a></p>
   </div></section>
 
+  <section class="block" aria-labelledby="h-uudet"><div class="wrap">
+    <div class="sec-head"><span class="no">04</span><h2 id="h-uudet">Uutta englanniksi</h2></div>
+    <ul class="paths three">
+      <li><h3 data-review="fi-native" lang="fi">Varmennettu tieto, jota agentit voivat vain lukea.</h3><a class="go" href="/how-it-works/" hreflang="en">How it works <span class="en-tag" lang="en">EN</span> <span aria-hidden="true">→</span></a></li>
+      <li><h3 data-review="fi-native" lang="fi">Työkalut vaihtuvat, mutta kirjaukset ja niiden historia säilyvät.</h3><a class="go" href="/papers/" hreflang="en">Papers <span class="en-tag" lang="en">EN</span> <span aria-hidden="true">→</span></a></li>
+      <li><h3 data-review="fi-native" lang="fi">Kaksi julkaistua vakiolisenssiä.</h3><a class="go" href="/licensing/" hreflang="en">Licensing <span class="en-tag" lang="en">EN</span> <span aria-hidden="true">→</span></a></li>
+      <li><h3 data-review="fi-native" lang="fi">Jokaisella väitteellä on näyttönsä.</h3><a class="go" href="/how-it-works/#ladder" hreflang="en">The evidence ladder <span class="en-tag" lang="en">EN</span> <span aria-hidden="true">→</span></a></li>
+    </ul>
+    <p class="next-line" data-review="fi-native" lang="fi">Tämä sivu kuvaa, mihin Ygdra on suunniteltu. Mitä on jo testattu, kerrotaan englanninkielisillä sivuilla väitekohtaisin merkinnöin.</p>
+  </div></section>
+
   <section class="band-tar" aria-labelledby="h-contact"><div class="wrap">
-    <div class="sec-head"><span class="no">04</span><h2 id="h-contact">Yhteys</h2></div>
+    <div class="sec-head"><span class="no">05</span><h2 id="h-contact">Yhteys</h2></div>
     <p class="contact-line"><a href="mailto:hello@ygdra.ai">hello@ygdra.ai</a></p>
     <p class="meta">Perustajavetoinen · Helsinki</p>
   </div></section>
 </main>
 
 <footer class="site-foot"><div class="wrap">
-  <span><a href="mailto:hello@ygdra.ai">hello@ygdra.ai</a></span>
-  <span><a href="https://www.linkedin.com/company/ygdra-ai/">LinkedIn</a></span>
-  <span><a href="/glossary/" lang="en" hreflang="en">Glossary</a></span>
-  <span><a href="/questions/" lang="en" hreflang="en">Questions</a></span>
-  <span>Tämä sivusto ei aseta evästeitä eikä käytä analytiikkaa.</span>
-  <span>© 2026 Ygdra</span>
+  <div class="foot-grid"><div><h2>Sivut</h2><ul><li><a href="/fi/tietoa/">Tietoa</a></li><li><a href="/contact/" lang="en" hreflang="en">Contact (EN)</a></li></ul></div><div><h2>Englanniksi</h2><ul><li><a href="/how-it-works/" lang="en" hreflang="en">How it works</a></li><li><a href="/papers/" lang="en" hreflang="en">Papers</a></li><li><a href="/licensing/" lang="en" hreflang="en">Licensing</a></li></ul></div><div><h2>Lisää</h2><ul><li><a href="/questions/" lang="en" hreflang="en">Questions</a></li><li><a href="/context-sovereignty/" lang="en" hreflang="en">Context sovereignty</a></li><li><a href="/glossary/" lang="en" hreflang="en">Glossary</a></li><li><a href="/notes/" lang="en" hreflang="en">Notes</a></li></ul></div></div>
+  <div class="fine"><a href="mailto:hello@ygdra.ai">hello@ygdra.ai</a><a href="https://www.linkedin.com/company/ygdra-ai/">LinkedIn</a><span>Tämä sivusto ei aseta evästeitä eikä käytä analytiikkaa.</span><span>© 2026 Ygdra</span></div>
 </div></footer>
 </body>
 </html>
