@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="ygd dark" viewBox="0 0 480 766" width="480" height="766" role="img" aria-labelledby="t-h-fig-04-hero-dark d-h-fig-04-hero-dark">
+<svg xmlns="http://www.w3.org/2000/svg" class="ygd dark" viewBox="0 0 480 692" width="480" height="692" role="img" aria-labelledby="t-h-fig-04-hero-dark d-h-fig-04-hero-dark">
 <title id="t-h-fig-04-hero-dark">Work starts with a human-approved intent and ends with learning; a probe ends with a verdict, not a release.</title>
 <desc id="d-h-fig-04-hero-dark">Six stages in a row: intent, specify, build, verify, release, learn. After verify the path splits: a probe ends with a verdict; a deliverable continues to release and learn, which loops back to intent. Verify is highlighted.</desc>
 <metadata>generator: tools/build_figures.py · data: tools/data/fig04_lifecycle.json · figure FIG-04 · level hero · theme dark · claims C-04, C-03 · v1.3 2026-12-04</metadata>
@@ -27,47 +27,48 @@
 .ygd .mi{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:14px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
 .ygd .halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
 .ygd .halop{paint-order:stroke;stroke:var(--panel);stroke-width:4px;stroke-linejoin:round}
+.ygd .built,.ygd .planned{fill:var(--bg);stroke-dasharray:none}
+.ygd .planned{stroke-width:1}
+.ygd .emph{stroke-width:2.5}
+.ygd .ln.planned{fill:none;stroke-width:1.5;stroke-dasharray:none}
+.ygd .hatch{display:none}
 </style>
 <defs><pattern id="h-fig-04-hero-dark" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0,0 L0,7" stroke="var(--ink2)" stroke-width="1.2" stroke-opacity=".55"/></pattern></defs>
-<rect class="bg" x="0" y="0" width="480" height="766"/>
+<rect class="bg" x="0" y="0" width="480" height="692"/>
 <path class="rule" d="M0,0.5 L480,0.5 M0,36.5 L480,36.5"/>
 <text class="mi" x="16" y="24.0">FIG-04 · Flow diagram</text>
 <text class="m" x="464" y="24.0" text-anchor="end">v1.3 · 2026-12-04</text>
-<text class="mi" x="16" y="62.0">ALL PLANNED: DECIDED 03.12.2026, NOT YET IN THE</text>
-<text class="mi" x="16" y="82.0">SCHEMA</text>
-<g class="node"><rect class="planned" x="72.0" y="114.0" width="190.0" height="50.0"/><text class="t" x="82.0" y="139.0">intent</text></g>
-<g class="node"><rect class="planned" x="72.0" y="190.0" width="190.0" height="50.0"/><text class="t" x="82.0" y="215.0">specify</text></g>
-<g class="node"><rect class="planned" x="72.0" y="266.0" width="190.0" height="50.0"/><text class="t" x="82.0" y="291.0">build</text></g>
-<g class="node"><rect class="planned emph" x="72.0" y="342.0" width="190.0" height="50.0"/><text class="t" x="82.0" y="367.0">verify</text></g>
-<circle class="acc" cx="262.0" cy="342.0" r="7"/>
-<g class="node"><rect class="planned" x="72.0" y="418.0" width="190.0" height="64.0"/><text class="m" x="82.0" y="438.0">DECISION</text><text class="t" x="82.0" y="463.0">track?</text></g>
-<g class="node"><rect class="planned" x="72.0" y="508.0" width="190.0" height="50.0"/><text class="t" x="82.0" y="533.0">release</text></g>
-<g class="node"><rect class="planned" x="72.0" y="584.0" width="190.0" height="50.0"/><text class="t" x="82.0" y="609.0">learn</text></g>
-<path class="ln planned" d="M167.0,164.0 L167.0,190.0"/>
-<path class="head" d="M158.0,181.0 L167.0,190.0 L176.0,181.0"/>
-<path class="ln planned" d="M167.0,240.0 L167.0,266.0"/>
-<path class="head" d="M158.0,257.0 L167.0,266.0 L176.0,257.0"/>
-<path class="ln planned" d="M167.0,316.0 L167.0,342.0"/>
-<path class="head" d="M158.0,333.0 L167.0,342.0 L176.0,333.0"/>
-<path class="ln planned" d="M167.0,392.0 L167.0,418.0"/>
-<path class="head" d="M158.0,409.0 L167.0,418.0 L176.0,409.0"/>
-<path class="ln planned" d="M167.0,482.0 L167.0,508.0"/>
-<path class="head" d="M158.0,499.0 L167.0,508.0 L176.0,499.0"/>
-<path class="ln planned" d="M167.0,558.0 L167.0,584.0"/>
-<path class="head" d="M158.0,575.0 L167.0,584.0 L176.0,575.0"/>
-<g class="node"><rect class="planned" x="322.0" y="419.5" width="142.0" height="61.0"/><text class="m" x="332.0" y="439.5">PROBE ENDS</text><text class="t" x="332.0" y="464.5">verdict</text></g>
-<path class="ln planned" d="M262.0,450.0 L322.0,450.0"/>
-<path class="head" d="M313.0,441.0 L322.0,450.0 L313.0,459.0"/>
-<text class="si halo" x="292.0" y="441.0" text-anchor="middle">probe</text>
-<text class="si halo" x="183.0" y="501.0">deliverable</text>
-<path class="ln planned" d="M72.0,609.0 L34.0,609.0 L34.0,139.0 L72.0,139.0"/>
-<path class="head" d="M63.0,130.0 L72.0,139.0 L63.0,148.0"/>
-<path class="rule" d="M16.0,646.0 L464.0,646.0"/>
-<rect class="planned" x="16.0" y="652.0" width="28" height="14"/>
-<text class="si" x="54.0" y="664.0">Dashed: Planned, not built</text>
-<path class="ln" d="M16.0,688.0 L44.0,688.0"/>
-<path class="head" d="M35.0,679.0 L44.0,688.0 L35.0,697.0"/>
-<text class="si" x="54.0" y="692.0">Arrow: time (order of stages)</text>
-<text class="si" x="16.0" y="720.0">Dot and heavy outline: verify</text>
-<text class="s" x="464" y="752" text-anchor="end">Labels as of 4 December 2026.</text>
+<g class="node"><rect class="planned" x="72.0" y="68.0" width="190.0" height="50.0"/><text class="t" x="82.0" y="93.0">intent</text></g>
+<g class="node"><rect class="planned" x="72.0" y="144.0" width="190.0" height="50.0"/><text class="t" x="82.0" y="169.0">specify</text></g>
+<g class="node"><rect class="planned" x="72.0" y="220.0" width="190.0" height="50.0"/><text class="t" x="82.0" y="245.0">build</text></g>
+<g class="node"><rect class="planned emph" x="72.0" y="296.0" width="190.0" height="50.0"/><text class="t" x="82.0" y="321.0">verify</text></g>
+<circle class="acc" cx="262.0" cy="296.0" r="7"/>
+<g class="node"><rect class="planned" x="72.0" y="372.0" width="190.0" height="64.0"/><text class="m" x="82.0" y="392.0">DECISION</text><text class="t" x="82.0" y="417.0">track?</text></g>
+<g class="node"><rect class="planned" x="72.0" y="462.0" width="190.0" height="50.0"/><text class="t" x="82.0" y="487.0">release</text></g>
+<g class="node"><rect class="planned" x="72.0" y="538.0" width="190.0" height="50.0"/><text class="t" x="82.0" y="563.0">learn</text></g>
+<path class="ln planned" d="M167.0,118.0 L167.0,144.0"/>
+<path class="head" d="M158.0,135.0 L167.0,144.0 L176.0,135.0"/>
+<path class="ln planned" d="M167.0,194.0 L167.0,220.0"/>
+<path class="head" d="M158.0,211.0 L167.0,220.0 L176.0,211.0"/>
+<path class="ln planned" d="M167.0,270.0 L167.0,296.0"/>
+<path class="head" d="M158.0,287.0 L167.0,296.0 L176.0,287.0"/>
+<path class="ln planned" d="M167.0,346.0 L167.0,372.0"/>
+<path class="head" d="M158.0,363.0 L167.0,372.0 L176.0,363.0"/>
+<path class="ln planned" d="M167.0,436.0 L167.0,462.0"/>
+<path class="head" d="M158.0,453.0 L167.0,462.0 L176.0,453.0"/>
+<path class="ln planned" d="M167.0,512.0 L167.0,538.0"/>
+<path class="head" d="M158.0,529.0 L167.0,538.0 L176.0,529.0"/>
+<g class="node"><rect class="planned" x="322.0" y="373.5" width="142.0" height="61.0"/><text class="m" x="332.0" y="393.5">PROBE ENDS</text><text class="t" x="332.0" y="418.5">verdict</text></g>
+<path class="ln planned" d="M262.0,404.0 L322.0,404.0"/>
+<path class="head" d="M313.0,395.0 L322.0,404.0 L313.0,413.0"/>
+<text class="si halo" x="292.0" y="395.0" text-anchor="middle">probe</text>
+<text class="si halo" x="183.0" y="455.0">deliverable</text>
+<path class="ln planned" d="M72.0,563.0 L34.0,563.0 L34.0,93.0 L72.0,93.0"/>
+<path class="head" d="M63.0,84.0 L72.0,93.0 L63.0,102.0"/>
+<path class="rule" d="M16.0,600.0 L464.0,600.0"/>
+<path class="ln" d="M16.0,614.0 L44.0,614.0"/>
+<path class="head" d="M35.0,605.0 L44.0,614.0 L35.0,623.0"/>
+<text class="si" x="54.0" y="618.0">Arrow: time (order of stages)</text>
+<text class="si" x="16.0" y="646.0">Dot and heavy outline: verify</text>
+<text class="s" x="464" y="678" text-anchor="end">Labels as of 4 December 2026.</text>
 </svg>

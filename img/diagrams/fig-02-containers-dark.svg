@@ -15,7 +15,7 @@
 .ygd .life{stroke:var(--ash);stroke-width:1;stroke-dasharray:12 3 2 3;fill:none}
 .ygd .rule{stroke:var(--edge);stroke-width:1;fill:none}
 .ygd .ln{fill:none;stroke:var(--ink);stroke-width:1.5}
-.ygd .ln.des{stroke-dasharray:6 4}
+.ygd .ln.des{}
 .ygd .ln.dot{stroke-dasharray:1.5 4}
 .ygd .ln.out{stroke:var(--ink2);stroke-dasharray:12 5}
 .ygd .head{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linejoin:miter;stroke-linecap:square}
@@ -35,14 +35,14 @@
 <path class="rule" d="M0,0.5 L1152,0.5 M0,32.5 L1152,32.5"/>
 <text class="m12i" x="24" y="21">FIG-02 · Inside one customer installation</text>
 <text class="m12" x="1128" y="21" text-anchor="end">v1 · 2026-12-02</text>
-<text class="m12i" x="24" y="52">C4 LEVEL 2 · SIX NUMBERED TRUST BOUNDARIES · SOLID LINES DEMONSTRATED ON SYNTHETIC DATA</text>
+<text class="m12i" x="24" y="52">C4 LEVEL 2 · SIX NUMBERED TRUST BOUNDARIES</text>
 <rect class="bnd" x="188" y="96" width="680" height="584"/>
 <rect class="bg" x="198" y="87" width="210" height="18"/>
 <text class="m12" x="204" y="100">One customer installation</text>
 <g class="node" data-node="0"><rect class="panel" x="212" y="116" width="632" height="84"/><text class="m12" x="222" y="134">Files</text><text class="s14" x="222" y="152">Data contract and agent registry</text><text class="s12" x="222" y="172">Files in version control. The contract generates the loader tables, the read API and the</text><text class="s12" x="222" y="188">door's tools; the registry admits agents.</text></g>
 <g class="node" data-node="1"><rect class="panel" x="212" y="244" width="128" height="104"/><text class="m12" x="222" y="262">Container</text><text class="s14" x="222" y="280">Loader</text><text class="s12" x="222" y="300">checks and</text><text class="s12" x="222" y="316">loads capture</text><text class="s12" x="222" y="332">sets</text></g>
 <g class="node" data-node="2"><rect class="panel" x="380" y="244" width="128" height="104"/><text class="m12" x="390" y="262">Data store</text><text class="s14" x="390" y="280">History store</text><text class="s12" x="390" y="300">insert-only;</text><text class="s12" x="390" y="316">as-of reads</text></g>
-<g class="node" data-node="3"><rect class="panel" x="548" y="244" width="128" height="104"/><text class="m12" x="558" y="262">Container</text><text class="s14" x="558" y="280">Read API</text><text class="s12" x="558" y="300">GET only. Next:</text><text class="s12" x="558" y="316">logs like the</text><text class="s12" x="558" y="332">door</text></g>
+<g class="node" data-node="3"><rect class="panel" x="548" y="244" width="128" height="104"/><text class="m12" x="558" y="262">Container</text><text class="s14" x="558" y="280">Read API</text><text class="s12" x="558" y="300">GET only</text></g>
 <g class="node" data-node="4"><rect class="panel" x="716" y="244" width="128" height="104"/><text class="m12" x="726" y="262">Container</text><text class="s14" x="726" y="280">Read-only</text><text class="s14" x="726" y="298">door</text><text class="s12" x="726" y="318">MCP; a local</text><text class="s12" x="726" y="334">process</text></g>
 <circle class="acc" cx="844" cy="244" r="6"/>
 <path class="ln" d="M276,200 L276,244"/>
@@ -115,14 +115,12 @@
 <g class="co"><rect class="plain" x="576" y="898" width="20" height="20"/><text class="m12i" x="586" y="912" text-anchor="middle">6</text></g>
 <text class="s12i" x="604" y="912">The build and deploy pipeline delivers policy-checked templates.</text>
 <path class="rule" d="M24,944 L1128,944"/>
-<path class="ln" d="M24,958 L60,958"/>
-<text class="s12i" x="68" y="962">Demonstrated on synthetic data</text>
-<path class="ln dot" d="M309.9,958 L345.9,958"/>
-<text class="s12i" x="353.9" y="962">By reference</text>
-<path class="ln out" d="M464.7,958 L500.7,958"/>
-<text class="s12i" x="508.7" y="962">Outside Ygdra Core</text>
-<rect class="bnd" x="660.9" y="952" width="36" height="12"/>
-<text class="s12i" x="704.9" y="962">Trust boundary</text>
-<text class="s12i" x="829.5" y="962">Orange dot: the door</text>
+<path class="ln dot" d="M24,958 L60,958"/>
+<text class="s12i" x="68" y="962">By reference</text>
+<path class="ln out" d="M178.8,958 L214.8,958"/>
+<text class="s12i" x="222.8" y="962">Outside Ygdra Core</text>
+<rect class="bnd" x="375" y="952" width="36" height="12"/>
+<text class="s12i" x="419" y="962">Trust boundary</text>
+<text class="s12i" x="543.6" y="962">Orange dot: the door</text>
 <text class="s12" x="1128" y="1004" text-anchor="end">Labels as of 2 December 2026.</text>
 </svg>

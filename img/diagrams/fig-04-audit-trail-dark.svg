@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="ygd dark" viewBox="0 0 1152 1222" width="1152" height="1222" role="img" aria-labelledby="t d">
 <title id="t">One call, its log row and its replay</title>
-<desc id="d">A sequence diagram of one agent call, its log row and a replay. The agent host starts the door with an agent id and token; the door checks the registry. After listing tools, the host calls a read tool and the door checks tool, role, purpose and arguments. If refused, it writes a refusal row and returns an error with nothing read. If allowed, it reads at a committed load, hashes the answer and inserts the log row before answering; if that write fails, no answer is sent. Next: a command that replays the call against the same load and compares the answer hash.</desc>
+<desc id="d">A sequence diagram of one agent call, its log row and a replay. The agent host starts the door with an agent id and token; the door checks the registry. After listing tools, the host calls a read tool and the door checks tool, role, purpose and arguments. If refused, it writes a refusal row and returns an error with nothing read. If allowed, it reads at a committed load, hashes the answer and inserts the log row before answering; if that write fails, no answer is sent. Planned: a command that replays the call against the same load and compares the answer hash.</desc>
 <style>.ygd{--bg:#eeebe3;--ink:#15140f;--ink2:#5c5a53;--edge:#15140f;--panel:#e5e2db;--acc:#ff5a1f;--accink:#b8390a;--ok:#656e54;--warn:#9e4e2a;--ash:#6e6c64}
 @media (prefers-color-scheme:dark){.ygd:not(.light){--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}}
 .ygd.dark{--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}
@@ -15,7 +15,7 @@
 .ygd .life{stroke:var(--ash);stroke-width:1;stroke-dasharray:12 3 2 3;fill:none}
 .ygd .rule{stroke:var(--edge);stroke-width:1;fill:none}
 .ygd .ln{fill:none;stroke:var(--ink);stroke-width:1.5}
-.ygd .ln.des{stroke-dasharray:6 4}
+.ygd .ln.des{}
 .ygd .ln.dot{stroke-dasharray:1.5 4}
 .ygd .ln.out{stroke:var(--ink2);stroke-dasharray:12 5}
 .ygd .head{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linejoin:miter;stroke-linecap:square}
@@ -35,7 +35,7 @@
 <path class="rule" d="M0,0.5 L1152,0.5 M0,32.5 L1152,32.5"/>
 <text class="m12i" x="24" y="21">FIG-04 · One call, its log row and its replay</text>
 <text class="m12" x="1128" y="21" text-anchor="end">v1 · 2026-12-02</text>
-<text class="m12i" x="24" y="52">SEQUENCE · SOLID LINES DEMONSTRATED ON SYNTHETIC DATA · DASHED LINES: NEXT</text>
+<text class="m12i" x="24" y="52">SEQUENCE</text>
 <g class="node" data-node="0"><rect class="plain" x="32" y="68" width="136" height="52"/><text class="s14" x="42" y="90">Your agent</text><text class="s14" x="42" y="108">host</text></g>
 <g class="node" data-node="1"><rect class="plain" x="262" y="68" width="136" height="52"/><text class="s14" x="272" y="90">Read-only door</text></g>
 <g class="node" data-node="2"><rect class="plain" x="472" y="68" width="136" height="52"/><text class="s14" x="482" y="90">Agent registry</text><text class="s14" x="482" y="108">files</text></g>
@@ -118,18 +118,14 @@
 <text class="s12i halo" x="985" y="990" text-anchor="middle">read the logged row</text>
 <path class="ln des" d="M1060,1032 L330,1032"/>
 <path class="head" d="M338,1024 L330,1032 L338,1040"/>
-<text class="s12i halo" x="695" y="1024" text-anchor="middle">Next: replay with the same arguments and load id</text>
+<text class="s12i halo" x="695" y="1024" text-anchor="middle">replay with the same arguments and load id</text>
 <path class="ln des" d="M330,1066 L730,1066"/>
 <path class="head" d="M722,1058 L730,1066 L722,1074"/>
-<text class="s12i halo" x="530" y="1058" text-anchor="middle">Next: read at the same load</text>
+<text class="s12i halo" x="530" y="1058" text-anchor="middle">read at the same load</text>
 <path class="ln des" d="M330,1100 L1060,1100"/>
 <path class="head" d="M1052,1092 L1060,1100 L1052,1108"/>
-<text class="s12i halo" x="695" y="1092" text-anchor="middle">Next: answer hash matches, or differs</text>
+<text class="s12i halo" x="695" y="1092" text-anchor="middle">answer hash matches, or differs</text>
 <path class="rule" d="M24,1144 L1128,1144"/>
-<path class="ln" d="M24,1158 L60,1158"/>
-<text class="s12i" x="68" y="1162">Demonstrated on synthetic data</text>
-<path class="ln des" d="M309.9,1158 L345.9,1158"/>
-<text class="s12i" x="353.9" y="1162">Next: planned, not yet built</text>
-<text class="s12i" x="575.1" y="1162">Orange dot: the log row, written before the answer leaves</text>
+<text class="s12i" x="24" y="1162">Orange dot: the log row, written before the answer leaves</text>
 <text class="s12" x="1128" y="1204" text-anchor="end">Labels as of 2 December 2026.</text>
 </svg>

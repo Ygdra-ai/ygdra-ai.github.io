@@ -1,0 +1,25 @@
+# Ygdra
+
+> Ygdra helps industrial engineering and manufacturing companies give their AI agents one official truth under the company’s own control, with its full history. The idea is called context sovereignty. Each page ends with a status table that says what is Planned (designed) or Demonstrated (can be shown on synthetic data).
+
+## Pages
+
+- [https://ygdra.ai/](https://ygdra.ai/): Home: what Ygdra is, in one screen
+- [https://ygdra.ai/how-it-works/](https://ygdra.ai/how-it-works/): How Ygdra Core works: the governed read-only door for AI agents, with diagrams and the evidence ladder
+- [https://ygdra.ai/papers/](https://ygdra.ai/papers/): All papers and notes
+- [https://ygdra.ai/notes/](https://ygdra.ai/notes/): All notes
+- [https://ygdra.ai/papers/records-that-outlast-the-tools/](https://ygdra.ai/papers/records-that-outlast-the-tools/): Design proposal: records that stay complete and checkable through changes of AI tools and of cryptography
+- [https://ygdra.ai/papers/operating-model/](https://ygdra.ai/papers/operating-model/): How people and AI agents work together: one door for decisions, one record
+- [https://ygdra.ai/notes/two-questions-after-a-week-of-ai-news/](https://ygdra.ai/notes/two-questions-after-a-week-of-ai-news/): Note of 8 December 2026 on AI and encryption, and on agents that leave their task
+- [https://ygdra.ai/notes/quality-systems-govern-agents/](https://ygdra.ai/notes/quality-systems-govern-agents/): Note: quality-system rules that fit AI agents
+- [https://ygdra.ai/questions/](https://ygdra.ai/questions/): Questions and answers on agents, data, hosting, exit and licences
+- [https://ygdra.ai/licensing/](https://ygdra.ai/licensing/): Licences: Apache License 2.0 and Business Source License 1.1
+- [https://ygdra.ai/context-sovereignty/](https://ygdra.ai/context-sovereignty/): The idea of context sovereignty, with its four-question test
+- [https://ygdra.ai/levels/](https://ygdra.ai/levels/): Three competitive advantage levels of AI
+- [https://ygdra.ai/glossary/](https://ygdra.ai/glossary/): Terms
+- [https://ygdra.ai/about/](https://ygdra.ai/about/): About Ygdra
+- [https://ygdra.ai/contact/](https://ygdra.ai/contact/): Contact
+
+## Contact
+
+- hello@ygdra.ai

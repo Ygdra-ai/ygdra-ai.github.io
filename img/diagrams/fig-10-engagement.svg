@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="ygd" viewBox="0 0 1152 1018" width="1152" height="1018" role="img" aria-labelledby="t d">
 <title id="t">A first engagement, from entry gates to day 30 after exit</title>
-<desc id="d">A swimlane diagram, labelled Planned, of a first engagement from entry gates to day 30 after exit. The delivery lead checks eight gates: one source, one owner, read-only access, no person-level data, one question, a trusted check, a sponsor, a fit with the scope. The sponsor signs a charter naming success, the decision rule, the exit and data after a stop. The platform engineer installs and connects one source view and sign-in. Tests run refusal cases and agreed questions on a sealed hold-out set. The sponsor decides: go, extend once, or stop. A dry-run drill comes midway, a final drill at exit, and a check at day 30.</desc>
+<desc id="d">A swimlane diagram, of a first engagement from entry gates to day 30 after exit. The delivery lead checks eight gates: one source, one owner, read-only access, no person-level data, one question, a trusted check, a sponsor, a fit with the scope. The sponsor signs a charter naming success, the decision rule, the exit and data after a stop. The platform engineer installs and connects one source view and sign-in. Tests run refusal cases and agreed questions on a sealed hold-out set. The sponsor decides: go, extend once, or stop. A dry-run drill comes midway, a final drill at exit, and a check at day 30.</desc>
 <style>.ygd{--bg:#eeebe3;--ink:#15140f;--ink2:#5c5a53;--edge:#15140f;--panel:#e5e2db;--acc:#ff5a1f;--accink:#b8390a;--ok:#656e54;--warn:#9e4e2a;--ash:#6e6c64}
 @media (prefers-color-scheme:dark){.ygd:not(.light){--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}}
 .ygd.dark{--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}
@@ -15,7 +15,7 @@
 .ygd .life{stroke:var(--ash);stroke-width:1;stroke-dasharray:12 3 2 3;fill:none}
 .ygd .rule{stroke:var(--edge);stroke-width:1;fill:none}
 .ygd .ln{fill:none;stroke:var(--ink);stroke-width:1.5}
-.ygd .ln.des{stroke-dasharray:6 4}
+.ygd .ln.des{}
 .ygd .ln.dot{stroke-dasharray:1.5 4}
 .ygd .ln.out{stroke:var(--ink2);stroke-dasharray:12 5}
 .ygd .head{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linejoin:miter;stroke-linecap:square}
@@ -35,7 +35,7 @@
 <path class="rule" d="M0,0.5 L1152,0.5 M0,32.5 L1152,32.5"/>
 <text class="m12i" x="24" y="21">FIG-10 · A first engagement, from entry gates to day 30 after exit</text>
 <text class="m12" x="1128" y="21" text-anchor="end">v1 · 2026-12-02</text>
-<text class="m12i" x="24" y="52">DESIGNED · THE EXIT IS REHEARSED BEFORE IT IS NEEDED</text>
+<text class="m12i" x="24" y="52">THE EXIT IS REHEARSED BEFORE IT IS NEEDED</text>
 <rect class="laneband" x="24" y="72" width="1104" height="150"/>
 <rect class="lane" x="24" y="72" width="1104" height="150"/>
 <text class="m12" x="34" y="94">Sponsor</text>
@@ -98,10 +98,8 @@
 <g class="co"><rect class="plain" x="852" y="900" width="20" height="20"/><text class="m12i" x="862" y="914" text-anchor="middle">8</text></g>
 <text class="s12i" x="880" y="914">It fits the scope.</text>
 <path class="rule" d="M24,940 L1128,940"/>
-<path class="ln des" d="M24,954 L60,954"/>
-<text class="s12i" x="68" y="958">Planned</text>
-<rect class="gate" x="144.3" y="947" width="36" height="14"/>
-<text class="s12i" x="188.3" y="958">A person decides</text>
-<text class="s12i" x="326.7" y="958">Orange dot: the readout, go, extend once, or stop</text>
+<rect class="gate" x="24" y="947" width="36" height="14"/>
+<text class="s12i" x="68" y="958">A person decides</text>
+<text class="s12i" x="206.4" y="958">Orange dot: the readout, go, extend once, or stop</text>
 <text class="s12" x="1128" y="1000" text-anchor="end">Labels as of 2 December 2026.</text>
 </svg>

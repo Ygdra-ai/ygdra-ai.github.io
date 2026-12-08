@@ -582,3 +582,21 @@ html{scroll-padding-top:132px}
 .device-strip.ringstrip img{position:absolute;left:50%;top:0;width:2400px;height:320px;max-width:none;transform:translateX(-50%)}
 @media (max-width:599px){.device-strip.ringstrip{height:280px}.device-strip.ringstrip img{width:600px;height:280px}}
 body.home::before{display:none}
+
+/* YGD-D-0115: status is quiet in the page and lives in one table at the end */
+.ev,.ev-planned,.ev-demonstrated{border:0;background:transparent;color:var(--ink-2);padding:0;height:auto;font:500 12px/16px var(--mono)}
+.fig-status{display:inline-block;margin-left:8px;font:500 12px/16px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+.status-sec{padding:64px 0;border-top:1px solid var(--line)}
+.status-sec h2{font:500 14px/20px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);margin:0 0 16px}
+.status-note{font-size:16px;line-height:24px;color:var(--ink-2);max-width:44rem;margin:0 0 24px}
+.status-sec .tbl{font-size:16px;line-height:24px}
+.status-sec .tbl tbody th{font-weight:400}
+.status-sec .tbl td:last-child{color:var(--ink-2);white-space:normal;min-width:11rem}
+
+/* first screen B (owner 08.12.2026 18:35): the problem line is the headline, the opening line follows, the systems are named */
+.aud-l{font:500 14px/20px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);margin:0 0 20px}
+.lead.long{font-size:clamp(40px,4.6vw,60px);line-height:1.08}
+.claim2{font:400 clamp(28px,3vw,36px)/1.15 var(--serif);margin:24px 0 0}
+.sys{font:500 14px/20px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin:28px 0 0}
+.sys abbr{text-decoration:none;border:1px solid var(--line);border-radius:2px;padding:3px 8px;margin:0 2px}
+.tag{border:0;padding:0;height:auto;display:block}

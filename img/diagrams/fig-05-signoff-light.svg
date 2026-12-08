@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="ygd light" viewBox="0 0 1152 1180" width="1152" height="1180" role="img" aria-labelledby="t d">
 <title id="t">Contract lifecycle and sign-off</title>
-<desc id="d">A swimlane diagram, labelled Planned, of how a data contract is signed and switched on, across six roles. The requester states one question and one purpose; a gate asks whether to draft, default no. The developer drafts on synthetic data and runs checks. The data owner reads the contract sheet; the data-protection role checks personal-data views. Then a person, the data owner, signs the version, consumers, purposes and review date; real data enters only here. The platform owner writes the registry entry and tests refused cases. The steward reviews monthly; any change returns to the reading step. At the end the data owner retires the purposes.</desc>
+<desc id="d">A swimlane diagram, of how a data contract is signed and switched on, across six roles. The requester states one question and one purpose; a gate asks whether to draft, default no. The developer drafts on synthetic data and runs checks. The data owner reads the contract sheet; the data-protection role checks personal-data views. Then a person, the data owner, signs the version, consumers, purposes and review date; real data enters only here. The platform owner writes the registry entry and tests refused cases. The steward reviews monthly; any change returns to the reading step. At the end the data owner retires the purposes.</desc>
 <style>.ygd{--bg:#eeebe3;--ink:#15140f;--ink2:#5c5a53;--edge:#15140f;--panel:#e5e2db;--acc:#ff5a1f;--accink:#b8390a;--ok:#656e54;--warn:#9e4e2a;--ash:#6e6c64}
 @media (prefers-color-scheme:dark){.ygd:not(.light){--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}}
 .ygd.dark{--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}
@@ -15,7 +15,7 @@
 .ygd .life{stroke:var(--ash);stroke-width:1;stroke-dasharray:12 3 2 3;fill:none}
 .ygd .rule{stroke:var(--edge);stroke-width:1;fill:none}
 .ygd .ln{fill:none;stroke:var(--ink);stroke-width:1.5}
-.ygd .ln.des{stroke-dasharray:6 4}
+.ygd .ln.des{}
 .ygd .ln.dot{stroke-dasharray:1.5 4}
 .ygd .ln.out{stroke:var(--ink2);stroke-dasharray:12 5}
 .ygd .head{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linejoin:miter;stroke-linecap:square}
@@ -35,7 +35,6 @@
 <path class="rule" d="M0,0.5 L1152,0.5 M0,32.5 L1152,32.5"/>
 <text class="m12i" x="24" y="21">FIG-05 · Contract lifecycle and sign-off</text>
 <text class="m12" x="1128" y="21" text-anchor="end">v1 · 2026-12-02</text>
-<text class="m12i" x="24" y="52">DESIGNED · EVERY LINE IS DASHED · NO STEP IS AVAILABLE AS A PRODUCT FEATURE YET</text>
 <rect class="laneband" x="24" y="72" width="1104" height="160"/>
 <rect class="lane" x="24" y="72" width="1104" height="160"/>
 <text class="m12" x="34" y="94">Requester</text>
@@ -90,14 +89,12 @@
 <text class="s12i halo" x="420" y="944">back to Read on any change</text>
 <text class="s12i" x="24" y="1060">Gate defaults: go to draft, no · sheet complete, no · sign, never signed by default · switch on, off.</text>
 <path class="rule" d="M24,1102 L1128,1102"/>
-<path class="ln des" d="M24,1116 L60,1116"/>
-<text class="s12i" x="68" y="1120">Planned</text>
-<path class="ln dot" d="M144.3,1116 L180.3,1116"/>
-<text class="s12i" x="188.3" y="1120">Document handed over</text>
-<rect class="gate" x="354.3" y="1109" width="36" height="14"/>
-<text class="s12i" x="398.3" y="1120">Gate: a person decides</text>
-<rect class="docbox" x="578.1" y="1109" width="36" height="14"/>
-<text class="s12i" x="622.1" y="1120">Document</text>
-<text class="s12i" x="705.3" y="1120">Orange dot: a person signs</text>
+<path class="ln dot" d="M24,1116 L60,1116"/>
+<text class="s12i" x="68" y="1120">Document handed over</text>
+<rect class="gate" x="234" y="1109" width="36" height="14"/>
+<text class="s12i" x="278" y="1120">Gate: a person decides</text>
+<rect class="docbox" x="457.8" y="1109" width="36" height="14"/>
+<text class="s12i" x="501.8" y="1120">Document</text>
+<text class="s12i" x="585" y="1120">Orange dot: a person signs</text>
 <text class="s12" x="1128" y="1162" text-anchor="end">Labels as of 2 December 2026.</text>
 </svg>

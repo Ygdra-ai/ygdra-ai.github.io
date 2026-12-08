@@ -3,25 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Glossary · Ygdra</title>
+<title>Glossary: context sovereignty, AI agent governance · Ygdra</title>
 <meta name="description" content="The terms we use, one definition each: context sovereignty, the competitive advantage levels of AI, compounding context, tacit knowledge, the record, one door.">
 <meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://ygdra.ai/glossary/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ygdra">
 <meta property="og:locale" content="en_GB">
-<meta property="og:title" content="Glossary · Ygdra">
+<meta property="og:title" content="Glossary: context sovereignty, AI agent governance · Ygdra">
 <meta property="og:description" content="The terms we use, one definition each: context sovereignty, the competitive advantage levels of AI, compounding context, tacit knowledge, the record, one door.">
 <meta property="og:url" content="https://ygdra.ai/glossary/">
-<meta property="og:image" content="https://ygdra.ai/img/share-1200x627.png">
+<meta property="og:image" content="https://ygdra.ai/img/share-v2-1200x627.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="627">
 <meta property="og:image:alt" content="Context sovereignty. Your understanding stays yours. The Ygdra device: a gold tree drawn as an engineering ground section, reaching down to three water shafts.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Glossary · Ygdra">
+<meta name="twitter:title" content="Glossary: context sovereignty, AI agent governance · Ygdra">
 <meta name="twitter:description" content="The terms we use, one definition each: context sovereignty, the competitive advantage levels of AI, compounding context, tacit knowledge, the record, one door.">
-<meta name="twitter:image" content="https://ygdra.ai/img/share-1200x627.png">
+<meta name="twitter:image" content="https://ygdra.ai/img/share-v2-1200x627.png">
 <meta name="twitter:image:alt" content="Context sovereignty. Your understanding stays yours. The Ygdra device: a gold tree drawn as an engineering ground section, reaching down to three water shafts.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -46,7 +46,7 @@
 
 <main id="main" class="doc"><div class="wrap">
   <header class="doc-head">
-    <p class="tb"><span>YGD · GLOSSARY-00</span><span class="tb-title" aria-hidden="true">Glossary</span><span>Web v2.0</span><span>2026-12-08</span></p>
+    <p class="tb"><span>YGD · GLOSSARY-00</span><span class="tb-title" aria-hidden="true">Glossary</span><span>Web v2.3</span><span>2026-12-08</span></p>
     <h1 class="doc-title">Glossary</h1>
     <p class="standfirst">One definition per term, so that every text uses them the same way. Terms marked “own term” are ones we define and intend to be known for.</p>
   </header>
@@ -122,7 +122,7 @@
         <span class="no">G-10</span>
         <div><h2 class="term">Evidence label</h2></div>
         <div class="def">
-          <p>The small label on a claim: Planned, Demonstrated, and later Tested, Pilot and In use. A claim moves up only when its record exists. <a href="/how-it-works/#ladder">The ladder</a>.</p>
+          <p>The level of a claim, listed in the status table at the end of each page: Planned, Demonstrated, and later Tested, Pilot and In use. A claim moves up only when its record exists. <a href="/how-it-works/#ladder">The ladder</a>.</p>
         </div>
       </li>
       <li id="capture-set">
@@ -151,6 +151,48 @@
         <div><h2 class="term">Call log</h2></div>
         <div class="def">
           <p>The record of every answer and refusal at the door: one row per call, written before the answer is sent, insert-only. A row holds the caller, the tool, the arguments, the outcome and a hash of the answer.</p>
+        </div>
+      </li>
+      <li id="crypto-agility">
+        <span class="no">G-15</span>
+        <div><h2 class="term">Crypto-agility</h2></div>
+        <div class="def">
+          <p>The ability to replace a cryptographic algorithm without rewriting what it protects. For a record: each signature names its algorithm, and a new signature can be added while the old proof is kept. <a href="/papers/records-that-outlast-the-tools/#h-crypto">In the paper</a>.</p>
+        </div>
+      </li>
+      <li id="post-quantum-cryptography">
+        <span class="no">G-16</span>
+        <div><h2 class="term">Post-quantum cryptography</h2></div>
+        <div class="def">
+          <p>Algorithms designed to resist attack by a quantum computer. NIST published the first standards in August 2024, among them ML-DSA for signatures (FIPS 204). <a href="https://csrc.nist.gov/pubs/fips/204/final">csrc.nist.gov</a></p>
+        </div>
+      </li>
+      <li id="hybrid-signature">
+        <span class="no">G-17</span>
+        <div><h2 class="term">Hybrid signature</h2></div>
+        <div class="def">
+          <p>A classical signature and a post-quantum signature on the same record. If one of the two algorithms is broken or withdrawn, the other still stands.</p>
+        </div>
+      </li>
+      <li id="least-privilege">
+        <span class="no">G-18</span>
+        <div><h2 class="term">Least privilege for agents</h2></div>
+        <div class="def">
+          <p>An agent gets only the access its task needs. At Ygdra’s door that means read tools only, and only for the purposes the agent is registered for. <a href="/how-it-works/">How it works</a>.</p>
+        </div>
+      </li>
+      <li id="agent-registry">
+        <span class="no">G-19</span>
+        <div><h2 class="term">Agent registry</h2></div>
+        <div class="def">
+          <p>The list of agents allowed to use the door, each with its purposes. An agent that is not on the list, or has been removed from it, does not start.</p>
+        </div>
+      </li>
+      <li id="audit-trail">
+        <span class="no">G-20</span>
+        <div><h2 class="term">Audit trail</h2></div>
+        <div class="def">
+          <p>The record of who asked what, and what was answered. At Ygdra’s door: one log row per answer, written before the answer leaves, in a log that accepts inserts only. See also <a href="#call-log">Call log</a>.</p>
         </div>
       </li>
     </ol>

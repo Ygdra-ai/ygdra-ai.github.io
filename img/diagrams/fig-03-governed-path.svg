@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="ygd" viewBox="0 0 1152 994" width="1152" height="994" role="img" aria-labelledby="t d">
 <title id="t">The governed path, with trust boundaries</title>
-<desc id="d">A data-flow diagram of the governed path from source system to agent, with trust boundaries as dash-dot frames. Capture feeds a check-load-verify step that refuses any mismatch; the insert-only history store never rewrites; an as-of read serves committed loads only. The as-of read feeds the read-only door and the read API. The door writes one row per answer, with its hash, to the call log and returns the answer to your agent host; the read API returns pages to your program. The agent host sends answer rows to a model provider, outside Ygdra Core. The auditor reads the call log by query; one auditor view is Next.</desc>
+<desc id="d">A data-flow diagram of the governed path from source system to agent, with trust boundaries as dash-dot frames. Capture feeds a check-load-verify step that refuses any mismatch; the insert-only history store never rewrites; an as-of read serves committed loads only. The as-of read feeds the read-only door and the read API. The door writes one row per answer, with its hash, to the call log and returns the answer to your agent host; the read API returns pages to your program. The agent host sends answer rows to a model provider, outside Ygdra Core. The auditor reads the call log by query; one auditor view is planned.</desc>
 <style>.ygd{--bg:#eeebe3;--ink:#15140f;--ink2:#5c5a53;--edge:#15140f;--panel:#e5e2db;--acc:#ff5a1f;--accink:#b8390a;--ok:#656e54;--warn:#9e4e2a;--ash:#6e6c64}
 @media (prefers-color-scheme:dark){.ygd:not(.light){--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}}
 .ygd.dark{--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}
@@ -15,7 +15,7 @@
 .ygd .life{stroke:var(--ash);stroke-width:1;stroke-dasharray:12 3 2 3;fill:none}
 .ygd .rule{stroke:var(--edge);stroke-width:1;fill:none}
 .ygd .ln{fill:none;stroke:var(--ink);stroke-width:1.5}
-.ygd .ln.des{stroke-dasharray:6 4}
+.ygd .ln.des{}
 .ygd .ln.dot{stroke-dasharray:1.5 4}
 .ygd .ln.out{stroke:var(--ink2);stroke-dasharray:12 5}
 .ygd .head{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linejoin:miter;stroke-linecap:square}
@@ -35,7 +35,7 @@
 <path class="rule" d="M0,0.5 L1152,0.5 M0,32.5 L1152,32.5"/>
 <text class="m12i" x="24" y="21">FIG-03 · The governed path, with trust boundaries</text>
 <text class="m12" x="1128" y="21" text-anchor="end">v1 · 2026-12-02</text>
-<text class="m12i" x="24" y="52">DATA FLOW · SOLID LINES DEMONSTRATED ON SYNTHETIC DATA · DASHED LINE: NEXT</text>
+<text class="m12i" x="24" y="52">DATA FLOW</text>
 <rect class="bnd" x="12" y="78" width="364" height="130"/>
 <rect class="bg" x="22" y="69" width="138.72" height="18"/>
 <text class="m12" x="28" y="82">Your source side</text>
@@ -113,16 +113,12 @@
 <text class="s12i" x="604" y="832">Answer rows in a prompt. Governed by your agent platform, outside Ygdra</text>
 <text class="s12i" x="604" y="848">Core.</text>
 <g class="co"><rect class="plain" x="576" y="860" width="20" height="20"/><text class="m12i" x="586" y="874" text-anchor="middle">11</text></g>
-<text class="s12i" x="604" y="874">Read today by query. Next: one auditor view.</text>
+<text class="s12i" x="604" y="874">Read by query, or in one auditor view.</text>
 <path class="rule" d="M24,916 L1128,916"/>
-<path class="ln" d="M24,930 L60,930"/>
-<text class="s12i" x="68" y="934">Demonstrated on synthetic data</text>
-<path class="ln des" d="M309.9,930 L345.9,930"/>
-<text class="s12i" x="353.9" y="934">Next</text>
-<path class="ln out" d="M409.5,930 L445.5,930"/>
-<text class="s12i" x="453.5" y="934">Outside Ygdra Core</text>
-<rect class="bnd" x="605.7" y="924" width="36" height="12"/>
-<text class="s12i" x="649.7" y="934">Trust boundary</text>
-<text class="s12i" x="774.3" y="934">Orange dot: the door</text>
+<path class="ln out" d="M24,930 L60,930"/>
+<text class="s12i" x="68" y="934">Outside Ygdra Core</text>
+<rect class="bnd" x="220.2" y="924" width="36" height="12"/>
+<text class="s12i" x="264.2" y="934">Trust boundary</text>
+<text class="s12i" x="388.8" y="934">Orange dot: the door</text>
 <text class="s12" x="1128" y="976" text-anchor="end">Labels as of 2 December 2026.</text>
 </svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="ygd" viewBox="0 0 1152 1100" width="1152" height="1100" role="img" aria-labelledby="t d">
 <title id="t">An access request at the desk</title>
-<desc id="d">A swimlane diagram, labelled Planned, of an access request at the desk, across six lanes. The requesting agent asks in words; Ygdra Core or the steward seals the request with a hash, returns no data, and names the narrowest view. An optional desk agent may recommend, never for person-level data. The data owner decides, naming the request hash; for person-level data the data-protection role also decides. Only then is one grant written, with an end date of thirty days at most. The door checks the grant before each call and logs its id. No decision within 72 hours means denied and logged.</desc>
+<desc id="d">A swimlane diagram, of an access request at the desk, across six lanes. The requesting agent asks in words; Ygdra Core or the steward seals the request with a hash, returns no data, and names the narrowest view. An optional desk agent may recommend, never for person-level data. The data owner decides, naming the request hash; for person-level data the data-protection role also decides. Only then is one grant written, with an end date of thirty days at most. The door checks the grant before each call and logs its id. No decision within 72 hours means denied and logged.</desc>
 <style>.ygd{--bg:#eeebe3;--ink:#15140f;--ink2:#5c5a53;--edge:#15140f;--panel:#e5e2db;--acc:#ff5a1f;--accink:#b8390a;--ok:#656e54;--warn:#9e4e2a;--ash:#6e6c64}
 @media (prefers-color-scheme:dark){.ygd:not(.light){--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}}
 .ygd.dark{--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}
@@ -15,7 +15,7 @@
 .ygd .life{stroke:var(--ash);stroke-width:1;stroke-dasharray:12 3 2 3;fill:none}
 .ygd .rule{stroke:var(--edge);stroke-width:1;fill:none}
 .ygd .ln{fill:none;stroke:var(--ink);stroke-width:1.5}
-.ygd .ln.des{stroke-dasharray:6 4}
+.ygd .ln.des{}
 .ygd .ln.dot{stroke-dasharray:1.5 4}
 .ygd .ln.out{stroke:var(--ink2);stroke-dasharray:12 5}
 .ygd .head{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linejoin:miter;stroke-linecap:square}
@@ -35,7 +35,7 @@
 <path class="rule" d="M0,0.5 L1152,0.5 M0,32.5 L1152,32.5"/>
 <text class="m12i" x="24" y="21">FIG-06 · An access request at the desk</text>
 <text class="m12" x="1128" y="21" text-anchor="end">v1 · 2026-12-02</text>
-<text class="m12i" x="24" y="52">DESIGNED · EVERY LINE IS DASHED · AN AGENT MAY ASK; A PERSON DECIDES</text>
+<text class="m12i" x="24" y="52">AN AGENT MAY ASK; A PERSON DECIDES</text>
 <rect class="laneband" x="24" y="72" width="1104" height="156"/>
 <rect class="lane" x="24" y="72" width="1104" height="156"/>
 <text class="m12" x="34" y="94">Requesting agent</text>
@@ -89,14 +89,12 @@
 <path class="ln des" d="M960,930 L1052,930 L1052,661"/>
 <path class="head" d="M1044,669 L1052,661 L1060,669"/>
 <path class="rule" d="M24,1022 L1128,1022"/>
-<path class="ln des" d="M24,1036 L60,1036"/>
-<text class="s12i" x="68" y="1040">Planned</text>
-<path class="ln dot" d="M144.3,1036 L180.3,1036"/>
-<text class="s12i" x="188.3" y="1040">Starts the timer</text>
-<rect class="gate" x="326.7" y="1029" width="36" height="14"/>
-<text class="s12i" x="370.7" y="1040">A person decides</text>
-<rect class="docbox" x="509.1" y="1029" width="36" height="14"/>
-<text class="s12i" x="553.1" y="1040">Timer</text>
-<text class="s12i" x="615.6" y="1040">Orange dot: the decision belongs to a person</text>
+<path class="ln dot" d="M24,1036 L60,1036"/>
+<text class="s12i" x="68" y="1040">Starts the timer</text>
+<rect class="gate" x="206.4" y="1029" width="36" height="14"/>
+<text class="s12i" x="250.4" y="1040">A person decides</text>
+<rect class="docbox" x="388.8" y="1029" width="36" height="14"/>
+<text class="s12i" x="432.8" y="1040">Timer</text>
+<text class="s12i" x="495.3" y="1040">Orange dot: the decision belongs to a person</text>
 <text class="s12" x="1128" y="1082" text-anchor="end">Labels as of 2 December 2026.</text>
 </svg>
