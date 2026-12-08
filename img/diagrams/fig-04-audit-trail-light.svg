@@ -35,7 +35,7 @@
 <path class="rule" d="M0,0.5 L1152,0.5 M0,32.5 L1152,32.5"/>
 <text class="m12i" x="24" y="21">FIG-04 · One call, its log row and its replay</text>
 <text class="m12" x="1128" y="21" text-anchor="end">v1 · 2026-12-02</text>
-<text class="m12i" x="24" y="52">SEQUENCE · SOLID LINES TESTED ON INVENTED COMPANY DATA · DASHED LINES: NEXT</text>
+<text class="m12i" x="24" y="52">SEQUENCE · SOLID LINES DEMONSTRATED ON SYNTHETIC DATA · DASHED LINES: NEXT</text>
 <g class="node" data-node="0"><rect class="plain" x="32" y="68" width="136" height="52"/><text class="s14" x="42" y="90">Your agent</text><text class="s14" x="42" y="108">host</text></g>
 <g class="node" data-node="1"><rect class="plain" x="262" y="68" width="136" height="52"/><text class="s14" x="272" y="90">Read-only door</text></g>
 <g class="node" data-node="2"><rect class="plain" x="472" y="68" width="136" height="52"/><text class="s14" x="482" y="90">Agent registry</text><text class="s14" x="482" y="108">files</text></g>
@@ -127,7 +127,7 @@
 <text class="s12i halo" x="695" y="1092" text-anchor="middle">Next: answer hash matches, or differs</text>
 <path class="rule" d="M24,1144 L1128,1144"/>
 <path class="ln" d="M24,1158 L60,1158"/>
-<text class="s12i" x="68" y="1162">Tested on invented company data</text>
+<text class="s12i" x="68" y="1162">Demonstrated on synthetic data</text>
 <path class="ln des" d="M309.9,1158 L345.9,1158"/>
 <text class="s12i" x="353.9" y="1162">Next: planned, not yet built</text>
 <text class="s12i" x="575.1" y="1162">Orange dot: the log row, written before the answer leaves</text>

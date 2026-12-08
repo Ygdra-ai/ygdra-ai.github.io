@@ -49,7 +49,7 @@
     <h1 class="doc-title">How Ygdra Core works</h1>
     <p class="standfirst">Context, building blocks, one call, trust boundaries, deployment. In that order, each with a text description.</p>
   </header>
-  <aside class="strip" aria-label="How to read the evidence labels"><p><span class="ev ev-planned">Planned</span> designed and written down &nbsp; <span class="ev ev-demonstrated">Demonstrated</span> shown working on invented company data, by a named test. <a href="/how-it-works/#ladder">How a claim moves up</a></p></aside>
+  <aside class="strip" aria-label="How to read the evidence labels"><p><span class="ev ev-planned">Planned</span> designed and written down &nbsp; <span class="ev ev-demonstrated">Demonstrated</span> shown working on synthetic data, by a named test. <a href="/how-it-works/#ladder">How a claim moves up</a></p></aside>
   <section class="sec" aria-labelledby="h-context">
     <div class="sec-meta"><span class="no">01</span></div>
     <div class="body">
@@ -60,7 +60,7 @@
         <figcaption>Ygdra Core sits beside your systems. Agents reach it through one read-only door.</figcaption>
         <p class="prose"><strong>Text description.</strong> A context diagram with Ygdra Core, one customer installation, in the centre. On the left, your source systems send read-only SQL snapshots, your capture pipeline sends capture sets with a manifest, and your directory signs people in. Above, a data owner declares contracts and purposes, a steward runs loads and registers agents, and an auditor reads the call log. On the right, Ygdra Core answers your agent host over MCP, read-only, and an engineer asks the agent host questions. The agent host sends prompts to a model provider of your choice; that hop lies outside Ygdra Core. Diagnostics without data values go to your log workspace.</p>
       </figure>
-      <p><span class="ev ev-demonstrated">Demonstrated</span> Tested on invented company data: the path from capture set to answer. <span class="ev ev-planned">Planned</span> Designed: sign-in through your directory, and the hosting options in <a href="#h-deploy">deployment</a> below.</p>
+      <p><span class="ev ev-demonstrated">Demonstrated</span> We can demonstrate this on synthetic data: the path from capture set to answer. <span class="ev ev-planned">Planned</span> Designed: sign-in through your directory, and the hosting options in <a href="#h-deploy">deployment</a> below.</p>
     </div>
   </section>
   <section class="sec" aria-labelledby="h-blocks">
@@ -73,7 +73,7 @@
         <figcaption>One customer installation: what is inside, what is outside, and six places where data crosses.</figcaption>
         <p class="prose"><strong>Text description.</strong> A container diagram of one customer installation inside a trust boundary. Contract and registry files generate the loader, the read API and the door; the registry admits agents. The loader loads capture sets into an insert-only history store and keeps a second copy. The history store feeds the read API and the read-only door. The door writes one row to an insert-only call log before it answers. A guarded write path changes the history store only for acts filed by people. A secret store hands over secrets by reference. Six numbered crossings include the hop from agent host to model provider, outside the installation.</p>
       </figure>
-      <p>One contract generates every surface. <span class="ev ev-demonstrated">Demonstrated</span> Tested on invented company data: the tool list matches the views in the contract, and no surface exists without one. Agents connect through the Model Context Protocol (MCP), the open standard for linking models to tools and data. The door is read-only and runs as a local process beside the agent.</p>
+      <p>One contract generates every surface. <span class="ev ev-demonstrated">Demonstrated</span> We can demonstrate this on synthetic data: the tool list matches the views in the contract, and no surface exists without one. Agents connect through the Model Context Protocol (MCP), the open standard for linking models to tools and data. The door is read-only and runs as a local process beside the agent.</p>
             <p class="next-line">Next: a remote MCP transport, and the same purpose check and log for the read API.</p>
     </div>
   </section>
@@ -88,10 +88,10 @@
         <p class="prose"><strong>Text description.</strong> A sequence diagram of one agent call, its log row and a replay. The agent host starts the door with an agent id and token; the door checks the registry. After listing tools, the host calls a read tool and the door checks tool, role, purpose and arguments. If refused, it writes a refusal row and returns an error with nothing read. If allowed, it reads at a committed load, hashes the answer and inserts the log row before answering; if that write fails, no answer is sent. Next: a command that replays the call against the same load and compares the answer hash.</p>
       </figure>
       <ol class="steps">
-        <li><span class="no">1</span><div><h3>Start</h3><p><span class="ev ev-demonstrated">Demonstrated</span> Tested on invented company data: a caller that is not in the registry, or has been removed, does not start.</p></div></li>
-        <li><span class="no">2</span><div><h3>List tools</h3><p><span class="ev ev-demonstrated">Demonstrated</span> Tested on invented company data: the tool list comes from the contract and is narrowed by the caller’s purposes.</p></div></li>
-        <li><span class="no">3</span><div><h3>Call</h3><p><span class="ev ev-demonstrated">Demonstrated</span> Tested on invented company data: a call without its purpose is refused before any read, and the refusal is logged.</p></div></li>
-        <li><span class="no">4</span><div><h3>Answer</h3><p><span class="ev ev-demonstrated">Demonstrated</span> Tested on invented company data: the log row is written first. The answer carries its load id and, per column, how many values are known and unknown.</p></div></li>
+        <li><span class="no">1</span><div><h3>Start</h3><p><span class="ev ev-demonstrated">Demonstrated</span> We can demonstrate this on synthetic data: a caller that is not in the registry, or has been removed, does not start.</p></div></li>
+        <li><span class="no">2</span><div><h3>List tools</h3><p><span class="ev ev-demonstrated">Demonstrated</span> We can demonstrate this on synthetic data: the tool list comes from the contract and is narrowed by the caller’s purposes.</p></div></li>
+        <li><span class="no">3</span><div><h3>Call</h3><p><span class="ev ev-demonstrated">Demonstrated</span> We can demonstrate this on synthetic data: a call without its purpose is refused before any read, and the refusal is logged.</p></div></li>
+        <li><span class="no">4</span><div><h3>Answer</h3><p><span class="ev ev-demonstrated">Demonstrated</span> We can demonstrate this on synthetic data: the log row is written first. The answer carries its load id and, per column, how many values are known and unknown.</p></div></li>
       </ol>
     </div>
   </section>
@@ -153,7 +153,7 @@
       <div class="tbl-wrap"><table class="tbl"><caption>The evidence ladder: a claim moves up one rung only when its record exists</caption><thead><tr><th scope="col">Label</th><th scope="col">What it means</th><th scope="col">How the claim is worded</th></tr></thead>
         <tbody>
           <tr><th scope="row"><span class="ev ev-planned">Planned</span></th><td data-h="What it means">Designed and written down.</td><td data-h="How the claim is worded">“Designed to …” or “Next: …”</td></tr>
-          <tr><th scope="row"><span class="ev ev-demonstrated">Demonstrated</span></th><td data-h="What it means">Shown working on invented company data, by a named test.</td><td data-h="How the claim is worded">“Tested on invented company data: …”</td></tr>
+          <tr><th scope="row"><span class="ev ev-demonstrated">Demonstrated</span></th><td data-h="What it means">Shown working on synthetic data, by a named test.</td><td data-h="How the claim is worded">“We can demonstrate this on synthetic data: …”</td></tr>
           <tr><th scope="row">Tested</th><td data-h="What it means">Tested against attacking agents, with the test log.</td><td data-h="How the claim is worded">Reserved until its record exists.</td></tr>
           <tr><th scope="row">Pilot</th><td data-h="What it means">Running at a manufacturer, under a signed gate record.</td><td data-h="How the claim is worded">Reserved until its record exists.</td></tr>
           <tr><th scope="row">In use</th><td data-h="What it means">In daily use at a customer who agrees to say so.</td><td data-h="How the claim is worded">Reserved until its record exists.</td></tr>

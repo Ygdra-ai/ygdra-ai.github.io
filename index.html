@@ -87,8 +87,8 @@
     <h2 class="lead-in" id="h-adapt">Change the tools as often as you need. Keep the history.</h2>
     <p class="lede">The design principles of your products, the reasons behind old decisions and the way your work really runs are worth more than any tool that reads them. Ygdra keeps that record apart from the tools, so a new model or agent can start from everything that came before.</p>
     <ul class="three-up glass">
-      <li><h3>Models and agents are replaceable</h3><p><span class="ev ev-demonstrated">Demonstrated</span> Tested on invented company data: a search of Ygdra Core’s code and dependencies finds no model client, so no model is built in.</p></li>
-      <li><h3>Each answer names its data load</h3><p><span class="ev ev-demonstrated">Demonstrated</span> Tested on invented company data: each read names the data load it answers from, and the same question on the same load gives the same answer.</p></li>
+      <li><h3>Models and agents are replaceable</h3><p><span class="ev ev-demonstrated">Demonstrated</span> We can demonstrate this on synthetic data: a search of Ygdra Core’s code and dependencies finds no model client, so no model is built in.</p></li>
+      <li><h3>Each answer names its data load</h3><p><span class="ev ev-demonstrated">Demonstrated</span> We can demonstrate this on synthetic data: each read names the data load it answers from, and the same question on the same load gives the same answer.</p></li>
       <li><h3>Open formats, storage you control</h3><p><span class="ev ev-planned">Planned</span> Designed so that with every agent and every app switched off, what was written down stays with you, readable by any person and any model.</p></li>
     </ul>
     <p class="more"><a href="/papers/records-that-outlast-the-tools/">Paper: records that outlast the tools <span aria-hidden="true">→</span></a></p>
@@ -96,13 +96,13 @@
 
   <section class="block" aria-labelledby="h-record"><div class="wrap">
     <div class="sec-head"><span class="no">03</span><p class="name">The record</p></div>
-    <h2 class="lead-in" id="h-record" data-fi="record">A verified record your agents can only read.</h2>
+    <h2 class="lead-in" id="h-record" data-fi="record">One record your agents work from and cannot change.</h2>
     <p class="lede">Ygdra Core keeps a copy of your engineering and business data, with its history. Agents read it through a fixed set of views declared in a data contract.</p>
-    <p><span class="ev ev-demonstrated">Demonstrated</span> Tested on invented company data: each delivery of source data is checked against its manifest and refused on any mismatch.</p>
+    <p><span class="ev ev-demonstrated">Demonstrated</span> We can demonstrate this on synthetic data: each delivery of source data is checked against its manifest and refused on any mismatch.</p>
     <ul class="three-up glass">
-      <li><h3>No write tool</h3><p><span class="ev ev-demonstrated">Demonstrated</span> Tested on invented company data: the agent door has no write tool and no tool that takes SQL.</p></li>
-      <li><h3>No purpose, no data</h3><p><span class="ev ev-demonstrated">Demonstrated</span> Tested on invented company data: a call without its stated purpose is refused before any read.</p></li>
-      <li><h3>Logged before it leaves</h3><p><span class="ev ev-demonstrated">Demonstrated</span> Tested on invented company data: every answer is logged first, with a fingerprint, in a log that accepts inserts only.</p></li>
+      <li><h3>The truth stays as it is</h3><p><span class="ev ev-demonstrated">Demonstrated</span> We can demonstrate this on synthetic data: the door agents read the record through has no write tool and no tool that takes SQL. In your other tools and systems, agents do whatever you allow them to do.</p></li>
+      <li><h3>No purpose, no data</h3><p><span class="ev ev-demonstrated">Demonstrated</span> We can demonstrate this on synthetic data: a call without its stated purpose is refused before any read.</p></li>
+      <li><h3>Logged before it leaves</h3><p><span class="ev ev-demonstrated">Demonstrated</span> We can demonstrate this on synthetic data: every answer is logged first, with a fingerprint, in a log that accepts inserts only.</p></li>
     </ul>
     <p class="more"><a href="/how-it-works/">How it works, with diagrams <span aria-hidden="true">→</span></a></p>
   </div></section>
@@ -114,7 +114,7 @@
     <ul class="three-up glass">
       <li><h3>An accountable person</h3><p><span class="ev ev-planned">Planned</span> Designed so that a person answers for every release. Human-in-the-loop is the design, not an option: an agent may prepare a recommendation, and a person confirms each decision.</p></li>
       <li><h3>An independent check</h3><p><span class="ev ev-planned">Planned</span> Designed so that the one who checks is never the one who made. Agents never confirm their own decisions.</p></li>
-      <li><h3>An audit trail you own</h3><p><span class="ev ev-demonstrated">Demonstrated</span> Tested on invented company data: one log row per answer, written before the answer leaves, in a log that accepts inserts only.</p></li>
+      <li><h3>An audit trail you own</h3><p><span class="ev ev-demonstrated">Demonstrated</span> We can demonstrate this on synthetic data: one log row per answer, written before the answer leaves, in a log that accepts inserts only.</p></li>
     </ul>
     <p class="more"><a href="/papers/operating-model/">The operating model in brief <span aria-hidden="true">→</span></a></p>
   </div></section>
@@ -123,7 +123,7 @@
     <div class="sec-head"><span class="no">05</span><p class="name">The boundary</p></div>
     <h2 class="lead-in" id="h-boundary" data-fi="boundary">Not a model, an agent or your ERP.</h2>
     <p class="ev-row"><span class="ev ev-demonstrated">Demonstrated</span></p>
-    <p class="lede">Tested on invented company data: Ygdra Core holds no model and makes no call to a model provider. The agent that reads through it, and the model behind that agent, come from you or a partner.</p>
+    <p class="lede">We can demonstrate this on synthetic data: Ygdra Core holds no model and makes no call to a model provider. The agent that reads through it, and the model behind that agent, come from you or a partner.</p>
     <p>It does not replace your PLM or ERP. It takes in the data those systems deliver and serves it under contract. One governed door, plus a method for running it.</p>
   </div></section>
 
@@ -142,7 +142,7 @@
     <p class="lede">Claims about what the software does carry one small label, and a claim moves up a rung only when a record exists.</p>
     <ul class="three-up glass">
       <li><h3><span class="ev ev-planned">Planned</span></h3><p>Designed and written down. The wording is “Designed to …” or “Next: …”.</p></li>
-      <li><h3><span class="ev ev-demonstrated">Demonstrated</span></h3><p>Shown working by a named test. The wording is “Tested on invented company data: …”.</p></li>
+      <li><h3><span class="ev ev-demonstrated">Demonstrated</span></h3><p>Shown working by a named test. The wording is “We can demonstrate this on synthetic data: …”.</p></li>
       <li><h3>Higher rungs</h3><p>Tested against attacking agents, then running at a manufacturer, then in use. Each appears only with its record.</p></li>
     </ul>
     <p class="more"><a href="/how-it-works/#ladder">The evidence ladder <span aria-hidden="true">→</span></a></p>
@@ -180,7 +180,7 @@
       <li><span class="no">01</span><span class="term">Understanding first</span><span>Designed so that nothing is automated before it is understood. <span class="ev ev-planned">Planned</span></span></li>
       <li><span class="no">02</span><span class="term">Written down with your people</span><span>Designed so that what your people know is written down with them, under their roles. They stay its authors. <span class="ev ev-planned">Planned</span></span></li>
       <li><span class="no">03</span><span class="term">Held where you decide</span><span>Designed to hold it in open formats any person and any model can read, beside your PLM, ERP and ECAD, not inside them. <span class="ev ev-planned">Planned</span></span></li>
-      <li><span class="no">04</span><span class="term">One door for agents</span><span>Tested on invented company data: an agent that is not registered does not start, and every answer is logged before it leaves. <span class="ev ev-demonstrated">Demonstrated</span></span></li>
+      <li><span class="no">04</span><span class="term">One door for agents</span><span>We can demonstrate this on synthetic data: an agent that is not registered does not start, and every answer is logged before it leaves. <span class="ev ev-demonstrated">Demonstrated</span></span></li>
       <li><span class="no">05</span><span class="term">A person answers</span><span>Designed so that a person answers for every release. Agents take on more of the work; answering for it stays with people. <span class="ev ev-planned">Planned</span></span></li>
       <li><span class="no">06</span><span class="term">Yours without us</span><span>Designed so that with every agent and every app switched off, what was written down stays with you. <span class="ev ev-planned">Planned</span></span></li>
     </ol>

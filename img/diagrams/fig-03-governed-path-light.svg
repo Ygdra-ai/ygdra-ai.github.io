@@ -35,7 +35,7 @@
 <path class="rule" d="M0,0.5 L1152,0.5 M0,32.5 L1152,32.5"/>
 <text class="m12i" x="24" y="21">FIG-03 · The governed path, with trust boundaries</text>
 <text class="m12" x="1128" y="21" text-anchor="end">v1 · 2026-12-02</text>
-<text class="m12i" x="24" y="52">DATA FLOW · SOLID LINES TESTED ON INVENTED COMPANY DATA · DASHED LINE: NEXT</text>
+<text class="m12i" x="24" y="52">DATA FLOW · SOLID LINES DEMONSTRATED ON SYNTHETIC DATA · DASHED LINE: NEXT</text>
 <rect class="bnd" x="12" y="78" width="364" height="130"/>
 <rect class="bg" x="22" y="69" width="138.72" height="18"/>
 <text class="m12" x="28" y="82">Your source side</text>
@@ -116,7 +116,7 @@
 <text class="s12i" x="604" y="874">Read today by query. Next: one auditor view.</text>
 <path class="rule" d="M24,916 L1128,916"/>
 <path class="ln" d="M24,930 L60,930"/>
-<text class="s12i" x="68" y="934">Tested on invented company data</text>
+<text class="s12i" x="68" y="934">Demonstrated on synthetic data</text>
 <path class="ln des" d="M309.9,930 L345.9,930"/>
 <text class="s12i" x="353.9" y="934">Next</text>
 <path class="ln out" d="M409.5,930 L445.5,930"/>

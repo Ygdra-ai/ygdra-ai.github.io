@@ -35,7 +35,7 @@
 <path class="rule" d="M0,0.5 L1152,0.5 M0,32.5 L1152,32.5"/>
 <text class="m12i" x="24" y="21">FIG-02 · Inside one customer installation</text>
 <text class="m12" x="1128" y="21" text-anchor="end">v1 · 2026-12-02</text>
-<text class="m12i" x="24" y="52">C4 LEVEL 2 · SIX NUMBERED TRUST BOUNDARIES · SOLID LINES TESTED ON INVENTED COMPANY DATA</text>
+<text class="m12i" x="24" y="52">C4 LEVEL 2 · SIX NUMBERED TRUST BOUNDARIES · SOLID LINES DEMONSTRATED ON SYNTHETIC DATA</text>
 <rect class="bnd" x="188" y="96" width="680" height="584"/>
 <rect class="bg" x="198" y="87" width="210" height="18"/>
 <text class="m12" x="204" y="100">One customer installation</text>
@@ -116,7 +116,7 @@
 <text class="s12i" x="604" y="912">The build and deploy pipeline delivers policy-checked templates.</text>
 <path class="rule" d="M24,944 L1128,944"/>
 <path class="ln" d="M24,958 L60,958"/>
-<text class="s12i" x="68" y="962">Tested on invented company data</text>
+<text class="s12i" x="68" y="962">Demonstrated on synthetic data</text>
 <path class="ln dot" d="M309.9,958 L345.9,958"/>
 <text class="s12i" x="353.9" y="962">By reference</text>
 <path class="ln out" d="M464.7,958 L500.7,958"/>

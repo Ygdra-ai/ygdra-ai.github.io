@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="ygd light" viewBox="0 0 1152 730" width="1152" height="730" role="img" aria-labelledby="t d">
 <title id="t">Control map: a contribution to your audit</title>
-<desc id="d">A control map, drawn as a contribution to your audit, not a certification. Ygdra's controls are grouped by the risk each addresses, with counts of those demonstrated on invented company data and those planned. A bus labelled 'supports' joins the groups to seven frameworks: ISO/IEC 42001, ISO/IEC 27001, NIST AI RMF, GDPR, the EU AI Act, the Cyber Resilience Act and NIS2, with the mapped rows counted as of 2 December 2026, from our own mapping files. A second bus leads to your Statement of Applicability, which decides inclusion. For ISO/IEC 42001 Annex A, 24 of 38 rows are supported and 14 stay with you, as of 2 December 2026. Not legal advice.</desc>
+<desc id="d">A control map, drawn as a contribution to your audit, not a certification. Ygdra's controls are grouped by the risk each addresses, with counts of those demonstrated on synthetic data and those planned. A bus labelled 'supports' joins the groups to seven frameworks: ISO/IEC 42001, ISO/IEC 27001, NIST AI RMF, GDPR, the EU AI Act, the Cyber Resilience Act and NIS2, with the mapped rows counted as of 2 December 2026, from our own mapping files. A second bus leads to your Statement of Applicability, which decides inclusion. For ISO/IEC 42001 Annex A, 24 of 38 rows are supported and 14 stay with you, as of 2 December 2026. Not legal advice.</desc>
 <style>.ygd{--bg:#eeebe3;--ink:#15140f;--ink2:#5c5a53;--edge:#15140f;--panel:#e5e2db;--acc:#ff5a1f;--accink:#b8390a;--ok:#656e54;--warn:#9e4e2a;--ash:#6e6c64}
 @media (prefers-color-scheme:dark){.ygd:not(.light){--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}}
 .ygd.dark{--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}
@@ -92,7 +92,7 @@
 <path class="head" d="M800,298 L808,306 L800,314"/>
 <g class="node" data-node="16"><rect class="docbox" x="808" y="402" width="320" height="84"/><text class="m12" x="818" y="420">Yours alone</text><text class="s14" x="818" y="438">Customer only</text><text class="s12" x="818" y="458">14 Annex A rows stay with you alone.</text></g>
 <path class="ln dot" d="M968,362 L968,402"/>
-<text class="s12i" x="24" y="622">Demonstrated: tested on invented company data. Planned: specified, not yet built. Counts as of 2 December 2026, from our own mapping files. Mapped by us, with a human sample check next. Not a certification. Not legal advice.</text>
+<text class="s12i" x="24" y="622">Demonstrated: demonstrated on synthetic data. Planned: specified, not yet built. Counts as of 2 December 2026, from our own mapping files. Mapped by us, with a human sample check next. Not a certification. Not legal advice.</text>
 <path class="rule" d="M24,652 L1128,652"/>
 <path class="ln des" d="M24,666 L60,666"/>
 <text class="s12i" x="68" y="670">Planned: mapping by reference</text>
