@@ -600,3 +600,5 @@ body.home::before{display:none}
 .sys{font:500 14px/20px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin:28px 0 0}
 .sys abbr{text-decoration:none;border:1px solid var(--line);border-radius:2px;padding:3px 8px;margin:0 2px}
 .tag{border:0;padding:0;height:auto;display:block}
+/* FIG-11 (paper P-05): a phone variant is drawn for screens under 600 px, so it fits without sideways scroll */
+@media (max-width:599px){.fig.dual .fig-frame img{width:100%;min-width:0}}

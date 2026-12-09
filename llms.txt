@@ -8,6 +8,7 @@
 - [https://ygdra.ai/how-it-works/](https://ygdra.ai/how-it-works/): How Ygdra Core works: the governed read-only door for AI agents, with diagrams and the evidence ladder
 - [https://ygdra.ai/papers/](https://ygdra.ai/papers/): All papers and notes
 - [https://ygdra.ai/notes/](https://ygdra.ai/notes/): All notes
+- [https://ygdra.ai/papers/explore-freely-govern-at-the-data/](https://ygdra.ai/papers/explore-freely-govern-at-the-data/): Paper: why control at the tool fails for AI agents, and how control at the data gives people freedom to explore
 - [https://ygdra.ai/papers/records-that-outlast-the-tools/](https://ygdra.ai/papers/records-that-outlast-the-tools/): Design proposal: records that stay complete and checkable through changes of AI tools and of cryptography
 - [https://ygdra.ai/papers/operating-model/](https://ygdra.ai/papers/operating-model/): How people and AI agents work together: one door for decisions, one record
 - [https://ygdra.ai/notes/two-questions-after-a-week-of-ai-news/](https://ygdra.ai/notes/two-questions-after-a-week-of-ai-news/): Note of 8 December 2026 on AI and encryption, and on agents that leave their task

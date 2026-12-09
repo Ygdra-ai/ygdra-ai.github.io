@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="ygd" viewBox="0 0 1152 492" width="1152" height="492" role="img" aria-labelledby="t d">
+<title id="t">Control at the data</title>
+<desc id="d">A context diagram of control at the data. First, people and their tools: any model, any agent, shown as a chat model, a coding agent and a new agent. Then one governed door: each tool sends its request for data to it, and there the caller is registered, the answer is logged and the data owner's sign-off is checked. Then the company's engineering data with its history, kept beside its PLM, ERP and CAD systems: only the door sends a request on to it. Every arrow means the same thing, a request for data, and every part is drawn alike. Freedom sits in front of the door; control sits at it.</desc>
+<style>.ygd{--bg:#eeebe3;--ink:#15140f;--ink2:#5c5a53;--edge:#15140f;--panel:#e5e2db;--acc:#ff5a1f;--accink:#b8390a;--ok:#656e54;--warn:#9e4e2a;--ash:#6e6c64}
+@media (prefers-color-scheme:dark){.ygd:not(.light){--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}}
+.ygd.dark{--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}
+.ygd .bg{fill:var(--bg)}
+.ygd .panel{fill:var(--panel);stroke:var(--edge);stroke-width:1}
+.ygd .plain{fill:var(--bg);stroke:var(--edge);stroke-width:1}
+.ygd .gate{fill:var(--bg);stroke:var(--ink);stroke-width:2}
+.ygd .docbox{fill:none;stroke:var(--edge);stroke-width:1;stroke-dasharray:6 4}
+.ygd .lane{fill:none;stroke:var(--edge);stroke-width:1}
+.ygd .laneband{fill:var(--panel);fill-opacity:.55;stroke:none}
+.ygd .bnd{fill:none;stroke:var(--ash);stroke-width:1.5;stroke-dasharray:12 3 2 3}
+.ygd .life{stroke:var(--ash);stroke-width:1;stroke-dasharray:12 3 2 3;fill:none}
+.ygd .rule{stroke:var(--edge);stroke-width:1;fill:none}
+.ygd .ln{fill:none;stroke:var(--ink);stroke-width:1.5}
+.ygd .ln.des{}
+.ygd .ln.dot{stroke-dasharray:1.5 4}
+.ygd .ln.out{stroke:var(--ink2);stroke-dasharray:12 5}
+.ygd .head{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linejoin:miter;stroke-linecap:square}
+.ygd .head.out{stroke:var(--ink2)}
+.ygd .acc{fill:var(--acc);stroke:none}
+.ygd text{fill:var(--ink);font-family:Archivo, 'Helvetica Neue', Arial, sans-serif}
+.ygd .s14{font-size:14px;font-weight:500}
+.ygd .s13{font-size:13px;font-weight:400}
+.ygd .s12{font-size:12px;font-weight:400;fill:var(--ink2)}
+.ygd .s12i{font-size:12px;font-weight:400}
+.ygd .m12{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;fill:var(--ink2)}
+.ygd .m12i{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+.ygd .halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.ygd .acct{fill:var(--accink)}
+</style>
+<rect class="bg" x="0" y="0" width="1152" height="492"/>
+<path class="rule" d="M0,0.5 L1152,0.5 M0,32.5 L1152,32.5"/>
+<text class="m12i" x="24" y="21">FIG-11 · Control at the data</text>
+<text class="m12" x="1128" y="21" text-anchor="end">v1 · 2026-12-10</text>
+<text class="m12i" x="24" y="52">CONTEXT DIAGRAM · EVERY ARROW: A REQUEST FOR DATA</text>
+<text class="s14" x="24" y="92">People and their tools:</text>
+<text class="s14" x="24" y="108">any model, any agent</text>
+<g class="node" data-node="0"><rect class="panel" x="24" y="140" width="260" height="64"/><text class="s14" x="34" y="162">A chat model</text></g>
+<g class="node" data-node="1"><rect class="panel" x="24" y="228" width="260" height="64"/><text class="s14" x="34" y="250">A coding agent</text></g>
+<g class="node" data-node="2"><rect class="panel" x="24" y="316" width="260" height="64"/><text class="s14" x="34" y="338">A new agent</text></g>
+<g class="node" data-node="3"><rect class="panel" x="452" y="140" width="248" height="240"/><text class="s14" x="462" y="162">One governed door</text><text class="s12" x="462" y="182">caller registered</text><text class="s12" x="462" y="198">answer logged</text><text class="s12" x="462" y="214">sign-off checked</text></g>
+<circle class="acc" cx="700" cy="140" r="6"/>
+<path class="ln" d="M284,172 L452,172"/>
+<path class="head" d="M444,164 L452,172 L444,180"/>
+<path class="ln" d="M284,260 L452,260"/>
+<path class="head" d="M444,252 L452,260 L444,268"/>
+<path class="ln" d="M284,348 L452,348"/>
+<path class="head" d="M444,340 L452,348 L444,356"/>
+<text class="s12i halo" x="300" y="160">request for data</text>
+<g class="node" data-node="4"><rect class="panel" x="840" y="220" width="288" height="80"/><text class="s14" x="850" y="242">Engineering data with its history</text><text class="s12" x="850" y="262">beside PLM · ERP · CAD</text></g>
+<path class="ln" d="M700,260 L840,260"/>
+<path class="head" d="M832,252 L840,260 L832,268"/>
+<text class="s12i halo" x="716" y="248">request for data</text>
+<path class="rule" d="M24,414 L1128,414"/>
+<path class="ln" d="M24,428 L60,428"/>
+<path class="head" d="M52,420 L60,428 L52,436"/>
+<text class="s12i" x="68" y="432">A request for data</text>
+<text class="s12i" x="220.2" y="432">Orange dot: the door, where the control sits</text>
+<text class="s12" x="1128" y="474" text-anchor="end">Labels as of 10 December 2026.</text>
+</svg>

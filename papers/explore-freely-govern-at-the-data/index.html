@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explore freely, govern at the data · Ygdra</title>
+<meta name="description" content="How a company lets people try every new AI agent and still knows what read what: put the control at the data, not at the tool.">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://ygdra.ai/papers/explore-freely-govern-at-the-data/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ygdra">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Explore freely, govern at the data · Ygdra">
+<meta property="og:description" content="How a company lets people try every new AI agent and still knows what read what: put the control at the data, not at the tool.">
+<meta property="og:url" content="https://ygdra.ai/papers/explore-freely-govern-at-the-data/">
+<meta property="og:image" content="https://ygdra.ai/img/share-v2-1200x627.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="Ygdra. Change the AI. Keep what you know. The Ygdra mark: three rings seen from above, with fine rings spreading outwards.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Explore freely, govern at the data · Ygdra">
+<meta name="twitter:description" content="How a company lets people try every new AI agent and still knows what read what: put the control at the data, not at the tool.">
+<meta name="twitter:image" content="https://ygdra.ai/img/share-v2-1200x627.png">
+<meta name="twitter:image:alt" content="Ygdra. Change the AI. Keep what you know. The Ygdra mark: three rings seen from above, with fine rings spreading outwards.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon-180.png">
+<link rel="preload" href="/fonts/Archivo-400-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/InstrumentSerif-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site-v20.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://ygdra.ai/#org", "name": "Ygdra", "url": "https://ygdra.ai/"}, {"@type": "Article", "headline": "Explore freely, govern at the data", "description": "How a company lets people try every new AI agent and still knows what read what: put the control at the data, not at the tool.", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "inLanguage": "en", "mainEntityOfPage": "https://ygdra.ai/papers/explore-freely-govern-at-the-data/", "author": {"@id": "https://ygdra.ai/#org"}, "publisher": {"@id": "https://ygdra.ai/#org"}, "image": "https://ygdra.ai/img/share-v2-1200x627.png"}]}</script>
+</head>
+<body class="fig-accent">
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="/"><picture><img src="/img/ygdra-lockup-horizontal-one-colour-birch.svg" alt="Ygdra, home" width="168" height="56"></picture></a>
+  <a class="lang-link" href="/fi/" lang="fi" hreflang="fi">Suomeksi</a>
+  <nav class="nav" aria-label="Main"><ul>
+    <li><a href="/how-it-works/">How it works</a></li>
+    <li><a href="/papers/" aria-current="page" class="acc-mark">Papers</a></li>
+    <li><a href="/licensing/">Licensing</a></li>
+    <li><a href="/about/">About</a></li>
+  </ul></nav>
+</div></header>
+<main id="main" class="doc"><div class="wrap">
+  <header class="doc-head">
+    <p class="tb"><span>YGD · PAPER-05</span><span class="tb-title" aria-hidden="true">Explore freely, govern at the data</span><span>Web v2.4</span><span>2026-12-10</span></p>
+    <h1 class="doc-title">Explore freely, govern at the data</h1>
+    <p class="standfirst">How a company gets both: people free to try every new AI agent, and management able to say what read what.</p>
+  </header>
+  <section class="sec" aria-labelledby="h-short">
+    <div class="sec-meta"><span class="no">01</span></div>
+    <div class="body">
+      <h2 id="h-short">The short version</h2>
+      <p>Most companies run two AI policies at once. The official one allows nothing until IT has approved it. The real one is that people try new tools anyway. Both are answers to the question “which tools do we allow?”, and that question can no longer be kept up with. This paper argues for a different question: <strong>what may reach our engineering data, and through where?</strong> Put the control at that one place, and the choice of tool can be left to the people who do the work.</p>
+      <p>The decision asked of a management team: stop approving tools one by one, and decide instead who answers for the door to the data.</p>
+    </div>
+  </section>
+  <section class="sec" aria-labelledby="h-two">
+    <div class="sec-meta"><span class="no">02</span></div>
+    <div class="body">
+      <h2 id="h-two">Two policies, one company</h2>
+      <p><strong>The official policy: block until approved.</strong> It is the reasonable response of someone who answers for security. Its cost is time. New models and agents can arrive faster than an approval round can be run. The list of allowed tools can be out of date on the day it is signed.</p>
+      <p><strong>The real policy: people explore anyway.</strong> It is the reasonable response of someone who answers for results. In Microsoft and LinkedIn’s 2024 Work Trend Index, a survey of 31,000 people in 31 countries, 75% of knowledge workers said they use AI at work, and 78% of those said they bring their own AI tools <a class="ref" href="#s1">[1]</a>. Its cost is that nobody can say afterwards what was read, by which agent, or on whose decision.</p>
+      <p>Neither side is wrong. They are answering a question that has stopped having a stable answer.</p>
+    </div>
+  </section>
+  <section class="sec" aria-labelledby="h-tool">
+    <div class="sec-meta"><span class="no">03</span></div>
+    <div class="body">
+      <h2 id="h-tool">Why the tool is the wrong place for the control</h2>
+      <p>Control used to sit at the application because applications changed slowly. IT could test one, approve it and know what it did for years.</p>
+      <p>Three things have changed:</p>
+      <ul>
+        <li><strong>Tools can change faster than approvals.</strong> The list struggles to catch up.</li>
+        <li><strong>An agent is not one application.</strong> The same agent can be pointed at any data it can reach, so approving the agent says little about what it will read.</li>
+        <li><strong>The value is in exploration.</strong> The people who find the useful application of a new agent are the engineers who know the work, and they find it by trying.</li>
+      </ul>
+      <p>A control that sits at the tool therefore has to choose: slow everyone down, or look away.</p>
+    </div>
+  </section>
+  <section class="sec" aria-labelledby="h-data">
+    <div class="sec-meta"><span class="no">04</span></div>
+    <div class="body">
+      <h2 id="h-data">Put the control where the data is</h2>
+      <p>The alternative is old and well tested. Zero-trust architecture calls it a policy enforcement point: resources are not reachable except through it, and it enforces, request by request, the decision to allow or refuse <a class="ref" href="#s2">[2]</a>. Here the door also records each request. Platform teams know a related idea as the paved road: make the governed route the easiest route, and people take it without being forced <a class="ref" href="#s3">[3]</a>.</p>
+      <p>Applied to AI agents on engineering data:</p>
+      <ol>
+        <li><strong>One door.</strong> Agents are not given their own connections to PLM, ERP or CAD. They ask one governed, read-only door, and the company’s existing access control keeps the other routes closed.</li>
+        <li><strong>Every caller known.</strong> An agent is registered before it gets an answer, with the purpose it is used for.</li>
+        <li><strong>Every answer on record.</strong> What was asked and what was answered is logged before the answer leaves.</li>
+        <li><strong>A person answers.</strong> What agents may read is signed off by a named person in the company, and the sign-off lapses when the content changes.</li>
+      </ol>
+      <p>In front of the door, people are free to choose. Any model or agent that can use the door gets the same data under the same rules. The door governs what passes through it, and it works because the direct routes stay closed.</p>
+      <figure class="fig dual" id="fig-11">
+        <p class="fig-id">FIG-11 · Control at the data</p>
+        <div class="fig-frame" tabindex="0" role="group" aria-label="FIG-11 diagram"><picture>
+          <source media="(max-width: 599px)" srcset="/img/diagrams/fig-11-explore-govern-phone-dark.svg" width="420" height="634">
+          <img src="/img/diagrams/fig-11-explore-govern-dark.svg" alt="Context diagram. First, people and their tools: any model, any agent. Then one governed door: each tool sends its requests for data to it, and there the caller is registered, the answer is logged and the sign-off is checked. Then the engineering data with its history, beside PLM, ERP and CAD, which only the door reaches. Freedom sits in front of the door; control sits at it. The status of each part is in the table at the end of the page." loading="lazy" decoding="async" width="1152" height="492"></picture></div>
+        <figcaption>Freedom sits in front of the door; control sits at it. Status of each part: <a href="#status">see the table at the end</a>.</figcaption>
+        <p class="prose"><strong>Text description.</strong> A context diagram of control at the data. First, people and their tools: any model, any agent, shown as a chat model, a coding agent and a new agent. Then one governed door: each tool sends its request for data to it, and there the caller is registered, the answer is logged and the data owner&#x27;s sign-off is checked. Then the company&#x27;s engineering data with its history, kept beside its PLM, ERP and CAD systems: only the door sends a request on to it. Every arrow means the same thing, a request for data, and every part is drawn alike. Freedom sits in front of the door; control sits at it.</p>
+      </figure>
+    </div>
+  </section>
+  <section class="sec" aria-labelledby="h-gets">
+    <div class="sec-meta"><span class="no">05</span></div>
+    <div class="body">
+      <h2 id="h-gets">What each side gets</h2>
+      <div class="tbl-wrap"><table class="tbl compare3"><thead><tr><td></td><th scope="col">Block until approved</th><th scope="col">Let people explore</th><th scope="col">Control at the data</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">When people can first use a new agent</th><td data-h="Block until approved">After an approval round</td><td data-h="Let people explore">At once</td><td data-h="Control at the data">After one registration of the agent and its purpose; no tool review</td></tr>
+          <tr><th scope="row">Can management say what was read, and by what?</th><td data-h="Block until approved">Yes, for approved tools</td><td data-h="Let people explore">No</td><td data-h="Control at the data">Yes, for everything that came through the door</td></tr>
+          <tr><th scope="row">What happens when the AI vendor changes</th><td data-h="Block until approved">A new approval round; what the tool learned stays with it</td><td data-h="Let people explore">What the tool learned leaves with it</td><td data-h="Control at the data">The door and what is behind it stay</td></tr>
+          <tr><th scope="row">Who decides what agents may read</th><td data-h="Block until approved">IT decides the tool; system permissions decide the data</td><td data-h="Let people explore">Each user’s own access, unrecorded</td><td data-h="Control at the data">A named data owner, per data set</td></tr>
+          <tr><th scope="row">Where it is strongest</th><td data-h="Block until approved">Few tools, stable for years</td><td data-h="Let people explore">Small teams, no sensitive data</td><td data-h="Control at the data">Many tools, changing fast, data that matters</td></tr>
+        </tbody></table></div>
+      <p>Blocking remains the better answer where the tool set is small and stable. Free exploration remains the better answer where nothing sensitive can be reached. The third column is for the common case in between.</p>
+    </div>
+  </section>
+  <section class="sec" aria-labelledby="h-not">
+    <div class="sec-meta"><span class="no">06</span></div>
+    <div class="body">
+      <h2 id="h-not">What this does not do</h2>
+      <p>A door governs what agents fetch. It does not stop a person from copying text into a chat window by hand; that is the job of the company’s existing data-loss controls and of plain agreement on conduct. A door also does not make an agent’s answer correct. It makes the answer traceable: which data, which version, which caller and, once sign-off is in place, on whose sign-off.</p>
+    </div>
+  </section>
+  <section class="sec" aria-labelledby="h-built">
+    <div class="sec-meta"><span class="no">07</span></div>
+    <div class="body">
+      <h2 id="h-built">What Ygdra has built, and what is designed</h2>
+      <p>Ygdra Core is built around the door described here, with the store behind it that keeps a company’s understanding of its products with its full history. The store is designed to hold that in open formats the company owns. We can demonstrate on synthetic data the path from capture, through the door, to a logged answer. Sign-in through the company’s own directory and the data owner’s sign-off are designed and not yet built. The table at the end of this page gives the status of each part.</p>
+    </div>
+  </section>
+  <section class="sec" aria-labelledby="h-questions">
+    <div class="sec-meta"><span class="no">08</span></div>
+    <div class="body">
+      <h2 id="h-questions">Three questions for the next management meeting</h2>
+      <ol>
+        <li>If we changed our AI vendor next year, what would we keep?</li>
+        <li>Can we say today which agents have read our engineering data, and what they were given?</li>
+        <li>Who in the company answers for what agents may read, by name?</li>
+      </ol>
+      <p>If the answers are “the prompts”, “no” and “nobody yet”, the tool list is not the place to start.</p>
+    </div>
+  </section>
+  <section class="table-sec" aria-labelledby="h-sources"><h2 id="h-sources">Sources</h2>
+    <ol class="sources">
+      <li id="s1"><span class="no">1</span><span>Microsoft and LinkedIn, 2024 Work Trend Index Annual Report, “AI at Work Is Here. Now Comes the Hard Part”, 8 May 2024. <a href="https://blogs.microsoft.com/blog/2024/05/08/microsoft-and-linkedin-release-the-2024-work-trend-index-on-the-state-of-ai-at-work/">blogs.microsoft.com</a> (read 10 December 2026)</span></li>
+      <li id="s2"><span class="no">2</span><span>S. Rose, O. Borchert, S. Mitchell, S. Connelly, Zero Trust Architecture, NIST Special Publication 800-207, August 2020. <a href="https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.800-207.pdf">nvlpubs.nist.gov</a></span></li>
+      <li id="s3"><span class="no">3</span><span>“Paved road” is the term used by Netflix engineering for supported, well-integrated paths that teams may choose not to use: D. Marsh, Director of Engineering, Netflix, “The Paved Road at Netflix”, conference slides, undated. <a href="https://www.slideshare.net/diannemarsh/the-paved-road-at-netflix">slideshare.net</a> (read 10 December 2026). The wording here is ours.</span></li>
+    </ol>
+    <p class="next-line">Paper · version 1 · 10 December 2026</p>
+  </section>
+</div><section class="status-sec" id="status" aria-labelledby="h-status"><div class="wrap">
+<h2 id="h-status">Status of what this page shows</h2>
+<p class="status-note">The page describes the design as a whole. This table says, part by part, how far each one has come. Planned: designed and written down. Demonstrated: shown working, by a named test you can ask to see. <a href="/how-it-works/#ladder">How a claim moves up</a></p>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th scope="col">What</th><th scope="col">Where on this page</th><th scope="col">Status</th></tr></thead>
+<tbody>
+<tr><th scope="row">One governed, read-only door between agents and the data</th><td data-h="Where on this page"><a href="#fig-11">The figure</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
+<tr><th scope="row">The call-log row, written before the answer leaves</th><td data-h="Where on this page"><a href="#fig-11">The figure</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
+<tr><th scope="row">Registration of every caller, with its purpose</th><td data-h="Where on this page"><a href="#fig-11">The figure</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
+<tr><th scope="row">Sign-in through the company’s directory</th><td data-h="Where on this page"><a href="#h-built">What Ygdra has built, and what is designed</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">The data owner’s sign-off, which lapses when the content changes</th><td data-h="Where on this page"><a href="#fig-11">The figure</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">Open formats the company owns</th><td data-h="Where on this page"><a href="#h-built">What Ygdra has built, and what is designed</a></td><td data-h="Status">Planned</td></tr>
+</tbody></table></div>
+</div></section>
+</main>
+<div class="ground" aria-hidden="true"></div>
+
+<footer class="site-foot"><div class="wrap">
+  <div class="foot-grid"><div><h2>The product</h2><ul><li><a href="/how-it-works/">How it works</a></li><li><a href="/questions/">Questions</a></li><li><a href="/licensing/">Licensing</a></li></ul></div><div><h2>Papers</h2><ul><li><a href="/papers/">All papers</a></li><li><a href="/papers/records-that-outlast-the-tools/">Records that outlast the tools</a></li><li><a href="/papers/operating-model/">The operating model in brief</a></li><li><a href="/notes/">Notes</a></li></ul></div><div><h2>Ideas</h2><ul><li><a href="/context-sovereignty/">Context sovereignty</a></li><li><a href="/levels/">Levels of AI</a></li><li><a href="/glossary/">Glossary</a></li></ul></div><div><h2>Company</h2><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul></div></div>
+  <div class="fine"><a href="mailto:hello@ygdra.ai">hello@ygdra.ai</a><a href="https://www.linkedin.com/company/ygdra-ai/">LinkedIn</a><span>This site sets no cookies and runs no analytics.</span><span>© 2026 Ygdra</span></div>
+</div></footer>
+</body>
+</html>
