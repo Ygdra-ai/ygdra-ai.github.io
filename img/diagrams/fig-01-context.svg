@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="ygd" viewBox="0 0 1152 716" width="1152" height="716" role="img" aria-labelledby="t d">
-<title id="t">System context</title>
-<desc id="d">A context diagram with Ygdra Core, one customer installation, in the centre. On the left, your source systems send read-only SQL snapshots, your capture pipeline sends capture sets with a manifest, and your directory signs people in. Above, a data owner declares contracts and purposes, a steward runs loads and registers agents, and an auditor reads the call log. On the right, Ygdra Core answers your agent host over MCP, read-only, and an engineer asks the agent host questions. The agent host sends prompts to a model provider of your choice; that hop lies outside Ygdra Core. Diagnostics without data values go to your log workspace.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" class="ygd" viewBox="0 0 1152 716" width="1152" height="716" role="img" aria-labelledby="t-fig-01-context d-fig-01-context">
+<title id="t-fig-01-context">System context</title>
+<desc id="d-fig-01-context">A context diagram with Ygdra Core, one customer installation, in the centre. On the left, your source systems send read-only SQL snapshots, your capture pipeline sends capture sets with a manifest, and your directory signs people in. Above, a data owner declares contracts and purposes, a steward runs loads and registers agents, and an auditor reads the call log. On the right, Ygdra Core answers your agent host over MCP, read-only, and an engineer asks the agent host questions. The agent host sends prompts to a model provider of your choice; that hop lies outside Ygdra Core. Diagnostics without data values go to your log workspace.</desc>
 <style>.ygd{--bg:#eeebe3;--ink:#15140f;--ink2:#5c5a53;--edge:#15140f;--panel:#e5e2db;--acc:#ff5a1f;--accink:#b8390a;--ok:#656e54;--warn:#9e4e2a;--ash:#6e6c64}
 @media (prefers-color-scheme:dark){.ygd:not(.light){--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}}
 .ygd.dark{--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}
@@ -30,27 +30,37 @@
 .ygd .m12i{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
 .ygd .halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
 .ygd .acct{fill:var(--accink)}
+.ygd .base{fill:var(--panel);stroke:var(--ink);stroke-width:2}
+.ygd .t26{font-size:26px;font-weight:700}
+.ygd .t22{font-size:22px;font-weight:700}
+.ygd .t17b{font-size:17px;font-weight:600}
+.ygd .t16b{font-size:16px;font-weight:600}
+.ygd .t16{font-size:16px;font-weight:400}
+.ygd .s16{font-size:16px;font-weight:400;fill:var(--ink2)}
+.ygd .s15{font-size:15px;font-weight:400;fill:var(--ink2)}
+.ygd .l15{font-size:15px;font-weight:400}
+.ygd .k15{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:15px;font-weight:500;letter-spacing:.03em;text-transform:uppercase;fill:var(--ink2)}
 </style>
 <rect class="bg" x="0" y="0" width="1152" height="716"/>
 <g transform="translate(0,-40)">
-<g class="node" data-node="0"><rect class="panel" x="360" y="250" width="432" height="300"/><text class="m12" x="370" y="268">System in focus</text><text class="s14" x="370" y="286">Ygdra Core</text><text class="s12" x="370" y="306">One customer installation.</text><text class="s12" x="370" y="322">A verified copy of your data with its full history.</text><text class="s12" x="370" y="338">Fixed views declared in a data contract.</text><text class="s12" x="370" y="354">One read-only door for agents.</text><text class="s12" x="370" y="370">Every answer logged before it leaves.</text><text class="s12" x="370" y="386">Nothing in Ygdra Core calls, hosts or chooses a model.</text></g>
-<g class="node" data-node="1"><rect class="plain" x="333" y="76" width="150" height="62"/><text class="m12" x="343" y="94">Person role</text><text class="s14" x="343" y="112">Data owner</text></g>
+<g class="node" data-node="0"><rect class="panel" x="360" y="250" width="432" height="300"/><text class="m12" x="370" y="268">System in focus</text><text class="s14 tt" x="370" y="286">Ygdra Core</text><text class="s12" x="370" y="306">One customer installation.</text><text class="s12" x="370" y="322">A verified copy of your data with its full history.</text><text class="s12" x="370" y="338">Fixed views declared in a data contract.</text><text class="s12" x="370" y="354">One read-only door for agents.</text><text class="s12" x="370" y="370">Every answer logged before it leaves.</text><text class="s12" x="370" y="386">Nothing in Ygdra Core calls, hosts or chooses a model.</text></g>
+<g class="node" data-node="1"><rect class="plain" x="333" y="76" width="150" height="62"/><text class="m12" x="343" y="94">Person role</text><text class="s14 tt" x="343" y="112">Data owner</text></g>
 <path class="ln" d="M408,138 L408,250"/>
 <path class="head" d="M400,242 L408,250 L416,242"/>
 <text class="s12i halo" x="418" y="178">declares contracts</text>
 <text class="s12i halo" x="418" y="194">and purposes</text>
-<g class="node" data-node="2"><rect class="plain" x="501" y="76" width="150" height="62"/><text class="m12" x="511" y="94">Person role</text><text class="s14" x="511" y="112">Steward</text></g>
+<g class="node" data-node="2"><rect class="plain" x="501" y="76" width="150" height="62"/><text class="m12" x="511" y="94">Person role</text><text class="s14 tt" x="511" y="112">Steward</text></g>
 <path class="ln" d="M576,138 L576,250"/>
 <path class="head" d="M568,242 L576,250 L584,242"/>
 <text class="s12i halo" x="586" y="178">runs loads,</text>
 <text class="s12i halo" x="586" y="194">registers agents</text>
-<g class="node" data-node="3"><rect class="plain" x="669" y="76" width="150" height="62"/><text class="m12" x="679" y="94">Person role</text><text class="s14" x="679" y="112">Auditor</text></g>
+<g class="node" data-node="3"><rect class="plain" x="669" y="76" width="150" height="62"/><text class="m12" x="679" y="94">Person role</text><text class="s14 tt" x="679" y="112">Auditor</text></g>
 <path class="ln" d="M744,138 L744,250"/>
 <path class="head" d="M736,242 L744,250 L752,242"/>
 <text class="s12i halo" x="754" y="178">reads the call log</text>
-<g class="node" data-node="4"><rect class="plain" x="24" y="270" width="200" height="70"/><text class="m12" x="34" y="288">External</text><text class="s14" x="34" y="306">Your source systems</text><text class="s12" x="34" y="326">PLM, ERP, files</text></g>
-<g class="node" data-node="5"><rect class="plain" x="24" y="400" width="200" height="70"/><text class="m12" x="34" y="418">External process</text><text class="s14" x="34" y="436">Capture pipeline</text><text class="s12" x="34" y="456">yours or a partner's</text></g>
-<g class="node" data-node="6"><rect class="plain" x="24" y="500" width="200" height="68"/><text class="m12" x="34" y="518">External</text><text class="s14" x="34" y="536">Your directory</text><text class="s12" x="34" y="556">OpenID Connect</text></g>
+<g class="node" data-node="4"><rect class="plain" x="24" y="270" width="200" height="70"/><text class="m12" x="34" y="288">External</text><text class="s14 tt" x="34" y="306">Your source systems</text><text class="s12" x="34" y="326">PLM, ERP, files</text></g>
+<g class="node" data-node="5"><rect class="plain" x="24" y="400" width="200" height="70"/><text class="m12" x="34" y="418">External process</text><text class="s14 tt" x="34" y="436">Capture pipeline</text><text class="s12" x="34" y="456">yours or a partner's</text></g>
+<g class="node" data-node="6"><rect class="plain" x="24" y="500" width="200" height="68"/><text class="m12" x="34" y="518">External</text><text class="s14 tt" x="34" y="536">Your directory</text><text class="s12" x="34" y="556">OpenID Connect</text></g>
 <path class="ln" d="M124,340 L124,400"/>
 <path class="head" d="M116,392 L124,400 L132,392"/>
 <text class="s12i halo" x="134" y="376">exports</text>
@@ -66,8 +76,8 @@
 <path class="head" d="M352,526 L360,534 L352,542"/>
 <text class="s12i halo" x="238" y="510">sign-in</text>
 <text class="s12i halo" x="238" y="526">for people</text>
-<g class="node" data-node="7"><rect class="plain" x="928" y="76" width="200" height="84"/><text class="m12" x="938" y="94">Person role</text><text class="s14" x="938" y="112">Engineer</text><text class="s12" x="938" y="132">through programs and</text><text class="s12" x="938" y="148">agents</text></g>
-<g class="node" data-node="8"><rect class="plain" x="928" y="340" width="200" height="70"/><text class="m12" x="938" y="358">External</text><text class="s14" x="938" y="376">Your agent host</text><text class="s12" x="938" y="396">MCP client and agent</text></g>
+<g class="node" data-node="7"><rect class="plain" x="928" y="76" width="200" height="84"/><text class="m12" x="938" y="94">Person role</text><text class="s14 tt" x="938" y="112">Engineer</text><text class="s12" x="938" y="132">through programs and</text><text class="s12" x="938" y="148">agents</text></g>
+<g class="node" data-node="8"><rect class="plain" x="928" y="340" width="200" height="70"/><text class="m12" x="938" y="358">External</text><text class="s14 tt" x="938" y="376">Your agent host</text><text class="s12" x="938" y="396">MCP client and agent</text></g>
 <path class="ln" d="M1028,160 L1028,340"/>
 <path class="head" d="M1020,332 L1028,340 L1036,332"/>
 <text class="s12i halo" x="1038" y="250">asks questions</text>
@@ -77,19 +87,18 @@
 <text class="s12i halo" x="806" y="351">answers over MCP,</text>
 <text class="s12i halo" x="806" y="367">read-only</text>
 <text class="m12i" x="800" y="399">the door</text>
-<g class="node" data-node="9"><rect class="plain" x="928" y="520" width="200" height="70"/><text class="m12" x="938" y="538">Outside Ygdra Core</text><text class="s14" x="938" y="556">Model provider</text><text class="s12" x="938" y="576">your choice</text></g>
+<g class="node" data-node="9"><rect class="plain" x="928" y="520" width="200" height="70"/><text class="m12" x="938" y="538">Outside Ygdra Core</text><text class="s14 tt" x="938" y="556">Model provider</text><text class="s12" x="938" y="576">your choice</text></g>
 <path class="ln out" d="M1028,410 L1028,520"/>
 <path class="head out" d="M1020,512 L1028,520 L1036,512"/>
 <text class="s12i halo" x="1018" y="450" text-anchor="end">prompt with answer rows,</text>
 <text class="s12i halo" x="1018" y="466" text-anchor="end">governed by your</text>
 <text class="s12i halo" x="1018" y="482" text-anchor="end">agent platform</text>
-<g class="node" data-node="10"><rect class="plain" x="480" y="600" width="200" height="58"/><text class="m12" x="490" y="618">External</text><text class="s14" x="490" y="636">Your log workspace</text></g>
+<g class="node" data-node="10"><rect class="plain" x="480" y="600" width="200" height="58"/><text class="m12" x="490" y="618">External</text><text class="s14 tt" x="490" y="636">Your log workspace</text></g>
 <path class="ln" d="M576,550 L576,600"/>
 <path class="head" d="M568,592 L576,600 L584,592"/>
 <text class="s12i halo" x="586" y="578">diagnostics, no data values</text>
 <path class="rule" d="M24,678 L1128,678"/>
 <path class="ln out" d="M24,692 L60,692"/>
 <text class="s12i" x="68" y="696">Outside Ygdra Core: governed by your own platform</text>
-<text class="s12i" x="434.1" y="696">Orange dot: the door, read-only and the same for every agent</text>
 </g>
 </svg>

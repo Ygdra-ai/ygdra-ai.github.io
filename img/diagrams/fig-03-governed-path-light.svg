@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="ygd light" viewBox="0 0 1152 954" width="1152" height="954" role="img" aria-labelledby="t d">
-<title id="t">The governed path, with trust boundaries</title>
-<desc id="d">A data-flow diagram of the governed path from source system to agent, with trust boundaries as dash-dot frames. Capture feeds a check-load-verify step that refuses any mismatch; the insert-only history store never rewrites; an as-of read serves committed loads only. The as-of read feeds the read-only door and the read API. The door writes one row per answer, with its hash, to the call log and returns the answer to your agent host; the read API returns pages to your program. The agent host sends answer rows to a model provider, outside Ygdra Core. The auditor reads the call log by query; one auditor view is planned.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" class="ygd light" viewBox="0 0 1152 954" width="1152" height="954" role="img" aria-labelledby="t-fig-03-governed-path d-fig-03-governed-path">
+<title id="t-fig-03-governed-path">The governed path, with trust boundaries</title>
+<desc id="d-fig-03-governed-path">A data-flow diagram of the governed path from source system to agent, with trust boundaries as dash-dot frames. Capture feeds a check-load-verify step that refuses any mismatch; the insert-only history store never rewrites; an as-of read serves committed loads only. The as-of read feeds the read-only door and the read API. The door writes one row per answer, with its hash, to the call log and returns the answer to your agent host; the read API returns pages to your program. The agent host sends answer rows to a model provider, outside Ygdra Core. The auditor reads the call log by query; one auditor view is planned.</desc>
 <style>.ygd{--bg:#eeebe3;--ink:#15140f;--ink2:#5c5a53;--edge:#15140f;--panel:#e5e2db;--acc:#ff5a1f;--accink:#b8390a;--ok:#656e54;--warn:#9e4e2a;--ash:#6e6c64}
 @media (prefers-color-scheme:dark){.ygd:not(.light){--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}}
 .ygd.dark{--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}
@@ -30,6 +30,16 @@
 .ygd .m12i{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
 .ygd .halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
 .ygd .acct{fill:var(--accink)}
+.ygd .base{fill:var(--panel);stroke:var(--ink);stroke-width:2}
+.ygd .t26{font-size:26px;font-weight:700}
+.ygd .t22{font-size:22px;font-weight:700}
+.ygd .t17b{font-size:17px;font-weight:600}
+.ygd .t16b{font-size:16px;font-weight:600}
+.ygd .t16{font-size:16px;font-weight:400}
+.ygd .s16{font-size:16px;font-weight:400;fill:var(--ink2)}
+.ygd .s15{font-size:15px;font-weight:400;fill:var(--ink2)}
+.ygd .l15{font-size:15px;font-weight:400}
+.ygd .k15{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:15px;font-weight:500;letter-spacing:.03em;text-transform:uppercase;fill:var(--ink2)}
 </style>
 <rect class="bg" x="0" y="0" width="1152" height="954"/>
 <g transform="translate(0,-40)">
@@ -42,19 +52,19 @@
 <rect class="bnd" x="572" y="462" width="372" height="128"/>
 <rect class="bg" x="582" y="453" width="162.48" height="18"/>
 <text class="m12" x="588" y="466">Your agent platform</text>
-<g class="node" data-node="0"><rect class="plain" x="24" y="100" width="152" height="84"/><text class="m12" x="34" y="118">External</text><text class="s14" x="34" y="136">Source system</text></g>
-<g class="node" data-node="1"><rect class="panel" x="212" y="100" width="152" height="84"/><text class="m12" x="222" y="118">Process</text><text class="s14" x="222" y="136">Capture</text><text class="s12" x="222" y="156">capture set or SQL</text><text class="s12" x="222" y="172">snapshot</text></g>
-<g class="node" data-node="2"><rect class="panel" x="400" y="100" width="152" height="84"/><text class="m12" x="410" y="118">Process</text><text class="s14" x="410" y="136">Check, load,</text><text class="s14" x="410" y="154">verify</text></g>
-<g class="node" data-node="3"><rect class="panel" x="588" y="100" width="152" height="84"/><text class="m12" x="598" y="118">Store</text><text class="s14" x="598" y="136">History</text><text class="s12" x="598" y="156">insert-only</text></g>
-<g class="node" data-node="4"><rect class="panel" x="776" y="100" width="152" height="84"/><text class="m12" x="786" y="118">Process</text><text class="s14" x="786" y="136">As-of read</text><text class="s12" x="786" y="156">committed loads</text><text class="s12" x="786" y="172">only</text></g>
-<g class="node" data-node="5"><rect class="panel" x="588" y="296" width="152" height="84"/><text class="m12" x="598" y="314">Process</text><text class="s14" x="598" y="332">Read API</text></g>
-<g class="node" data-node="6"><rect class="panel" x="776" y="296" width="152" height="84"/><text class="m12" x="786" y="314">Process</text><text class="s14" x="786" y="332">Read-only door</text></g>
+<g class="node" data-node="0"><rect class="plain" x="24" y="100" width="152" height="84"/><text class="m12" x="34" y="118">External</text><text class="s14 tt" x="34" y="136">Source system</text></g>
+<g class="node" data-node="1"><rect class="panel" x="212" y="100" width="152" height="84"/><text class="m12" x="222" y="118">Process</text><text class="s14 tt" x="222" y="136">Capture</text><text class="s12" x="222" y="156">capture set or SQL</text><text class="s12" x="222" y="172">snapshot</text></g>
+<g class="node" data-node="2"><rect class="panel" x="400" y="100" width="152" height="84"/><text class="m12" x="410" y="118">Process</text><text class="s14 tt" x="410" y="136">Check, load,</text><text class="s14 tt" x="410" y="154">verify</text></g>
+<g class="node" data-node="3"><rect class="panel" x="588" y="100" width="152" height="84"/><text class="m12" x="598" y="118">Store</text><text class="s14 tt" x="598" y="136">History</text><text class="s12" x="598" y="156">insert-only</text></g>
+<g class="node" data-node="4"><rect class="panel" x="776" y="100" width="152" height="84"/><text class="m12" x="786" y="118">Process</text><text class="s14 tt" x="786" y="136">As-of read</text><text class="s12" x="786" y="156">committed loads</text><text class="s12" x="786" y="172">only</text></g>
+<g class="node" data-node="5"><rect class="panel" x="588" y="296" width="152" height="84"/><text class="m12" x="598" y="314">Process</text><text class="s14 tt" x="598" y="332">Read API</text></g>
+<g class="node" data-node="6"><rect class="panel" x="776" y="296" width="152" height="84"/><text class="m12" x="786" y="314">Process</text><text class="s14 tt" x="786" y="332">Read-only door</text></g>
 <circle class="acc" cx="928" cy="296" r="6"/>
-<g class="node" data-node="7"><rect class="panel" x="968" y="296" width="160" height="84"/><text class="m12" x="978" y="314">Store</text><text class="s14" x="978" y="332">Call log</text><text class="s12" x="978" y="352">insert-only</text></g>
-<g class="node" data-node="8"><rect class="plain" x="588" y="486" width="152" height="84"/><text class="m12" x="598" y="504">External</text><text class="s14" x="598" y="522">Your program</text></g>
-<g class="node" data-node="9"><rect class="plain" x="776" y="486" width="152" height="84"/><text class="m12" x="786" y="504">External</text><text class="s14" x="786" y="522">Your agent host</text></g>
-<g class="node" data-node="10"><rect class="plain" x="968" y="486" width="160" height="84"/><text class="m12" x="978" y="504">Person role</text><text class="s14" x="978" y="522">Auditor</text></g>
-<g class="node" data-node="11"><rect class="plain" x="776" y="636" width="152" height="84"/><text class="m12" x="786" y="654">External</text><text class="s14" x="786" y="672">Model provider</text></g>
+<g class="node" data-node="7"><rect class="panel" x="968" y="296" width="160" height="84"/><text class="m12" x="978" y="314">Store</text><text class="s14 tt" x="978" y="332">Call log</text><text class="s12" x="978" y="352">insert-only</text></g>
+<g class="node" data-node="8"><rect class="plain" x="588" y="486" width="152" height="84"/><text class="m12" x="598" y="504">External</text><text class="s14 tt" x="598" y="522">Your program</text></g>
+<g class="node" data-node="9"><rect class="plain" x="776" y="486" width="152" height="84"/><text class="m12" x="786" y="504">External</text><text class="s14 tt" x="786" y="522">Your agent host</text></g>
+<g class="node" data-node="10"><rect class="plain" x="968" y="486" width="160" height="84"/><text class="m12" x="978" y="504">Person role</text><text class="s14 tt" x="978" y="522">Auditor</text></g>
+<g class="node" data-node="11"><rect class="plain" x="776" y="636" width="152" height="84"/><text class="m12" x="786" y="654">External</text><text class="s14 tt" x="786" y="672">Model provider</text></g>
 <path class="ln" d="M176,136 L212,136"/>
 <path class="head" d="M204,128 L212,136 L204,144"/>
 <g class="co"><rect class="plain" x="184" y="104" width="20" height="20"/><text class="m12i" x="194" y="118" text-anchor="middle">1</text></g>
@@ -116,6 +126,5 @@
 <text class="s12i" x="68" y="934">Outside Ygdra Core</text>
 <rect class="bnd" x="220.2" y="924" width="36" height="12"/>
 <text class="s12i" x="264.2" y="934">Trust boundary</text>
-<text class="s12i" x="388.8" y="934">Orange dot: the door</text>
 </g>
 </svg>

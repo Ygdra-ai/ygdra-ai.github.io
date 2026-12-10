@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="ygd light" viewBox="0 0 420 608" width="420" height="608" role="img" aria-labelledby="t-opm-layers-phone d-opm-layers-phone">
+<title id="t-opm-layers-phone">Where the operating model sits</title>
+<desc id="d-opm-layers-phone">A layer map. At the top, your management system and portfolio gates. In the middle, the Ygdra operating model, the rules and one record of decisions, between your team method on one side and your agent registry on the other. Below, your tracker, git and CI, where the tracker keeps the work items, and at the bottom your agent runtimes and frameworks. Item changes come from the tracker into the operating model.</desc>
+<style>.ygd{--bg:#eeebe3;--ink:#15140f;--ink2:#5c5a53;--edge:#15140f;--panel:#e5e2db;--acc:#ff5a1f;--accink:#b8390a;--ok:#656e54;--warn:#9e4e2a;--ash:#6e6c64}
+@media (prefers-color-scheme:dark){.ygd:not(.light){--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}}
+.ygd.dark{--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}
+.ygd .bg{fill:var(--bg)}
+.ygd .panel{fill:var(--panel);stroke:var(--edge);stroke-width:1}
+.ygd .plain{fill:var(--bg);stroke:var(--edge);stroke-width:1}
+.ygd .gate{fill:var(--bg);stroke:var(--ink);stroke-width:2}
+.ygd .docbox{fill:none;stroke:var(--edge);stroke-width:1;stroke-dasharray:6 4}
+.ygd .lane{fill:none;stroke:var(--edge);stroke-width:1}
+.ygd .laneband{fill:var(--panel);fill-opacity:.55;stroke:none}
+.ygd .bnd{fill:none;stroke:var(--ash);stroke-width:1.5;stroke-dasharray:12 3 2 3}
+.ygd .life{stroke:var(--ash);stroke-width:1;stroke-dasharray:12 3 2 3;fill:none}
+.ygd .rule{stroke:var(--edge);stroke-width:1;fill:none}
+.ygd .ln{fill:none;stroke:var(--ink);stroke-width:1.5}
+.ygd .ln.des{}
+.ygd .ln.dot{stroke-dasharray:1.5 4}
+.ygd .ln.out{stroke:var(--ink2);stroke-dasharray:12 5}
+.ygd .head{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linejoin:miter;stroke-linecap:square}
+.ygd .head.out{stroke:var(--ink2)}
+.ygd .acc{fill:var(--acc);stroke:none}
+.ygd text{fill:var(--ink);font-family:Archivo, 'Helvetica Neue', Arial, sans-serif}
+.ygd .s14{font-size:14px;font-weight:500}
+.ygd .s13{font-size:13px;font-weight:400}
+.ygd .s12{font-size:12px;font-weight:400;fill:var(--ink2)}
+.ygd .s12i{font-size:12px;font-weight:400}
+.ygd .m12{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;fill:var(--ink2)}
+.ygd .m12i{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+.ygd .halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.ygd .acct{fill:var(--accink)}
+.ygd .base{fill:var(--panel);stroke:var(--ink);stroke-width:2}
+.ygd .t26{font-size:26px;font-weight:700}
+.ygd .t22{font-size:22px;font-weight:700}
+.ygd .t17b{font-size:17px;font-weight:600}
+.ygd .t16b{font-size:16px;font-weight:600}
+.ygd .t16{font-size:16px;font-weight:400}
+.ygd .s16{font-size:16px;font-weight:400;fill:var(--ink2)}
+.ygd .s15{font-size:15px;font-weight:400;fill:var(--ink2)}
+.ygd .l15{font-size:15px;font-weight:400}
+.ygd .k15{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:15px;font-weight:500;letter-spacing:.03em;text-transform:uppercase;fill:var(--ink2)}
+</style>
+<rect class="bg" x="0" y="0" width="420" height="608"/>
+<g transform="translate(0,-40)">
+<g class="node" data-node="0"><rect class="plain" x="24" y="60" width="372" height="72"/><text class="m12" x="34" y="78">Yours</text><text class="s14 tt" x="34" y="96">Management system and portfolio gates</text></g>
+<g class="node" data-node="1"><rect class="plain" x="24" y="148" width="180" height="72"/><text class="m12" x="34" y="166">Yours</text><text class="s14 tt" x="34" y="184">Your team method</text></g>
+<g class="node" data-node="2"><rect class="plain" x="216" y="148" width="180" height="72"/><text class="m12" x="226" y="166">Yours</text><text class="s14 tt" x="226" y="184">Your agent registry</text><text class="s12" x="226" y="204">or control plane</text></g>
+<g class="node" data-node="3"><rect class="panel" x="24" y="236" width="372" height="80"/><text class="s14 tt" x="34" y="258">The Ygdra operating model</text><text class="s12" x="34" y="278">the rules, and one record of decisions</text></g>
+<circle class="acc" cx="396" cy="236" r="6"/>
+<g class="node" data-node="4"><rect class="plain" x="24" y="388" width="372" height="72"/><text class="m12" x="34" y="406">Yours</text><text class="s14 tt" x="34" y="424">Tracker, git and CI</text><text class="s12" x="34" y="444">the tracker keeps the work items</text></g>
+<g class="node" data-node="5"><rect class="plain" x="24" y="476" width="372" height="60"/><text class="m12" x="34" y="494">Yours</text><text class="s14 tt" x="34" y="512">Agent runtimes and frameworks</text></g>
+<path class="ln" d="M210,388 L210,316"/>
+<path class="head" d="M202,324 L210,316 L218,324"/>
+<text class="s12i halo" x="220" y="340">item changes come in</text>
+<path class="rule" d="M24,570 L396,570"/>
+<path class="ln" d="M24,584 L60,584"/>
+<path class="head" d="M52,576 L60,584 L52,592"/>
+<text class="s12i" x="68" y="588">Changes coming in</text>
+</g>
+</svg>

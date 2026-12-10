@@ -29,7 +29,7 @@
 <link rel="preload" href="/fonts/Archivo-400-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/InstrumentSerif-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/site-v20.css">
-<meta name="ygdra-release" content="Web v2.5">
+<meta name="ygdra-release" content="Web v2.6">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://ygdra.ai/#org", "name": "Ygdra", "url": "https://ygdra.ai/"}, {"@type": "Article", "headline": "The operating model in brief", "description": "How people and AI agents work together in the Ygdra operating model: one door for decisions, one record of who intended, who checked and who decided.", "datePublished": "2026-12-04", "dateModified": "2026-12-10", "inLanguage": "en", "mainEntityOfPage": "https://ygdra.ai/papers/operating-model/", "author": {"@id": "https://ygdra.ai/#org"}, "publisher": {"@id": "https://ygdra.ai/#org"}, "image": "https://ygdra.ai/img/share-v2-1200x627.png"}]}</script>
 </head>
 <body>
@@ -45,7 +45,7 @@
     <li><a href="/about/">About</a></li>
   </ul></nav>
 </div></header>
-<main id="main" class="doc"><div class="wrap">
+<main id="main" class="doc opm"><div class="wrap">
   <header class="doc-head">
     <p class="tb"><span>YGD · PAPER-03</span><span class="tb-title" aria-hidden="true">The operating model in brief</span><span>2026-12-10</span></p>
     <h1 class="doc-title">The operating model in brief</h1>
@@ -54,49 +54,340 @@
   </header>
   <section class="block" aria-label="What this paper argues"><p class="lede">When AI agents do much of the work, the hard parts are intent, checking and accountability. The Ygdra operating model is the set of rules, roles and one record by which people and AI agents work together.</p>
   <p><a href="/papers/Ygdra_Operating_Model.pdf">Open the white paper (PDF) <span aria-hidden="true">→</span></a></p></section>
+  <p class="map-head">People and agents do the work. People own the decisions. The record remembers both.</p>
+  <figure class="fig map" id="opm-map">
+    <div class="map-frame"><svg focusable="false" xmlns="http://www.w3.org/2000/svg" class="ygd dark map-wide" viewBox="0 0 1104 636" width="1104" height="636" role="group" aria-labelledby="t-opm-map d-opm-map">
+<title id="t-opm-map">The Ygdra operating model in one picture</title>
+<desc id="d-opm-map">A map of the Ygdra operating model. Across the top, work in four levels (goal, epic, item, step) and, beside it, your own tools, where your tracker keeps the items. Below, six stages left to right: intent, specify, build, verify, release and learn, with an arrow from learn back to intent. Under each stage, who acts: a person states the intent, a person or an agent prepares the specification, a person or an agent builds the change, another actor checks it and is never the builder, a person decides and answers for it, and a person reviews the evidence and sets the next intent. Under verify, release and learn sit the check, the decision card and the weekly evidence review. Every stage files its acts in one record of signed acts at the base, kept by you and written by one program, with a ledger of receipts in which each receipt locks the one before. Every box links to the section that explains it.</desc>
+<style>.ygd{--bg:#eeebe3;--ink:#15140f;--ink2:#5c5a53;--edge:#15140f;--panel:#e5e2db;--acc:#ff5a1f;--accink:#b8390a;--ok:#656e54;--warn:#9e4e2a;--ash:#6e6c64}
+@media (prefers-color-scheme:dark){.ygd:not(.light){--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}}
+.ygd.dark{--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}
+.ygd .bg{fill:var(--bg)}
+.ygd .panel{fill:var(--panel);stroke:var(--edge);stroke-width:1}
+.ygd .plain{fill:var(--bg);stroke:var(--edge);stroke-width:1}
+.ygd .gate{fill:var(--bg);stroke:var(--ink);stroke-width:2}
+.ygd .docbox{fill:none;stroke:var(--edge);stroke-width:1;stroke-dasharray:6 4}
+.ygd .lane{fill:none;stroke:var(--edge);stroke-width:1}
+.ygd .laneband{fill:var(--panel);fill-opacity:.55;stroke:none}
+.ygd .bnd{fill:none;stroke:var(--ash);stroke-width:1.5;stroke-dasharray:12 3 2 3}
+.ygd .life{stroke:var(--ash);stroke-width:1;stroke-dasharray:12 3 2 3;fill:none}
+.ygd .rule{stroke:var(--edge);stroke-width:1;fill:none}
+.ygd .ln{fill:none;stroke:var(--ink);stroke-width:1.5}
+.ygd .ln.des{}
+.ygd .ln.dot{stroke-dasharray:1.5 4}
+.ygd .ln.out{stroke:var(--ink2);stroke-dasharray:12 5}
+.ygd .head{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linejoin:miter;stroke-linecap:square}
+.ygd .head.out{stroke:var(--ink2)}
+.ygd .acc{fill:var(--acc);stroke:none}
+.ygd text{fill:var(--ink);font-family:Archivo, 'Helvetica Neue', Arial, sans-serif}
+.ygd .s14{font-size:14px;font-weight:500}
+.ygd .s13{font-size:13px;font-weight:400}
+.ygd .s12{font-size:12px;font-weight:400;fill:var(--ink2)}
+.ygd .s12i{font-size:12px;font-weight:400}
+.ygd .m12{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;fill:var(--ink2)}
+.ygd .m12i{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+.ygd .halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.ygd .acct{fill:var(--accink)}
+.ygd .base{fill:var(--panel);stroke:var(--ink);stroke-width:2}
+.ygd .t26{font-size:26px;font-weight:700}
+.ygd .t22{font-size:22px;font-weight:700}
+.ygd .t17b{font-size:17px;font-weight:600}
+.ygd .t16b{font-size:16px;font-weight:600}
+.ygd .t16{font-size:16px;font-weight:400}
+.ygd .s16{font-size:16px;font-weight:400;fill:var(--ink2)}
+.ygd .s15{font-size:15px;font-weight:400;fill:var(--ink2)}
+.ygd .l15{font-size:15px;font-weight:400}
+.ygd .k15{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:15px;font-weight:500;letter-spacing:.03em;text-transform:uppercase;fill:var(--ink2)}
+.ygd a.lnk{cursor:pointer;outline:none}
+.ygd a.lnk rect{transition:stroke-width .12s}
+.ygd a.lnk:hover rect.panel,.ygd a.lnk:hover rect.plain,.ygd a.lnk:hover rect.gate,.ygd a.lnk:hover rect.base{stroke:var(--ink);stroke-width:3}
+.ygd a.lnk:focus-visible rect.panel,.ygd a.lnk:focus-visible rect.plain,.ygd a.lnk:focus-visible rect.gate,.ygd a.lnk:focus-visible rect.base{stroke:var(--ink);stroke-width:5}
+.ygd a.lnk:hover text.tt,.ygd a.lnk:focus-visible text.tt{text-decoration:underline}
+</style>
+<g transform="translate(0,-40)">
+<a class="lnk" href="#h-levels" aria-label="Work in four levels: read the levels of work"><g class="node" data-node="0"><rect class="plain" x="8" y="56" width="532" height="68"/><text class="k15" x="18" y="77">Work in four levels</text><text class="t16 tt" x="18" y="97">Goal · epic · item · step</text></g></a>
+<a class="lnk" href="#h-fit" aria-label="Beside your own tools: read how it fits what you have"><g class="node" data-node="1"><rect class="plain" x="564" y="56" width="532" height="68"/><text class="k15" x="574" y="77">Beside your own tools</text><text class="t16 tt" x="574" y="97">Your tracker keeps the items</text></g></a>
+<a class="lnk" href="#st-intent" aria-label="Stage 1, intent: read this stage in the table"><g class="node" data-node="2"><rect class="panel" x="8" y="184" width="164" height="84"/><text class="k15" x="18" y="205">01</text><text class="t26 tt" x="18" y="235">Intent</text></g></a>
+<a class="lnk" href="#st-specify" aria-label="Stage 2, specify: read this stage in the table"><g class="node" data-node="3"><rect class="panel" x="192.8" y="184" width="164" height="84"/><text class="k15" x="202.8" y="205">02</text><text class="t26 tt" x="202.8" y="235">Specify</text></g></a>
+<a class="lnk" href="#st-build" aria-label="Stage 3, build: read this stage in the table"><g class="node" data-node="4"><rect class="panel" x="377.6" y="184" width="164" height="84"/><text class="k15" x="387.6" y="205">03</text><text class="t26 tt" x="387.6" y="235">Build</text></g></a>
+<a class="lnk" href="#st-verify" aria-label="Stage 4, verify: read this stage in the table"><g class="node" data-node="5"><rect class="panel" x="562.4" y="184" width="164" height="84"/><text class="k15" x="572.4" y="205">04</text><text class="t26 tt" x="572.4" y="235">Verify</text></g></a>
+<a class="lnk" href="#st-release" aria-label="Stage 5, release: read this stage in the table"><g class="node" data-node="6"><rect class="panel" x="747.2" y="184" width="164" height="84"/><text class="k15" x="757.2" y="205">05</text><text class="t26 tt" x="757.2" y="235">Release</text></g></a>
+<a class="lnk" href="#st-learn" aria-label="Stage 6, learn: read this stage in the table"><g class="node" data-node="7"><rect class="panel" x="932" y="184" width="164" height="84"/><text class="k15" x="942" y="205">06</text><text class="t26 tt" x="942" y="235">Learn</text></g></a>
+<path class="ln" d="M172,226 L192.8,226"/>
+<path class="head" d="M184.8,218 L192.8,226 L184.8,234"/>
+<path class="ln" d="M356.8,226 L377.6,226"/>
+<path class="head" d="M369.6,218 L377.6,226 L369.6,234"/>
+<path class="ln" d="M541.6,226 L562.4,226"/>
+<path class="head" d="M554.4,218 L562.4,226 L554.4,234"/>
+<path class="ln" d="M726.4,226 L747.2,226"/>
+<path class="head" d="M739.2,218 L747.2,226 L739.2,234"/>
+<path class="ln" d="M911.2,226 L932,226"/>
+<path class="head" d="M924,218 L932,226 L924,234"/>
+<path class="ln" d="M1014,184 L1014,162 L90,162 L90,184"/>
+<path class="head" d="M82,176 L90,184 L98,176"/>
+<text class="l15 halo" x="552" y="154" text-anchor="middle">what was learned feeds the next intent</text>
+<a class="lnk" href="#role-accountable" aria-label="Person: states the intent. Read about the accountable person"><g class="node" data-node="8"><rect class="plain" x="8" y="292" width="164" height="104"/><text class="k15" x="18" y="313">PERSON</text><text class="t16 tt" x="18" y="333">States the</text><text class="t16 tt" x="18" y="353">intent</text></g></a>
+<a class="lnk" href="#role-builder" aria-label="Person or agent: prepares the specification. Read about builders"><g class="node" data-node="9"><rect class="plain" x="192.8" y="292" width="164" height="104"/><text class="k15" x="202.8" y="313">PERSON OR AGENT</text><text class="t16 tt" x="202.8" y="333">Prepares the</text><text class="t16 tt" x="202.8" y="353">specification</text></g></a>
+<a class="lnk" href="#role-builder" aria-label="Person or agent: builds the change. Read about builders"><g class="node" data-node="10"><rect class="plain" x="377.6" y="292" width="164" height="104"/><text class="k15" x="387.6" y="313">PERSON OR AGENT</text><text class="t16 tt" x="387.6" y="333">Builds the</text><text class="t16 tt" x="387.6" y="353">change</text></g></a>
+<a class="lnk" href="#role-checker" aria-label="Another actor: checks, never the builder. Read about checkers"><g class="node" data-node="11"><rect class="plain" x="562.4" y="292" width="164" height="104"/><text class="k15" x="572.4" y="313">ANOTHER ACTOR</text><text class="t16 tt" x="572.4" y="333">Checks, never</text><text class="t16 tt" x="572.4" y="353">the builder</text></g></a>
+<a class="lnk" href="#role-accountable" aria-label="Person: decides and answers for it. Read about the accountable person"><g class="node" data-node="12"><rect class="plain" x="747.2" y="292" width="164" height="104"/><text class="k15" x="757.2" y="313">PERSON</text><text class="t16 tt" x="757.2" y="333">Decides and</text><text class="t16 tt" x="757.2" y="353">answers for it</text></g></a>
+<a class="lnk" href="#role-accountable" aria-label="Person: reviews evidence, sets next intent. Read about the accountable person"><g class="node" data-node="13"><rect class="plain" x="932" y="292" width="164" height="104"/><text class="k15" x="942" y="313">PERSON</text><text class="t16 tt" x="942" y="333">Reviews</text><text class="t16 tt" x="942" y="353">evidence, sets</text><text class="t16 tt" x="942" y="373">next intent</text></g></a>
+<a class="lnk" href="#role-checker" aria-label="The check: read about the checker and the tiers"><g class="node" data-node="14"><rect class="panel" x="562.4" y="416" width="164" height="100"/><text class="t16b tt" x="572.4" y="440">The check</text><text class="s15" x="572.4" y="463">follows the tier</text></g></a>
+<a class="lnk" href="#card-format" aria-label="Decision card: read what a card carries"><g class="node" data-node="15"><rect class="panel" x="747.2" y="416" width="164" height="100"/><text class="t16b tt" x="757.2" y="440">Decision card</text><text class="s15" x="757.2" y="463">with a default</text></g></a>
+<a class="lnk" href="#review-agenda" aria-label="Weekly evidence review: read its agenda"><g class="node" data-node="16"><rect class="panel" x="932" y="416" width="164" height="100"/><text class="t16b tt" x="942" y="440">Weekly evidence</text><text class="t16b tt" x="942" y="460">review</text><text class="s15" x="942" y="483">feeds the next</text><text class="s15" x="942" y="502">intent</text></g></a>
+<a class="lnk" href="#h-one" aria-label="One record of signed acts: read one door for decisions, one record"><g class="node" data-node="17"><rect class="base" x="8" y="548" width="1088" height="116"/><text class="t26 tt" x="24" y="582">One record of signed acts</text><text class="s16" x="24" y="606">kept by you; one program writes it</text></g></a>
+<circle class="acc" cx="1096" cy="548" r="7"/>
+<a class="lnk" href="#h-record" aria-label="Ledger of receipts: read the record you own"><g class="node" data-node="18"><rect class="plain" x="752" y="570" width="320" height="72"/><text class="t17b tt" x="762" y="595">Ledger of receipts</text><text class="s15" x="762" y="618">each locks the one before</text></g></a>
+<path class="ln" d="M90,396 L90,548"/>
+<path class="ln" d="M274.8,396 L274.8,548"/>
+<path class="ln" d="M459.6,396 L459.6,548"/>
+<path class="ln" d="M644.4,396 L644.4,416"/>
+<path class="ln" d="M644.4,516 L644.4,548"/>
+<path class="ln" d="M829.2,396 L829.2,416"/>
+<path class="ln" d="M829.2,516 L829.2,548"/>
+<path class="ln" d="M1014,396 L1014,416"/>
+<path class="ln" d="M1014,516 L1014,548"/>
+</g>
+</svg>
+<svg focusable="false" xmlns="http://www.w3.org/2000/svg" class="ygd dark map-tall" viewBox="0 0 380 1344" width="380" height="1344" role="group" aria-labelledby="t-opm-map-phone d-opm-map-phone">
+<title id="t-opm-map-phone">The Ygdra operating model in one picture</title>
+<desc id="d-opm-map-phone">A map of the Ygdra operating model. Across the top, work in four levels (goal, epic, item, step) and, beside it, your own tools, where your tracker keeps the items. Below, six stages left to right: intent, specify, build, verify, release and learn, with an arrow from learn back to intent. Under each stage, who acts: a person states the intent, a person or an agent prepares the specification, a person or an agent builds the change, another actor checks it and is never the builder, a person decides and answers for it, and a person reviews the evidence and sets the next intent. Under verify, release and learn sit the check, the decision card and the weekly evidence review. Every stage files its acts in one record of signed acts at the base, kept by you and written by one program, with a ledger of receipts in which each receipt locks the one before. Every box links to the section that explains it.</desc>
+<style>.ygd{--bg:#eeebe3;--ink:#15140f;--ink2:#5c5a53;--edge:#15140f;--panel:#e5e2db;--acc:#ff5a1f;--accink:#b8390a;--ok:#656e54;--warn:#9e4e2a;--ash:#6e6c64}
+@media (prefers-color-scheme:dark){.ygd:not(.light){--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}}
+.ygd.dark{--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}
+.ygd .bg{fill:var(--bg)}
+.ygd .panel{fill:var(--panel);stroke:var(--edge);stroke-width:1}
+.ygd .plain{fill:var(--bg);stroke:var(--edge);stroke-width:1}
+.ygd .gate{fill:var(--bg);stroke:var(--ink);stroke-width:2}
+.ygd .docbox{fill:none;stroke:var(--edge);stroke-width:1;stroke-dasharray:6 4}
+.ygd .lane{fill:none;stroke:var(--edge);stroke-width:1}
+.ygd .laneband{fill:var(--panel);fill-opacity:.55;stroke:none}
+.ygd .bnd{fill:none;stroke:var(--ash);stroke-width:1.5;stroke-dasharray:12 3 2 3}
+.ygd .life{stroke:var(--ash);stroke-width:1;stroke-dasharray:12 3 2 3;fill:none}
+.ygd .rule{stroke:var(--edge);stroke-width:1;fill:none}
+.ygd .ln{fill:none;stroke:var(--ink);stroke-width:1.5}
+.ygd .ln.des{}
+.ygd .ln.dot{stroke-dasharray:1.5 4}
+.ygd .ln.out{stroke:var(--ink2);stroke-dasharray:12 5}
+.ygd .head{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linejoin:miter;stroke-linecap:square}
+.ygd .head.out{stroke:var(--ink2)}
+.ygd .acc{fill:var(--acc);stroke:none}
+.ygd text{fill:var(--ink);font-family:Archivo, 'Helvetica Neue', Arial, sans-serif}
+.ygd .s14{font-size:14px;font-weight:500}
+.ygd .s13{font-size:13px;font-weight:400}
+.ygd .s12{font-size:12px;font-weight:400;fill:var(--ink2)}
+.ygd .s12i{font-size:12px;font-weight:400}
+.ygd .m12{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;fill:var(--ink2)}
+.ygd .m12i{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+.ygd .halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.ygd .acct{fill:var(--accink)}
+.ygd .base{fill:var(--panel);stroke:var(--ink);stroke-width:2}
+.ygd .t26{font-size:26px;font-weight:700}
+.ygd .t22{font-size:22px;font-weight:700}
+.ygd .t17b{font-size:17px;font-weight:600}
+.ygd .t16b{font-size:16px;font-weight:600}
+.ygd .t16{font-size:16px;font-weight:400}
+.ygd .s16{font-size:16px;font-weight:400;fill:var(--ink2)}
+.ygd .s15{font-size:15px;font-weight:400;fill:var(--ink2)}
+.ygd .l15{font-size:15px;font-weight:400}
+.ygd .k15{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:15px;font-weight:500;letter-spacing:.03em;text-transform:uppercase;fill:var(--ink2)}
+.ygd a.lnk{cursor:pointer;outline:none}
+.ygd a.lnk rect{transition:stroke-width .12s}
+.ygd a.lnk:hover rect.panel,.ygd a.lnk:hover rect.plain,.ygd a.lnk:hover rect.gate,.ygd a.lnk:hover rect.base{stroke:var(--ink);stroke-width:3}
+.ygd a.lnk:focus-visible rect.panel,.ygd a.lnk:focus-visible rect.plain,.ygd a.lnk:focus-visible rect.gate,.ygd a.lnk:focus-visible rect.base{stroke:var(--ink);stroke-width:5}
+.ygd a.lnk:hover text.tt,.ygd a.lnk:focus-visible text.tt{text-decoration:underline}
+</style>
+<g transform="translate(0,-40)">
+<a class="lnk" href="#h-levels" aria-label="Work in four levels: read the levels of work"><g class="node" data-node="0"><rect class="plain" x="6" y="56" width="368" height="68"/><text class="k15" x="16" y="77">Work in four levels</text><text class="t16 tt" x="16" y="97">Goal · epic · item · step</text></g></a>
+<a class="lnk" href="#h-fit" aria-label="Beside your own tools: read how it fits what you have"><g class="node" data-node="1"><rect class="plain" x="6" y="136" width="368" height="68"/><text class="k15" x="16" y="157">Beside your own tools</text><text class="t16 tt" x="16" y="177">Your tracker keeps the items</text></g></a>
+<a class="lnk" href="#st-intent" aria-label="Stage 1, intent: read this stage in the table"><g class="node" data-node="2"><rect class="panel" x="20" y="232" width="116" height="84"/><text class="k15" x="28" y="253">01</text><text class="t22 tt" x="28" y="279">Intent</text></g></a>
+<a class="lnk" href="#role-accountable" aria-label="Person: states the intent. Read about the accountable person"><g class="node" data-node="3"><rect class="plain" x="144" y="232" width="214" height="84"/><text class="k15" x="154" y="253">PERSON</text><text class="t16 tt" x="154" y="273">States the intent</text></g></a>
+<a class="lnk" href="#st-specify" aria-label="Stage 2, specify: read this stage in the table"><g class="node" data-node="4"><rect class="panel" x="20" y="340" width="116" height="84"/><text class="k15" x="28" y="361">02</text><text class="t22 tt" x="28" y="387">Specify</text></g></a>
+<a class="lnk" href="#role-builder" aria-label="Person or agent: prepares the specification. Read about builders"><g class="node" data-node="5"><rect class="plain" x="144" y="340" width="214" height="84"/><text class="k15" x="154" y="361">PERSON OR AGENT</text><text class="t16 tt" x="154" y="381">Prepares the</text><text class="t16 tt" x="154" y="401">specification</text></g></a>
+<a class="lnk" href="#st-build" aria-label="Stage 3, build: read this stage in the table"><g class="node" data-node="6"><rect class="panel" x="20" y="448" width="116" height="84"/><text class="k15" x="28" y="469">03</text><text class="t22 tt" x="28" y="495">Build</text></g></a>
+<a class="lnk" href="#role-builder" aria-label="Person or agent: builds the change. Read about builders"><g class="node" data-node="7"><rect class="plain" x="144" y="448" width="214" height="84"/><text class="k15" x="154" y="469">PERSON OR AGENT</text><text class="t16 tt" x="154" y="489">Builds the change</text></g></a>
+<a class="lnk" href="#st-verify" aria-label="Stage 4, verify: read this stage in the table"><g class="node" data-node="8"><rect class="panel" x="20" y="556" width="116" height="84"/><text class="k15" x="28" y="577">04</text><text class="t22 tt" x="28" y="603">Verify</text></g></a>
+<a class="lnk" href="#role-checker" aria-label="Another actor: checks, never the builder. Read about checkers"><g class="node" data-node="9"><rect class="plain" x="144" y="556" width="214" height="84"/><text class="k15" x="154" y="577">ANOTHER ACTOR</text><text class="t16 tt" x="154" y="597">Checks, never the</text><text class="t16 tt" x="154" y="617">builder</text></g></a>
+<a class="lnk" href="#role-checker" aria-label="The check: read about the checker and the tiers"><g class="node" data-node="10"><rect class="panel" x="144" y="652" width="214" height="84"/><text class="t16b tt" x="154" y="676">The check</text><text class="s15" x="154" y="699">follows the tier</text></g></a>
+<path class="ln" d="M251,640 L251,652"/>
+<a class="lnk" href="#st-release" aria-label="Stage 5, release: read this stage in the table"><g class="node" data-node="11"><rect class="panel" x="20" y="760" width="116" height="84"/><text class="k15" x="28" y="781">05</text><text class="t22 tt" x="28" y="807">Release</text></g></a>
+<a class="lnk" href="#role-accountable" aria-label="Person: decides and answers for it. Read about the accountable person"><g class="node" data-node="12"><rect class="plain" x="144" y="760" width="214" height="84"/><text class="k15" x="154" y="781">PERSON</text><text class="t16 tt" x="154" y="801">Decides and answers</text><text class="t16 tt" x="154" y="821">for it</text></g></a>
+<a class="lnk" href="#card-format" aria-label="Decision card: read what a card carries"><g class="node" data-node="13"><rect class="panel" x="144" y="856" width="214" height="84"/><text class="t16b tt" x="154" y="880">Decision card</text><text class="s15" x="154" y="903">with a default</text></g></a>
+<path class="ln" d="M251,844 L251,856"/>
+<a class="lnk" href="#st-learn" aria-label="Stage 6, learn: read this stage in the table"><g class="node" data-node="14"><rect class="panel" x="20" y="964" width="116" height="84"/><text class="k15" x="28" y="985">06</text><text class="t22 tt" x="28" y="1011">Learn</text></g></a>
+<a class="lnk" href="#role-accountable" aria-label="Person: reviews evidence, sets next intent. Read about the accountable person"><g class="node" data-node="15"><rect class="plain" x="144" y="964" width="214" height="84"/><text class="k15" x="154" y="985">PERSON</text><text class="t16 tt" x="154" y="1005">Reviews evidence,</text><text class="t16 tt" x="154" y="1025">sets next intent</text></g></a>
+<a class="lnk" href="#review-agenda" aria-label="Weekly evidence review: read its agenda"><g class="node" data-node="16"><rect class="panel" x="144" y="1060" width="214" height="84"/><text class="t16b tt" x="154" y="1084">Weekly evidence</text><text class="t16b tt" x="154" y="1104">review</text><text class="s15" x="154" y="1127">feeds the next intent</text></g></a>
+<path class="ln" d="M251,1048 L251,1060"/>
+<path class="ln" d="M78,316 L78,340"/>
+<path class="head" d="M70,332 L78,340 L86,332"/>
+<path class="ln" d="M78,424 L78,448"/>
+<path class="head" d="M70,440 L78,448 L86,440"/>
+<path class="ln" d="M78,532 L78,556"/>
+<path class="head" d="M70,548 L78,556 L86,548"/>
+<path class="ln" d="M78,640 L78,760"/>
+<path class="head" d="M70,752 L78,760 L86,752"/>
+<path class="ln" d="M78,844 L78,964"/>
+<path class="head" d="M70,956 L78,964 L86,956"/>
+<path class="ln" d="M20,1006 L12,1006 L12,274 L20,274"/>
+<path class="head" d="M12,266 L20,274 L12,282"/>
+<path class="ln" d="M358,274 L366,274"/>
+<path class="ln" d="M358,382 L366,382"/>
+<path class="ln" d="M358,490 L366,490"/>
+<path class="ln" d="M358,694 L366,694"/>
+<path class="ln" d="M358,898 L366,898"/>
+<path class="ln" d="M358,1102 L366,1102"/>
+<path class="ln" d="M366,274 L366,1176"/>
+<a class="lnk" href="#h-one" aria-label="One record of signed acts: read one door for decisions, one record"><g class="node" data-node="17"><rect class="base" x="6" y="1176" width="368" height="196"/><text class="t26 tt" x="22" y="1210">One record of</text><text class="t26 tt" x="22" y="1240">signed acts</text><text class="s16" x="22" y="1264">kept by you; one program writes it</text></g></a>
+<circle class="acc" cx="373" cy="1176" r="6"/>
+<a class="lnk" href="#h-record" aria-label="Ledger of receipts: read the record you own"><g class="node" data-node="18"><rect class="plain" x="22" y="1284" width="336" height="72"/><text class="t17b tt" x="32" y="1309">Ledger of receipts</text><text class="s15" x="32" y="1332">each locks the one before</text></g></a>
+</g>
+</svg></div>
+    <p class="map-hint">Select any part to read more.</p>
+    <figcaption>Figure 1. Every piece of work is designed to pass six stages, people and agents each do their part, and every stage files its acts in one record you own. <a class="fig-status" href="/how-it-works/#status">Status of the parts</a></figcaption>
+  </figure>
   <section class="sec" aria-labelledby="h-one">
     <div class="sec-meta"><span class="no">01</span></div>
     <div class="body">
       <h2 id="h-one">One door for decisions, one record</h2>
       <p>We propose that every decision a person or an agent takes is filed in one record as a signed act, an entry that says who did what and carries that actor’s signature.</p>
       <p>We can show you this on synthetic data: an act signed by the wrong key, or filed outside the signer’s role, is refused.</p>
+      <figure class="fig dual" id="fig-opm-act">
+        <div class="fig-frame" tabindex="0" role="group" aria-label="Figure 1, scrolls sideways on narrow screens" aria-describedby="desc-opm-act"><picture>
+          <source media="(max-width: 599px)" srcset="/img/diagrams/opm-act-phone-dark.svg" width="420" height="628">
+          <img src="/img/diagrams/opm-act-dark.svg" alt="Flow diagram. A signed act goes to the record writer, one program with no language model. If the key and the role agree it is filed in the record with its receipt, and each receipt locks the one before; if either does not, it is refused." loading="lazy" decoding="async" width="1152" height="460"></picture></div>
+        <figcaption>Figure 2. The record writer files an act only when its key and its role agree; each receipt locks the one before. <a class="fig-status" href="/how-it-works/#status">Status of the parts</a></figcaption>
+        <p class="vh" id="desc-opm-act">A flow diagram of one act. A signed act, saying who did what, from which role, signed with a key, goes to the record writer, one program with no language model. If the key and the role agree, the act is filed in the record with its receipt; if either does not, it is refused and nothing is filed. Receipts form a chain in which each locks the one before.</p>
+      </figure>
+      <p class="back-map"><a href="#opm-map">Back to the picture <span aria-hidden="true">↑</span></a></p>
+    </div>
+  </section>
+  <section class="sec" aria-labelledby="follow">
+    <div class="sec-meta"><span class="no">02</span></div>
+    <div class="body">
+      <h2 id="follow">Follow one item</h2>
+      <p>An invented maker of control panels for pump stations; everything in it is invented and shows the design.</p>
+      <ol class="follow">
+        <li><strong>Goal.</strong> Fewer panels come back for wiring errors, counted per month against a baseline and a target. The harm watch, the measure that must not get worse meanwhile, is quotation lead time.</li>
+        <li><strong>Intent.</strong> The head of engineering states it in words; an epic, a bet toward the goal, holds one item: for one panel family, compare the terminal list in the bill of materials with the wiring drawing and list every mismatch.</li>
+        <li><strong>Specify.</strong> The done-when line: every terminal in the bill of materials is in the drawing, and the reverse; each mismatch is listed.</li>
+        <li><strong>Two cards.</strong> Read access to the drawing archive waits for an answer and never takes a default; “which drawing counts” takes its default, the released one, on Friday.</li>
+        <li><strong>Build.</strong> A builder, here an agent session, writes the comparison; the item moves from ready to building.</li>
+        <li><strong>Verify.</strong> A different agent session checks it against the specification. The item is medium tier, so an independent agent check is enough.</li>
+        <li><strong>Release.</strong> The comparison runs each time a panel of the family is released, and the item is done.</li>
+        <li><strong>Learn.</strong> At the weekly evidence review, the head of engineering reads the key result and the harm watch and extends the check to a second panel family.</li>
+        <li><strong>Afterwards.</strong> The quality manager samples the access card and would find the signed answer, its condition and its receipt.</li>
+      </ol>
+      <p class="back-map"><a href="#opm-map">Back to the picture <span aria-hidden="true">↑</span></a></p>
+    </div>
+  </section>
+  <section class="sec" aria-labelledby="h-levels">
+    <div class="sec-meta"><span class="no">03</span></div>
+    <div class="body">
+      <h2 id="h-levels">Four levels of work</h2>
+      <p>Work is cut into four levels: goals, epics (bets toward a goal), items and steps. A goal carries two to five key results and one harm watch. Each item carries an intent, a specification and a context, with a done-when line that says when it is done.</p>
+      <p><a href="#follow">Follow one item</a> shows the four levels on one example.</p>
+      <p class="back-map"><a href="#opm-map">Back to the picture <span aria-hidden="true">↑</span></a></p>
     </div>
   </section>
   <section class="sec" aria-labelledby="h-flow">
-    <div class="sec-meta"><span class="no">02</span></div>
+    <div class="sec-meta"><span class="no">04</span></div>
     <div class="body">
       <h2 id="h-flow">How work flows</h2>
-      <p>Each piece of work is designed to have one person who answers for it and another actor who checks it.</p>
-      <p>Every piece of work is designed to pass six stages, from intent to learn. An exploratory task stops at the check with a verdict; a deliverable goes on to release.</p>
+      <p>Every piece of work passes six stages, from intent to learn. A probe stops at the check with a verdict; a deliverable goes on to release. Designed so that each stage files its acts in the one record.</p>
+      <div class="tbl-wrap"><table class="tbl opm-tbl"><caption>The six stages, as designed</caption><thead><tr><th scope="col">Stage</th><th scope="col">What happens</th><th scope="col">Who acts</th><th scope="col">What is filed</th></tr></thead>
+        <tbody>
+          <tr id="st-intent"><th scope="row">1 Intent</th><td data-h="What happens">A person states in words what is wanted and why. The conversation view is designed to propose an epic and an item; nothing exists until the person confirms.</td><td data-h="Who acts">Accountable person</td><td data-h="What is filed">The confirmed intent</td></tr>
+          <tr id="st-specify"><th scope="row">2 Specify</th><td data-h="What happens">The specification says what will be built and how it will be checked, with a done-when line. Requirements and design sit here. A question that needs a person goes out as a decision card.</td><td data-h="Who acts">Builder, a person or an agent</td><td data-h="What is filed">Decision cards and their answers</td></tr>
+          <tr id="st-build"><th scope="row">3 Build</th><td data-h="What happens">The change is made, with its context (the facts, files and decisions the work needs) handed over with the task. Steps are tasks inside the item.</td><td data-h="Who acts">Builder</td><td data-h="What is filed">The build</td></tr>
+          <tr id="st-verify"><th scope="row">4 Verify</th><td data-h="What happens">Another actor checks the change against its specification and records a verdict. Review and test sit here. A probe, a task run to answer a question, ends here with its verdict.</td><td data-h="Who acts">Checker</td><td data-h="What is filed">The verdict</td></tr>
+          <tr id="st-release"><th scope="row">5 Release</th><td data-h="What happens">A deliverable goes on to release. Deploy sits here.</td><td data-h="Who acts">Accountable person answers for it</td><td data-h="What is filed">Who answered for the release</td></tr>
+          <tr id="st-learn"><th scope="row">6 Learn</th><td data-h="What happens">What was learned feeds the next intent, at the weekly evidence review.</td><td data-h="Who acts">Accountable person</td><td data-h="What is filed">The decision on what changes</td></tr>
+        </tbody></table></div>
+      <p id="item-states">We can show you this on synthetic data: an item moves through five states, backlog, ready, building, checking and done, each mapped to one of five fixed categories. An item is designed to become ready once its specification has a done-when line, and your own names for the states to be a setting, not code.</p>
+      <p class="back-map"><a href="#opm-map">Back to the picture <span aria-hidden="true">↑</span></a></p>
+    </div>
+  </section>
+  <section class="sec" aria-labelledby="h-roles">
+    <div class="sec-meta"><span class="no">05</span></div>
+    <div class="body">
+      <h2 id="h-roles">Who does what</h2>
+      <p>Five core roles say who does what. The model names roles, not people: one person may hold several roles, and your own role names, such as a product owner or a quality engineer, map onto the five.</p>
+      <div class="tbl-wrap"><table class="tbl opm-tbl"><caption>The five roles, as designed</caption><thead><tr><th scope="col">Role</th><th scope="col">Answers for</th><th scope="col">Never</th></tr></thead>
+        <tbody>
+          <tr id="role-accountable"><th scope="row">Accountable person</th><td data-h="Answers for">The work and its decisions: states the intent, answers the decision cards, answers for every release and signs off high-tier work.</td><td data-h="Never">Hands a decision to an agent: agents prepare, a person confirms.</td></tr>
+          <tr id="role-builder"><th scope="row">Builder</th><td data-h="Answers for">Making the change and writing its specification. A person or an agent session.</td><td data-h="Never">Approves its own change.</td></tr>
+          <tr id="role-checker"><th scope="row">Checker</th><td data-h="Answers for">Reading the change as a second reader and recording a verdict. A person or an independent agent session. How many checkers the work needs follows its tier, below.</td><td data-h="Never">Checks a change it built.</td></tr>
+          <tr id="role-auditor"><th scope="row">Auditor</th><td data-h="Answers for">Sampling records after the fact and reporting whether the rules were followed.</td><td data-h="Never">Audits a management system against a standard; that is the ISO auditor.</td></tr>
+          <tr id="role-operator"><th scope="row">Operator</th><td data-h="Answers for">Running the installed system day to day: deploying, watching and restoring it, and keeping the record writer running.</td><td data-h="Never">Is the cloud provider that hosts the system.</td></tr>
+        </tbody></table></div>
+      <p id="tiers">A tier says how much a piece of work can harm if wrong: low, medium or high, and it decides the checks. Where a team has one person, an independent agent session is designed to check low- and medium-tier work. High-tier work is designed to add the accountable person’s sign-off and to be marked on the record as checked by a single human; where the work touches a customer’s data under the customer’s own rules, it is designed always to need a second person. The record writer is designed to compare who built and who checked.</p>
+      <p class="back-map"><a href="#opm-map">Back to the picture <span aria-hidden="true">↑</span></a></p>
     </div>
   </section>
   <section class="sec" aria-labelledby="h-who">
-    <div class="sec-meta"><span class="no">03</span></div>
+    <div class="sec-meta"><span class="no">06</span></div>
     <div class="body">
       <h2 id="h-who">Who decides</h2>
-      <p>Designed to have a person decide and agents prepare.</p>
+      <p>Designed so that a person decides and agents prepare.</p>
       <p>We can show you this on synthetic data: decision cards, short questions with a proposed answer and a deadline, reach the accountable person in one list that hides none. A card that declares itself an access grant, a send, a spend, a delete or a move of data between security zones never takes a default: it waits for an answer.</p>
+      <figure class="fig dual" id="fig-opm-card">
+        <div class="fig-frame" tabindex="0" role="group" aria-label="Figure 2, scrolls sideways on narrow screens" aria-describedby="desc-opm-card"><picture>
+          <source media="(max-width: 599px)" srcset="/img/diagrams/opm-card-phone-dark.svg" width="420" height="676">
+          <img src="/img/diagrams/opm-card-dark.svg" alt="Flow diagram. An agent raises a card with a question, a proposed answer and a deadline; it goes to one list for the person who decides, who answers, and the answer is filed. With no answer by the deadline, a usual card takes its default, and a risky card waits until a person answers." loading="lazy" decoding="async" width="1152" height="528"></picture></div>
+        <figcaption>Figure 3. A decision reaches one person as a card; a risky card never takes its default and waits for an answer. <a class="fig-status" href="/how-it-works/#status">Status of the parts</a></figcaption>
+        <p class="vh" id="desc-opm-card">A flow diagram of one decision card. An agent raises a card with a question, a proposed answer and a deadline. It goes to one list for the person who decides, which shows every open card. The person answers, and the answer is filed in the record. If there is no answer by the deadline, a usual card takes its default answer, while a risky card (access, send, spend, delete or a move of data) waits until a person answers.</p>
+      </figure>
+      <h3 id="card-format">Decision card</h3>
+      <p>A decision card asks one accountable person one bounded decision. Designed so that each card carries the options, a proposed answer as its default, a deadline, the cost of reversing the answer and what waits on it. An answer may carry a condition, which the card is designed to restate before it is sent. Open cards are designed never to be capped and to be grouped as Pressing, Soon and Can wait: Pressing when work waits or an irreversible deadline is near, Soon when the deadline is this week, Can wait when the default is applied and reversible.</p>
+      <p class="back-map"><a href="#opm-map">Back to the picture <span aria-hidden="true">↑</span></a></p>
     </div>
   </section>
   <section class="sec" aria-labelledby="h-record">
-    <div class="sec-meta"><span class="no">04</span></div>
+    <div class="sec-meta"><span class="no">07</span></div>
     <div class="body">
       <h2 id="h-record">The record you own</h2>
       <p>The record is yours, kept in git, the version-control system your developers already use.</p>
       <p>We can show you this on synthetic data: one program with no language model writes the record. Each event gets one receipt, a fingerprint of the entry, in a ledger where every receipt locks the one before.</p>
       <p>Designed so that the ledger is kept where its history cannot be rewritten, such as a protected branch.</p>
+      <p class="back-map"><a href="#opm-map">Back to the picture <span aria-hidden="true">↑</span></a></p>
+    </div>
+  </section>
+  <section class="sec" aria-labelledby="h-rhythm">
+    <div class="sec-meta"><span class="no">08</span></div>
+    <div class="body">
+      <h2 id="h-rhythm">The weekly rhythm</h2>
+      <p>A weekly evidence review feeds what was learned back into the next intent. It replaces fixed work cycles, and goals are reset each quarter.</p>
+      <h3 id="review-agenda">Weekly review agenda</h3>
+      <p>The review looks at three things: what was decided, what moved and what the evidence shows. Designed so that the accountable person reads each goal’s key results and its harm watch there, and decides what changes. We propose to hold it in two parts: first look, then decide. If your team runs sprints, its review and retrospective would map onto this review, and your rhythm is designed to be a setting.</p>
+      <p class="back-map"><a href="#opm-map">Back to the picture <span aria-hidden="true">↑</span></a></p>
     </div>
   </section>
   <section class="sec" aria-labelledby="h-fit">
-    <div class="sec-meta"><span class="no">05</span></div>
+    <div class="sec-meta"><span class="no">09</span></div>
     <div class="body">
       <h2 id="h-fit">How it fits what you have</h2>
-      <p>You keep your tracker, your team method and your agent tools.</p>
-      <p>Your tracker is designed to keep the work items, with nothing written into it in the first release; decisions are designed to come through one inbox.</p>
+      <p>You keep your tracker, such as Jira, Azure DevOps or Linear, your team method and your agent tools.</p>
+      <p>Your tracker is designed to keep the work items; decisions are designed to come through one inbox.</p>
+      <figure class="fig dual" id="fig-opm-layers">
+        <div class="fig-frame" tabindex="0" role="group" aria-label="Figure 3, scrolls sideways on narrow screens" aria-describedby="desc-opm-layers"><picture>
+          <source media="(max-width: 599px)" srcset="/img/diagrams/opm-layers-phone-dark.svg" width="420" height="608">
+          <img src="/img/diagrams/opm-layers-dark.svg" alt="Layer map. Your management system and portfolio gates on top; the Ygdra operating model between your team method and your agent registry; your tracker, git and CI below it, then your agent runtimes. Item changes come in from the tracker." loading="lazy" decoding="async" width="1152" height="516"></picture></div>
+        <figcaption>Figure 4. You keep your management system, team method, tracker, git and agent tools; the operating model adds the rules and the record between them. <a class="fig-status" href="/how-it-works/#status">Status of the parts</a></figcaption>
+        <p class="vh" id="desc-opm-layers">A layer map. At the top, your management system and portfolio gates. In the middle, the Ygdra operating model, the rules and one record of decisions, between your team method on one side and your agent registry on the other. Below, your tracker, git and CI, where the tracker keeps the work items, and at the bottom your agent runtimes and frameworks. Item changes come from the tracker into the operating model.</p>
+      </figure>
+      <p class="back-map"><a href="#opm-map">Back to the picture <span aria-hidden="true">↑</span></a></p>
+    </div>
+  </section>
+  <section class="sec" aria-labelledby="parallel-pilot">
+    <div class="sec-meta"><span class="no">10</span></div>
+    <div class="body">
+      <h2 id="parallel-pilot">How a parallel pilot runs</h2>
+      <p>After a mapping session, we propose a parallel pilot as the way to go further. The new way runs beside the current way on a bounded scope, so that results can be compared before anything is switched. Designed so that it has a charter with its signed scope, measure and end date, and a gate record, a signed record that the gate passed, naming the roles that signed. We estimate each next step in three numbers: agent time, your accountable person’s time, and lead time for each outside party.</p>
+      <p class="back-map"><a href="#opm-map">Back to the picture <span aria-hidden="true">↑</span></a></p>
     </div>
   </section>
   <section class="sec" aria-labelledby="h-next">
-    <div class="sec-meta"><span class="no">06</span></div>
+    <div class="sec-meta"><span class="no">11</span></div>
     <div class="body">
       <h2 id="h-next">Next step</h2>
       <p>Ask for a mapping session on one stream of your work. The session installs nothing and promises no pilot. <a href="mailto:hello@ygdra.ai?subject=The%20operating%20model">hello@ygdra.ai</a></p>

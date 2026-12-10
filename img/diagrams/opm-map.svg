@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="ygd" viewBox="0 0 1104 636" width="1104" height="636" role="group" aria-labelledby="t-opm-map d-opm-map">
+<title id="t-opm-map">The Ygdra operating model in one picture</title>
+<desc id="d-opm-map">A map of the Ygdra operating model. Across the top, work in four levels (goal, epic, item, step) and, beside it, your own tools, where your tracker keeps the items. Below, six stages left to right: intent, specify, build, verify, release and learn, with an arrow from learn back to intent. Under each stage, who acts: a person states the intent, a person or an agent prepares the specification, a person or an agent builds the change, another actor checks it and is never the builder, a person decides and answers for it, and a person reviews the evidence and sets the next intent. Under verify, release and learn sit the check, the decision card and the weekly evidence review. Every stage files its acts in one record of signed acts at the base, kept by you and written by one program, with a ledger of receipts in which each receipt locks the one before. Every box links to the section that explains it.</desc>
+<style>.ygd{--bg:#eeebe3;--ink:#15140f;--ink2:#5c5a53;--edge:#15140f;--panel:#e5e2db;--acc:#ff5a1f;--accink:#b8390a;--ok:#656e54;--warn:#9e4e2a;--ash:#6e6c64}
+@media (prefers-color-scheme:dark){.ygd:not(.light){--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}}
+.ygd.dark{--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}
+.ygd .bg{fill:var(--bg)}
+.ygd .panel{fill:var(--panel);stroke:var(--edge);stroke-width:1}
+.ygd .plain{fill:var(--bg);stroke:var(--edge);stroke-width:1}
+.ygd .gate{fill:var(--bg);stroke:var(--ink);stroke-width:2}
+.ygd .docbox{fill:none;stroke:var(--edge);stroke-width:1;stroke-dasharray:6 4}
+.ygd .lane{fill:none;stroke:var(--edge);stroke-width:1}
+.ygd .laneband{fill:var(--panel);fill-opacity:.55;stroke:none}
+.ygd .bnd{fill:none;stroke:var(--ash);stroke-width:1.5;stroke-dasharray:12 3 2 3}
+.ygd .life{stroke:var(--ash);stroke-width:1;stroke-dasharray:12 3 2 3;fill:none}
+.ygd .rule{stroke:var(--edge);stroke-width:1;fill:none}
+.ygd .ln{fill:none;stroke:var(--ink);stroke-width:1.5}
+.ygd .ln.des{}
+.ygd .ln.dot{stroke-dasharray:1.5 4}
+.ygd .ln.out{stroke:var(--ink2);stroke-dasharray:12 5}
+.ygd .head{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linejoin:miter;stroke-linecap:square}
+.ygd .head.out{stroke:var(--ink2)}
+.ygd .acc{fill:var(--acc);stroke:none}
+.ygd text{fill:var(--ink);font-family:Archivo, 'Helvetica Neue', Arial, sans-serif}
+.ygd .s14{font-size:14px;font-weight:500}
+.ygd .s13{font-size:13px;font-weight:400}
+.ygd .s12{font-size:12px;font-weight:400;fill:var(--ink2)}
+.ygd .s12i{font-size:12px;font-weight:400}
+.ygd .m12{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;fill:var(--ink2)}
+.ygd .m12i{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+.ygd .halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.ygd .acct{fill:var(--accink)}
+.ygd .base{fill:var(--panel);stroke:var(--ink);stroke-width:2}
+.ygd .t26{font-size:26px;font-weight:700}
+.ygd .t22{font-size:22px;font-weight:700}
+.ygd .t17b{font-size:17px;font-weight:600}
+.ygd .t16b{font-size:16px;font-weight:600}
+.ygd .t16{font-size:16px;font-weight:400}
+.ygd .s16{font-size:16px;font-weight:400;fill:var(--ink2)}
+.ygd .s15{font-size:15px;font-weight:400;fill:var(--ink2)}
+.ygd .l15{font-size:15px;font-weight:400}
+.ygd .k15{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:15px;font-weight:500;letter-spacing:.03em;text-transform:uppercase;fill:var(--ink2)}
+.ygd a.lnk{cursor:pointer;outline:none}
+.ygd a.lnk rect{transition:stroke-width .12s}
+.ygd a.lnk:hover rect.panel,.ygd a.lnk:hover rect.plain,.ygd a.lnk:hover rect.gate,.ygd a.lnk:hover rect.base{stroke:var(--ink);stroke-width:3}
+.ygd a.lnk:focus-visible rect.panel,.ygd a.lnk:focus-visible rect.plain,.ygd a.lnk:focus-visible rect.gate,.ygd a.lnk:focus-visible rect.base{stroke:var(--ink);stroke-width:5}
+.ygd a.lnk:hover text.tt,.ygd a.lnk:focus-visible text.tt{text-decoration:underline}
+</style>
+<g transform="translate(0,-40)">
+<a class="lnk" href="#h-levels" aria-label="Work in four levels: read the levels of work"><g class="node" data-node="0"><rect class="plain" x="8" y="56" width="532" height="68"/><text class="k15" x="18" y="77">Work in four levels</text><text class="t16 tt" x="18" y="97">Goal · epic · item · step</text></g></a>
+<a class="lnk" href="#h-fit" aria-label="Beside your own tools: read how it fits what you have"><g class="node" data-node="1"><rect class="plain" x="564" y="56" width="532" height="68"/><text class="k15" x="574" y="77">Beside your own tools</text><text class="t16 tt" x="574" y="97">Your tracker keeps the items</text></g></a>
+<a class="lnk" href="#st-intent" aria-label="Stage 1, intent: read this stage in the table"><g class="node" data-node="2"><rect class="panel" x="8" y="184" width="164" height="84"/><text class="k15" x="18" y="205">01</text><text class="t26 tt" x="18" y="235">Intent</text></g></a>
+<a class="lnk" href="#st-specify" aria-label="Stage 2, specify: read this stage in the table"><g class="node" data-node="3"><rect class="panel" x="192.8" y="184" width="164" height="84"/><text class="k15" x="202.8" y="205">02</text><text class="t26 tt" x="202.8" y="235">Specify</text></g></a>
+<a class="lnk" href="#st-build" aria-label="Stage 3, build: read this stage in the table"><g class="node" data-node="4"><rect class="panel" x="377.6" y="184" width="164" height="84"/><text class="k15" x="387.6" y="205">03</text><text class="t26 tt" x="387.6" y="235">Build</text></g></a>
+<a class="lnk" href="#st-verify" aria-label="Stage 4, verify: read this stage in the table"><g class="node" data-node="5"><rect class="panel" x="562.4" y="184" width="164" height="84"/><text class="k15" x="572.4" y="205">04</text><text class="t26 tt" x="572.4" y="235">Verify</text></g></a>
+<a class="lnk" href="#st-release" aria-label="Stage 5, release: read this stage in the table"><g class="node" data-node="6"><rect class="panel" x="747.2" y="184" width="164" height="84"/><text class="k15" x="757.2" y="205">05</text><text class="t26 tt" x="757.2" y="235">Release</text></g></a>
+<a class="lnk" href="#st-learn" aria-label="Stage 6, learn: read this stage in the table"><g class="node" data-node="7"><rect class="panel" x="932" y="184" width="164" height="84"/><text class="k15" x="942" y="205">06</text><text class="t26 tt" x="942" y="235">Learn</text></g></a>
+<path class="ln" d="M172,226 L192.8,226"/>
+<path class="head" d="M184.8,218 L192.8,226 L184.8,234"/>
+<path class="ln" d="M356.8,226 L377.6,226"/>
+<path class="head" d="M369.6,218 L377.6,226 L369.6,234"/>
+<path class="ln" d="M541.6,226 L562.4,226"/>
+<path class="head" d="M554.4,218 L562.4,226 L554.4,234"/>
+<path class="ln" d="M726.4,226 L747.2,226"/>
+<path class="head" d="M739.2,218 L747.2,226 L739.2,234"/>
+<path class="ln" d="M911.2,226 L932,226"/>
+<path class="head" d="M924,218 L932,226 L924,234"/>
+<path class="ln" d="M1014,184 L1014,162 L90,162 L90,184"/>
+<path class="head" d="M82,176 L90,184 L98,176"/>
+<text class="l15 halo" x="552" y="154" text-anchor="middle">what was learned feeds the next intent</text>
+<a class="lnk" href="#role-accountable" aria-label="Person: states the intent. Read about the accountable person"><g class="node" data-node="8"><rect class="plain" x="8" y="292" width="164" height="104"/><text class="k15" x="18" y="313">PERSON</text><text class="t16 tt" x="18" y="333">States the</text><text class="t16 tt" x="18" y="353">intent</text></g></a>
+<a class="lnk" href="#role-builder" aria-label="Person or agent: prepares the specification. Read about builders"><g class="node" data-node="9"><rect class="plain" x="192.8" y="292" width="164" height="104"/><text class="k15" x="202.8" y="313">PERSON OR AGENT</text><text class="t16 tt" x="202.8" y="333">Prepares the</text><text class="t16 tt" x="202.8" y="353">specification</text></g></a>
+<a class="lnk" href="#role-builder" aria-label="Person or agent: builds the change. Read about builders"><g class="node" data-node="10"><rect class="plain" x="377.6" y="292" width="164" height="104"/><text class="k15" x="387.6" y="313">PERSON OR AGENT</text><text class="t16 tt" x="387.6" y="333">Builds the</text><text class="t16 tt" x="387.6" y="353">change</text></g></a>
+<a class="lnk" href="#role-checker" aria-label="Another actor: checks, never the builder. Read about checkers"><g class="node" data-node="11"><rect class="plain" x="562.4" y="292" width="164" height="104"/><text class="k15" x="572.4" y="313">ANOTHER ACTOR</text><text class="t16 tt" x="572.4" y="333">Checks, never</text><text class="t16 tt" x="572.4" y="353">the builder</text></g></a>
+<a class="lnk" href="#role-accountable" aria-label="Person: decides and answers for it. Read about the accountable person"><g class="node" data-node="12"><rect class="plain" x="747.2" y="292" width="164" height="104"/><text class="k15" x="757.2" y="313">PERSON</text><text class="t16 tt" x="757.2" y="333">Decides and</text><text class="t16 tt" x="757.2" y="353">answers for it</text></g></a>
+<a class="lnk" href="#role-accountable" aria-label="Person: reviews evidence, sets next intent. Read about the accountable person"><g class="node" data-node="13"><rect class="plain" x="932" y="292" width="164" height="104"/><text class="k15" x="942" y="313">PERSON</text><text class="t16 tt" x="942" y="333">Reviews</text><text class="t16 tt" x="942" y="353">evidence, sets</text><text class="t16 tt" x="942" y="373">next intent</text></g></a>
+<a class="lnk" href="#role-checker" aria-label="The check: read about the checker and the tiers"><g class="node" data-node="14"><rect class="panel" x="562.4" y="416" width="164" height="100"/><text class="t16b tt" x="572.4" y="440">The check</text><text class="s15" x="572.4" y="463">follows the tier</text></g></a>
+<a class="lnk" href="#card-format" aria-label="Decision card: read what a card carries"><g class="node" data-node="15"><rect class="panel" x="747.2" y="416" width="164" height="100"/><text class="t16b tt" x="757.2" y="440">Decision card</text><text class="s15" x="757.2" y="463">with a default</text></g></a>
+<a class="lnk" href="#review-agenda" aria-label="Weekly evidence review: read its agenda"><g class="node" data-node="16"><rect class="panel" x="932" y="416" width="164" height="100"/><text class="t16b tt" x="942" y="440">Weekly evidence</text><text class="t16b tt" x="942" y="460">review</text><text class="s15" x="942" y="483">feeds the next</text><text class="s15" x="942" y="502">intent</text></g></a>
+<a class="lnk" href="#h-one" aria-label="One record of signed acts: read one door for decisions, one record"><g class="node" data-node="17"><rect class="base" x="8" y="548" width="1088" height="116"/><text class="t26 tt" x="24" y="582">One record of signed acts</text><text class="s16" x="24" y="606">kept by you; one program writes it</text></g></a>
+<circle class="acc" cx="1096" cy="548" r="7"/>
+<a class="lnk" href="#h-record" aria-label="Ledger of receipts: read the record you own"><g class="node" data-node="18"><rect class="plain" x="752" y="570" width="320" height="72"/><text class="t17b tt" x="762" y="595">Ledger of receipts</text><text class="s15" x="762" y="618">each locks the one before</text></g></a>
+<path class="ln" d="M90,396 L90,548"/>
+<path class="ln" d="M274.8,396 L274.8,548"/>
+<path class="ln" d="M459.6,396 L459.6,548"/>
+<path class="ln" d="M644.4,396 L644.4,416"/>
+<path class="ln" d="M644.4,516 L644.4,548"/>
+<path class="ln" d="M829.2,396 L829.2,416"/>
+<path class="ln" d="M829.2,516 L829.2,548"/>
+<path class="ln" d="M1014,396 L1014,416"/>
+<path class="ln" d="M1014,516 L1014,548"/>
+</g>
+</svg>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="ygd dark" viewBox="0 0 1152 1182" width="1152" height="1182" role="img" aria-labelledby="t d">
-<title id="t">One call, its log row and its replay</title>
-<desc id="d">A sequence diagram of one agent call, its log row and a replay. The agent host starts the door with an agent id and token; the door checks the registry. After listing tools, the host calls a read tool and the door checks tool, role, purpose and arguments. If refused, it writes a refusal row and returns an error with nothing read. If allowed, it reads at a committed load, hashes the answer and inserts the log row before answering; if that write fails, no answer is sent. A command is designed to replay the call against the same load and compare the answer hash.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" class="ygd dark" viewBox="0 0 1152 1146" width="1152" height="1146" role="img" aria-labelledby="t-fig-04-audit-trail d-fig-04-audit-trail">
+<title id="t-fig-04-audit-trail">One call, its log row and its replay</title>
+<desc id="d-fig-04-audit-trail">A sequence diagram of one agent call, its log row and a replay. The agent host starts the door with an agent id and token; the door checks the registry. After listing tools, the host calls a read tool and the door checks tool, role, purpose and arguments. If refused, it writes a refusal row and returns an error with nothing read. If allowed, it reads at a committed load, hashes the answer and inserts the log row before answering; if that write fails, no answer is sent. A command is designed to replay the call against the same load and compare the answer hash.</desc>
 <style>.ygd{--bg:#eeebe3;--ink:#15140f;--ink2:#5c5a53;--edge:#15140f;--panel:#e5e2db;--acc:#ff5a1f;--accink:#b8390a;--ok:#656e54;--warn:#9e4e2a;--ash:#6e6c64}
 @media (prefers-color-scheme:dark){.ygd:not(.light){--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}}
 .ygd.dark{--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}
@@ -30,15 +30,25 @@
 .ygd .m12i{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
 .ygd .halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
 .ygd .acct{fill:var(--accink)}
+.ygd .base{fill:var(--panel);stroke:var(--ink);stroke-width:2}
+.ygd .t26{font-size:26px;font-weight:700}
+.ygd .t22{font-size:22px;font-weight:700}
+.ygd .t17b{font-size:17px;font-weight:600}
+.ygd .t16b{font-size:16px;font-weight:600}
+.ygd .t16{font-size:16px;font-weight:400}
+.ygd .s16{font-size:16px;font-weight:400;fill:var(--ink2)}
+.ygd .s15{font-size:15px;font-weight:400;fill:var(--ink2)}
+.ygd .l15{font-size:15px;font-weight:400}
+.ygd .k15{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:15px;font-weight:500;letter-spacing:.03em;text-transform:uppercase;fill:var(--ink2)}
 </style>
-<rect class="bg" x="0" y="0" width="1152" height="1182"/>
+<rect class="bg" x="0" y="0" width="1152" height="1146"/>
 <g transform="translate(0,-40)">
-<g class="node" data-node="0"><rect class="plain" x="32" y="68" width="136" height="52"/><text class="s14" x="42" y="90">Your agent</text><text class="s14" x="42" y="108">host</text></g>
-<g class="node" data-node="1"><rect class="plain" x="262" y="68" width="136" height="52"/><text class="s14" x="272" y="90">Read-only door</text></g>
-<g class="node" data-node="2"><rect class="plain" x="472" y="68" width="136" height="52"/><text class="s14" x="482" y="90">Agent registry</text><text class="s14" x="482" y="108">files</text></g>
-<g class="node" data-node="3"><rect class="plain" x="662" y="68" width="136" height="52"/><text class="s14" x="672" y="90">History store</text></g>
-<g class="node" data-node="4"><rect class="plain" x="842" y="68" width="136" height="52"/><text class="s14" x="852" y="90">Call log</text></g>
-<g class="node" data-node="5"><rect class="plain" x="992" y="68" width="136" height="52"/><text class="s14" x="1002" y="90">Auditor</text></g>
+<g class="node" data-node="0"><rect class="plain" x="32" y="68" width="136" height="52"/><text class="s14 tt" x="42" y="90">Your agent</text><text class="s14 tt" x="42" y="108">host</text></g>
+<g class="node" data-node="1"><rect class="plain" x="262" y="68" width="136" height="52"/><text class="s14 tt" x="272" y="90">Read-only door</text></g>
+<g class="node" data-node="2"><rect class="plain" x="472" y="68" width="136" height="52"/><text class="s14 tt" x="482" y="90">Agent registry</text><text class="s14 tt" x="482" y="108">files</text></g>
+<g class="node" data-node="3"><rect class="plain" x="662" y="68" width="136" height="52"/><text class="s14 tt" x="672" y="90">History store</text></g>
+<g class="node" data-node="4"><rect class="plain" x="842" y="68" width="136" height="52"/><text class="s14 tt" x="852" y="90">Call log</text></g>
+<g class="node" data-node="5"><rect class="plain" x="992" y="68" width="136" height="52"/><text class="s14 tt" x="1002" y="90">Auditor</text></g>
 <path class="life" d="M100,120 L100,1124"/>
 <path class="life" d="M330,120 L330,1124"/>
 <path class="life" d="M540,120 L540,1124"/>
@@ -122,7 +132,5 @@
 <path class="ln des" d="M330,1100 L1060,1100"/>
 <path class="head" d="M1052,1092 L1060,1100 L1052,1108"/>
 <text class="s12i halo" x="695" y="1092" text-anchor="middle">answer hash matches, or differs</text>
-<path class="rule" d="M24,1144 L1128,1144"/>
-<text class="s12i" x="24" y="1162">Orange dot: the log row, written before the answer leaves</text>
 </g>
 </svg>

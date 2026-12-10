@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="ygd light" viewBox="0 0 1152 528" width="1152" height="528" role="img" aria-labelledby="t-opm-card d-opm-card">
+<title id="t-opm-card">The path of one decision card</title>
+<desc id="d-opm-card">A flow diagram of one decision card. An agent raises a card with a question, a proposed answer and a deadline. It goes to one list for the person who decides, which shows every open card. The person answers, and the answer is filed in the record. If there is no answer by the deadline, a usual card takes its default answer, while a risky card (access, send, spend, delete or a move of data) waits until a person answers.</desc>
+<style>.ygd{--bg:#eeebe3;--ink:#15140f;--ink2:#5c5a53;--edge:#15140f;--panel:#e5e2db;--acc:#ff5a1f;--accink:#b8390a;--ok:#656e54;--warn:#9e4e2a;--ash:#6e6c64}
+@media (prefers-color-scheme:dark){.ygd:not(.light){--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}}
+.ygd.dark{--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}
+.ygd .bg{fill:var(--bg)}
+.ygd .panel{fill:var(--panel);stroke:var(--edge);stroke-width:1}
+.ygd .plain{fill:var(--bg);stroke:var(--edge);stroke-width:1}
+.ygd .gate{fill:var(--bg);stroke:var(--ink);stroke-width:2}
+.ygd .docbox{fill:none;stroke:var(--edge);stroke-width:1;stroke-dasharray:6 4}
+.ygd .lane{fill:none;stroke:var(--edge);stroke-width:1}
+.ygd .laneband{fill:var(--panel);fill-opacity:.55;stroke:none}
+.ygd .bnd{fill:none;stroke:var(--ash);stroke-width:1.5;stroke-dasharray:12 3 2 3}
+.ygd .life{stroke:var(--ash);stroke-width:1;stroke-dasharray:12 3 2 3;fill:none}
+.ygd .rule{stroke:var(--edge);stroke-width:1;fill:none}
+.ygd .ln{fill:none;stroke:var(--ink);stroke-width:1.5}
+.ygd .ln.des{}
+.ygd .ln.dot{stroke-dasharray:1.5 4}
+.ygd .ln.out{stroke:var(--ink2);stroke-dasharray:12 5}
+.ygd .head{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linejoin:miter;stroke-linecap:square}
+.ygd .head.out{stroke:var(--ink2)}
+.ygd .acc{fill:var(--acc);stroke:none}
+.ygd text{fill:var(--ink);font-family:Archivo, 'Helvetica Neue', Arial, sans-serif}
+.ygd .s14{font-size:14px;font-weight:500}
+.ygd .s13{font-size:13px;font-weight:400}
+.ygd .s12{font-size:12px;font-weight:400;fill:var(--ink2)}
+.ygd .s12i{font-size:12px;font-weight:400}
+.ygd .m12{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;fill:var(--ink2)}
+.ygd .m12i{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+.ygd .halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.ygd .acct{fill:var(--accink)}
+.ygd .base{fill:var(--panel);stroke:var(--ink);stroke-width:2}
+.ygd .t26{font-size:26px;font-weight:700}
+.ygd .t22{font-size:22px;font-weight:700}
+.ygd .t17b{font-size:17px;font-weight:600}
+.ygd .t16b{font-size:16px;font-weight:600}
+.ygd .t16{font-size:16px;font-weight:400}
+.ygd .s16{font-size:16px;font-weight:400;fill:var(--ink2)}
+.ygd .s15{font-size:15px;font-weight:400;fill:var(--ink2)}
+.ygd .l15{font-size:15px;font-weight:400}
+.ygd .k15{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:15px;font-weight:500;letter-spacing:.03em;text-transform:uppercase;fill:var(--ink2)}
+</style>
+<rect class="bg" x="0" y="0" width="1152" height="528"/>
+<g transform="translate(0,-40)">
+<g class="node" data-node="0"><rect class="panel" x="24" y="84" width="230" height="88"/><text class="s14 tt" x="34" y="106">An agent raises a card</text><text class="s12" x="34" y="126">a question, a proposed answer,</text><text class="s12" x="34" y="142">a deadline</text></g>
+<g class="node" data-node="1"><rect class="panel" x="310" y="84" width="250" height="88"/><text class="s14 tt" x="320" y="106">One list for the decider</text><text class="s12" x="320" y="126">every open card, none hidden</text></g>
+<g class="node" data-node="2"><rect class="panel" x="616" y="84" width="250" height="88"/><text class="s14 tt" x="626" y="106">The person answers</text><text class="s12" x="626" y="126">the answer is filed, with who</text><text class="s12" x="626" y="142">gave it</text></g>
+<g class="node" data-node="3"><rect class="panel" x="922" y="84" width="206" height="88"/><text class="s14 tt" x="932" y="106">The record</text><text class="s12" x="932" y="126">every answer filed</text></g>
+<path class="ln" d="M254,128 L310,128"/>
+<path class="head" d="M302,120 L310,128 L302,136"/>
+<path class="ln" d="M560,128 L616,128"/>
+<path class="head" d="M608,120 L616,128 L608,136"/>
+<path class="ln" d="M866,128 L922,128"/>
+<path class="head" d="M914,120 L922,128 L914,136"/>
+<g class="node" data-node="4"><rect class="gate" x="310" y="244" width="250" height="64"/><text class="s14 tt" x="320" y="266">No answer by the deadline?</text></g>
+<path class="ln" d="M435,172 L435,244"/>
+<path class="head" d="M427,236 L435,244 L443,236"/>
+<g class="node" data-node="5"><rect class="panel" x="24" y="372" width="230" height="80"/><text class="s14 tt" x="34" y="394">Default answer taken</text><text class="s12" x="34" y="414">a usual card</text></g>
+<g class="node" data-node="6"><rect class="panel" x="616" y="372" width="250" height="80"/><text class="s14 tt" x="626" y="394">Waits for an answer</text><text class="s12" x="626" y="414">access, send, spend, delete</text><text class="s12" x="626" y="430">or a move of data</text></g>
+<circle class="acc" cx="866" cy="372" r="6"/>
+<path class="ln" d="M310,276 L139,276 L139,372"/>
+<path class="head" d="M131,364 L139,372 L147,364"/>
+<text class="s12i halo" x="149" y="266">usual card</text>
+<path class="ln" d="M560,276 L676,276 L676,372"/>
+<path class="head" d="M668,364 L676,372 L684,364"/>
+<text class="s12i halo" x="686" y="266">risky card</text>
+<path class="ln" d="M806,372 L806,172"/>
+<path class="head" d="M798,180 L806,172 L814,180"/>
+<text class="s12i halo" x="816" y="208">until a person answers</text>
+<path class="rule" d="M24,490 L1128,490"/>
+<path class="ln" d="M24,504 L60,504"/>
+<path class="head" d="M52,496 L60,504 L52,512"/>
+<text class="s12i" x="68" y="508">The path of the card</text>
+<rect class="gate" x="234" y="497" width="36" height="14"/>
+<text class="s12i" x="278" y="508">A question at the deadline</text>
+</g>
+</svg>

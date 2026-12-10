@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="ygd dark" viewBox="0 0 420 628" width="420" height="628" role="img" aria-labelledby="t-opm-act-phone d-opm-act-phone">
+<title id="t-opm-act-phone">The path of one act</title>
+<desc id="d-opm-act-phone">A flow diagram of one act. A signed act, saying who did what, from which role, signed with a key, goes to the record writer, one program with no language model. If the key and the role agree, the act is filed in the record with its receipt; if either does not, it is refused and nothing is filed. Receipts form a chain in which each locks the one before.</desc>
+<style>.ygd{--bg:#eeebe3;--ink:#15140f;--ink2:#5c5a53;--edge:#15140f;--panel:#e5e2db;--acc:#ff5a1f;--accink:#b8390a;--ok:#656e54;--warn:#9e4e2a;--ash:#6e6c64}
+@media (prefers-color-scheme:dark){.ygd:not(.light){--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}}
+.ygd.dark{--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}
+.ygd .bg{fill:var(--bg)}
+.ygd .panel{fill:var(--panel);stroke:var(--edge);stroke-width:1}
+.ygd .plain{fill:var(--bg);stroke:var(--edge);stroke-width:1}
+.ygd .gate{fill:var(--bg);stroke:var(--ink);stroke-width:2}
+.ygd .docbox{fill:none;stroke:var(--edge);stroke-width:1;stroke-dasharray:6 4}
+.ygd .lane{fill:none;stroke:var(--edge);stroke-width:1}
+.ygd .laneband{fill:var(--panel);fill-opacity:.55;stroke:none}
+.ygd .bnd{fill:none;stroke:var(--ash);stroke-width:1.5;stroke-dasharray:12 3 2 3}
+.ygd .life{stroke:var(--ash);stroke-width:1;stroke-dasharray:12 3 2 3;fill:none}
+.ygd .rule{stroke:var(--edge);stroke-width:1;fill:none}
+.ygd .ln{fill:none;stroke:var(--ink);stroke-width:1.5}
+.ygd .ln.des{}
+.ygd .ln.dot{stroke-dasharray:1.5 4}
+.ygd .ln.out{stroke:var(--ink2);stroke-dasharray:12 5}
+.ygd .head{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linejoin:miter;stroke-linecap:square}
+.ygd .head.out{stroke:var(--ink2)}
+.ygd .acc{fill:var(--acc);stroke:none}
+.ygd text{fill:var(--ink);font-family:Archivo, 'Helvetica Neue', Arial, sans-serif}
+.ygd .s14{font-size:14px;font-weight:500}
+.ygd .s13{font-size:13px;font-weight:400}
+.ygd .s12{font-size:12px;font-weight:400;fill:var(--ink2)}
+.ygd .s12i{font-size:12px;font-weight:400}
+.ygd .m12{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;fill:var(--ink2)}
+.ygd .m12i{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+.ygd .halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.ygd .acct{fill:var(--accink)}
+.ygd .base{fill:var(--panel);stroke:var(--ink);stroke-width:2}
+.ygd .t26{font-size:26px;font-weight:700}
+.ygd .t22{font-size:22px;font-weight:700}
+.ygd .t17b{font-size:17px;font-weight:600}
+.ygd .t16b{font-size:16px;font-weight:600}
+.ygd .t16{font-size:16px;font-weight:400}
+.ygd .s16{font-size:16px;font-weight:400;fill:var(--ink2)}
+.ygd .s15{font-size:15px;font-weight:400;fill:var(--ink2)}
+.ygd .l15{font-size:15px;font-weight:400}
+.ygd .k15{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:15px;font-weight:500;letter-spacing:.03em;text-transform:uppercase;fill:var(--ink2)}
+</style>
+<rect class="bg" x="0" y="0" width="420" height="628"/>
+<g transform="translate(0,-40)">
+<g class="node" data-node="0"><rect class="panel" x="24" y="60" width="372" height="72"/><text class="s14 tt" x="34" y="82">A signed act</text><text class="s12" x="34" y="102">who did what, from a role, signed with a key</text></g>
+<g class="node" data-node="1"><rect class="panel" x="24" y="164" width="372" height="88"/><text class="s14 tt" x="34" y="186">The record writer</text><text class="s12" x="34" y="206">one program, no language model; checks the key and</text><text class="s12" x="34" y="222">the role</text></g>
+<circle class="acc" cx="396" cy="164" r="6"/>
+<path class="ln" d="M210,132 L210,164"/>
+<path class="head" d="M202,156 L210,164 L218,156"/>
+<g class="node" data-node="2"><rect class="panel" x="24" y="316" width="176" height="80"/><text class="s14 tt" x="34" y="338">Filed in the record</text><text class="s12" x="34" y="358">with its receipt</text></g>
+<g class="node" data-node="3"><rect class="panel" x="220" y="316" width="176" height="80"/><text class="s14 tt" x="230" y="338">Refused</text><text class="s12" x="230" y="358">nothing is filed</text></g>
+<path class="ln" d="M112,252 L112,316"/>
+<path class="head" d="M104,308 L112,316 L120,308"/>
+<text class="s12i halo" x="120" y="282">key and role agree</text>
+<path class="ln" d="M308,252 L308,316"/>
+<path class="head" d="M300,308 L308,316 L316,308"/>
+<text class="s12i halo" x="316" y="300">either does not</text>
+<g class="node" data-node="4"><rect class="plain" x="24" y="452" width="112" height="64"/><text class="m12" x="34" y="470">new</text><text class="s14 tt" x="34" y="488">Receipt</text></g>
+<g class="node" data-node="5"><rect class="plain" x="154" y="452" width="112" height="64"/><text class="m12" x="164" y="470">earlier</text><text class="s14 tt" x="164" y="488">Receipt</text></g>
+<g class="node" data-node="6"><rect class="plain" x="284" y="452" width="112" height="64"/><text class="m12" x="294" y="470">earlier</text><text class="s14 tt" x="294" y="488">Receipt</text></g>
+<path class="ln" d="M80,396 L80,452"/>
+<path class="head" d="M72,444 L80,452 L88,444"/>
+<path class="ln" d="M136,484 L154,484"/>
+<path class="ln" d="M266,484 L284,484"/>
+<text class="s12i halo" x="210" y="540" text-anchor="middle">each receipt locks the one before</text>
+<path class="rule" d="M24,566 L396,566"/>
+<path class="ln" d="M24,580 L60,580"/>
+<path class="head" d="M52,572 L60,580 L52,588"/>
+<text class="s12i" x="68" y="584">The path of one act</text>
+<path class="ln" d="M24,604 L60,604"/>
+<text class="s12i" x="68" y="608">Locks the one before</text>
+</g>
+</svg>

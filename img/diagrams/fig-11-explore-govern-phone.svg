@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="ygd" viewBox="0 0 420 594" width="420" height="594" role="img" aria-labelledby="t d">
-<title id="t">Control at the data</title>
-<desc id="d">A context diagram of control at the data. First, people and their tools: any model, any agent, shown as a chat model, a coding agent and a new agent. Then one governed door: each tool sends its request for data to it, and there the caller is registered, the answer is logged and the data owner's sign-off is checked. Then the company's engineering data with its history, kept beside its PLM, ERP and CAD systems: only the door sends a request on to it. Every arrow means the same thing, a request for data, and every part is drawn alike. Freedom sits in front of the door; control sits at it.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" class="ygd" viewBox="0 0 420 570" width="420" height="570" role="img" aria-labelledby="t-fig-11-explore-govern-phone d-fig-11-explore-govern-phone">
+<title id="t-fig-11-explore-govern-phone">Control at the data</title>
+<desc id="d-fig-11-explore-govern-phone">A context diagram of control at the data. First, people and their tools: any model, any agent, shown as a chat model, a coding agent and a new agent. Then one governed door: each tool sends its request for data to it, and there the caller is registered, the answer is logged and the data owner's sign-off is checked. Then the company's engineering data with its history, kept beside its PLM, ERP and CAD systems: only the door sends a request on to it. Every arrow means the same thing, a request for data, and every part is drawn alike. Freedom sits in front of the door; control sits at it.</desc>
 <style>.ygd{--bg:#eeebe3;--ink:#15140f;--ink2:#5c5a53;--edge:#15140f;--panel:#e5e2db;--acc:#ff5a1f;--accink:#b8390a;--ok:#656e54;--warn:#9e4e2a;--ash:#6e6c64}
 @media (prefers-color-scheme:dark){.ygd:not(.light){--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}}
 .ygd.dark{--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}
@@ -30,16 +30,26 @@
 .ygd .m12i{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
 .ygd .halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
 .ygd .acct{fill:var(--accink)}
+.ygd .base{fill:var(--panel);stroke:var(--ink);stroke-width:2}
+.ygd .t26{font-size:26px;font-weight:700}
+.ygd .t22{font-size:22px;font-weight:700}
+.ygd .t17b{font-size:17px;font-weight:600}
+.ygd .t16b{font-size:16px;font-weight:600}
+.ygd .t16{font-size:16px;font-weight:400}
+.ygd .s16{font-size:16px;font-weight:400;fill:var(--ink2)}
+.ygd .s15{font-size:15px;font-weight:400;fill:var(--ink2)}
+.ygd .l15{font-size:15px;font-weight:400}
+.ygd .k15{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:15px;font-weight:500;letter-spacing:.03em;text-transform:uppercase;fill:var(--ink2)}
 </style>
-<rect class="bg" x="0" y="0" width="420" height="594"/>
+<rect class="bg" x="0" y="0" width="420" height="570"/>
 <g transform="translate(0,-40)">
 <text class="s12" x="24" y="68">Every arrow: a request for data</text>
 <text class="s14" x="24" y="104">People and their tools:</text>
 <text class="s14" x="24" y="120">any model, any agent</text>
-<g class="node" data-node="0"><rect class="panel" x="24" y="140" width="116" height="64"/><text class="s14" x="34" y="162">A chat</text><text class="s14" x="34" y="180">model</text></g>
-<g class="node" data-node="1"><rect class="panel" x="150" y="140" width="116" height="64"/><text class="s14" x="160" y="162">A coding</text><text class="s14" x="160" y="180">agent</text></g>
-<g class="node" data-node="2"><rect class="panel" x="276" y="140" width="116" height="64"/><text class="s14" x="286" y="162">A new agent</text></g>
-<g class="node" data-node="3"><rect class="panel" x="24" y="260" width="372" height="100"/><text class="s14" x="34" y="282">One governed door</text><text class="s12" x="34" y="302">caller registered</text><text class="s12" x="34" y="318">answer logged</text><text class="s12" x="34" y="334">sign-off checked</text></g>
+<g class="node" data-node="0"><rect class="panel" x="24" y="140" width="116" height="64"/><text class="s14 tt" x="34" y="162">A chat</text><text class="s14 tt" x="34" y="180">model</text></g>
+<g class="node" data-node="1"><rect class="panel" x="150" y="140" width="116" height="64"/><text class="s14 tt" x="160" y="162">A coding</text><text class="s14 tt" x="160" y="180">agent</text></g>
+<g class="node" data-node="2"><rect class="panel" x="276" y="140" width="116" height="64"/><text class="s14 tt" x="286" y="162">A new agent</text></g>
+<g class="node" data-node="3"><rect class="panel" x="24" y="260" width="372" height="100"/><text class="s14 tt" x="34" y="282">One governed door</text><text class="s12" x="34" y="302">caller registered</text><text class="s12" x="34" y="318">answer logged</text><text class="s12" x="34" y="334">sign-off checked</text></g>
 <circle class="acc" cx="396" cy="260" r="6"/>
 <path class="ln" d="M82,204 L82,260"/>
 <path class="head" d="M74,252 L82,260 L90,252"/>
@@ -47,7 +57,7 @@
 <path class="head" d="M200,252 L208,260 L216,252"/>
 <path class="ln" d="M334,204 L334,260"/>
 <path class="head" d="M326,252 L334,260 L342,252"/>
-<g class="node" data-node="4"><rect class="panel" x="24" y="424" width="372" height="72"/><text class="s14" x="34" y="446">Engineering data with its history</text><text class="s12" x="34" y="466">beside PLM · ERP · CAD</text></g>
+<g class="node" data-node="4"><rect class="panel" x="24" y="424" width="372" height="72"/><text class="s14 tt" x="34" y="446">Engineering data with its history</text><text class="s12" x="34" y="466">beside PLM · ERP · CAD</text></g>
 <path class="ln" d="M210,360 L210,424"/>
 <path class="head" d="M202,416 L210,424 L218,416"/>
 <text class="s12i halo" x="220" y="396">request for data</text>
@@ -55,6 +65,5 @@
 <path class="ln" d="M24,546 L60,546"/>
 <path class="head" d="M52,538 L60,546 L52,554"/>
 <text class="s12i" x="68" y="550">A request for data</text>
-<text class="s12i" x="24" y="574">Orange dot: the door, where the control sits</text>
 </g>
 </svg>
