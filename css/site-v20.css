@@ -602,3 +602,20 @@ body.home::before{display:none}
 .tag{border:0;padding:0;height:auto;display:block}
 /* FIG-11 (paper P-05): a phone variant is drawn for screens under 600 px, so it fits without sideways scroll */
 @media (max-width:599px){.fig.dual .fig-frame img{width:100%;min-width:0}}
+/* YGD-D-0117: the one master status table on /how-it-works/ has a heading row per product; the pointing sentence on other pages */
+.status-sec .tbl tr.grp th{padding-top:28px;font:500 12px/16px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);border-top:1px solid var(--line)}
+.status-point{margin-top:var(--space-5)}
+.home .wrap>.status-point{margin:var(--space-4) 0}
+/* round 2: the master table's product groups are native <details>; Ygdra Core open, the others collapsed */
+.status-grp{margin:var(--space-4) 0 0;border-top:1px solid var(--line)}
+.status-grp>summary{cursor:pointer;list-style:none;display:flex;align-items:baseline;justify-content:space-between;gap:16px;min-height:44px;padding:12px 0;font:500 12px/16px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
+.status-grp>summary::-webkit-details-marker{display:none}
+.status-grp>summary::after{content:"+";font:400 20px/16px var(--mono);color:var(--ink-2)}
+.status-grp[open]>summary::after{content:"−"}
+.status-grp>summary .n{margin-left:auto;color:var(--ink-2);text-transform:none;letter-spacing:0}
+.status-grp>summary:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+/* round 3 (R2-M-02): one primary action on the first screen */
+.cta-primary{margin:var(--space-4) 0 0}
+.btn-primary{display:inline-flex;align-items:center;min-height:48px;padding:12px 24px;background:var(--ink);color:var(--bg);font:600 16px/24px var(--sans);text-decoration:none;border:1px solid var(--ink)}
+.btn-primary:hover{background:transparent;color:var(--ink)}
+.btn-primary:focus-visible{outline:2px solid var(--focus);outline-offset:3px}

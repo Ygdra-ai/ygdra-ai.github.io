@@ -29,9 +29,10 @@
 <link rel="preload" href="/fonts/Archivo-400-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/InstrumentSerif-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/site-v20.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://ygdra.ai/#org", "name": "Ygdra", "url": "https://ygdra.ai/"}, {"@type": "Article", "headline": "The operating model in brief", "description": "How people and AI agents work together in the Ygdra operating model: one door for decisions, one record of who intended, who checked and who decided.", "datePublished": "2026-12-04", "dateModified": "2026-12-08", "inLanguage": "en", "mainEntityOfPage": "https://ygdra.ai/papers/operating-model/", "author": {"@id": "https://ygdra.ai/#org"}, "publisher": {"@id": "https://ygdra.ai/#org"}, "image": "https://ygdra.ai/img/share-v2-1200x627.png"}]}</script>
+<meta name="ygdra-release" content="Web v2.5">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://ygdra.ai/#org", "name": "Ygdra", "url": "https://ygdra.ai/"}, {"@type": "Article", "headline": "The operating model in brief", "description": "How people and AI agents work together in the Ygdra operating model: one door for decisions, one record of who intended, who checked and who decided.", "datePublished": "2026-12-04", "dateModified": "2026-12-10", "inLanguage": "en", "mainEntityOfPage": "https://ygdra.ai/papers/operating-model/", "author": {"@id": "https://ygdra.ai/#org"}, "publisher": {"@id": "https://ygdra.ai/#org"}, "image": "https://ygdra.ai/img/share-v2-1200x627.png"}]}</script>
 </head>
-<body class="fig-accent">
+<body>
 
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head"><div class="wrap">
@@ -46,98 +47,64 @@
 </div></header>
 <main id="main" class="doc"><div class="wrap">
   <header class="doc-head">
-    <p class="tb"><span>YGD · PAPER-03</span><span class="tb-title" aria-hidden="true">The operating model in brief</span><span>Web v2.4.3</span><span>2026-12-10</span></p>
+    <p class="tb"><span>YGD · PAPER-03</span><span class="tb-title" aria-hidden="true">The operating model in brief</span><span>2026-12-10</span></p>
     <h1 class="doc-title">The operating model in brief</h1>
     <p class="promise">For engineering and operations leaders whose teams already work with AI agents</p>
     <p class="standfirst">One record of who intended, who checked and who decided, for people and AI agents working together.</p>
   </header>
+  <section class="block" aria-label="What this paper argues"><p class="lede">When AI agents do much of the work, the hard parts are intent, checking and accountability. The Ygdra operating model is the set of rules, roles and one record by which people and AI agents work together.</p>
+  <p><a href="/papers/Ygdra_Operating_Model.pdf">Open the white paper (PDF) <span aria-hidden="true">→</span></a></p></section>
   <section class="sec" aria-labelledby="h-one">
     <div class="sec-meta"><span class="no">01</span></div>
     <div class="body">
       <h2 id="h-one">One door for decisions, one record</h2>
-      <p>Shown working on test data, by a named test: an act signed by the wrong key, or written from another role’s folder, is refused.</p>
-      <figure class="fig narrow" id="figure-1"><div class="fig-frame" tabindex="0" role="group" aria-label="Figure 1"><img src="/img/papers/opm-fig-01.svg" alt="Work items stay in your tracker. Decisions come through one door and land in one record." loading="lazy" decoding="async" width="420"></div>
-        <figcaption>Figure 1. Work items stay in your tracker; decisions come through one door and land in one record. <a class="fig-status" href="#status">Status of the parts</a></figcaption></figure>
+      <p>We propose that every decision a person or an agent takes is filed in one record as a signed act, an entry that says who did what and carries that actor’s signature.</p>
+      <p>We can show you this on synthetic data: an act signed by the wrong key, or filed outside the signer’s role, is refused.</p>
     </div>
   </section>
   <section class="sec" aria-labelledby="h-flow">
     <div class="sec-meta"><span class="no">02</span></div>
     <div class="body">
       <h2 id="h-flow">How work flows</h2>
-      <p>Every piece of work is designed to pass six stages, from intent to learn. A probe stops at the check with a verdict; a deliverable goes on to release.</p>
-      <figure class="fig narrow" id="figure-2"><div class="fig-frame" tabindex="0" role="group" aria-label="Figure 2"><img src="/img/papers/opm-fig-04.svg" alt="Six stages from intent to learn. A probe ends at the check with a verdict; a deliverable continues to release." loading="lazy" decoding="async" width="420"></div>
-        <figcaption>Figure 2. Work starts with a human-approved intent and ends with learning; a probe ends with a verdict, not a release. <a class="fig-status" href="#status">Status of the parts</a></figcaption></figure>
+      <p>Each piece of work is designed to have one person who answers for it and another actor who checks it.</p>
+      <p>Every piece of work is designed to pass six stages, from intent to learn. An exploratory task stops at the check with a verdict; a deliverable goes on to release.</p>
     </div>
   </section>
   <section class="sec" aria-labelledby="h-who">
     <div class="sec-meta"><span class="no">03</span></div>
     <div class="body">
       <h2 id="h-who">Who decides</h2>
-      <p>Shown working on test data, by a named test: decision cards reach the accountable person in one list that hides none. A card that declares itself an access grant, send, spend, delete or zone crossing never takes a default: it waits for an answer.</p>
-      <figure class="fig narrow" id="figure-3"><div class="fig-frame" tabindex="0" role="group" aria-label="Figure 3"><img src="/img/papers/opm-fig-05.svg" alt="Intent comes in words and is confirmed. Decisions come as cards with a default. Access, sends, spends, deletes and zone crossings never default to yes." loading="lazy" decoding="async" width="420"></div>
-        <figcaption>Figure 3. Intent comes in words and is confirmed; decisions come as cards with a default; access, sends, spends, deletes and zone crossings never default to yes. <a class="fig-status" href="#status">Status of the parts</a></figcaption></figure>
+      <p>Designed to have a person decide and agents prepare.</p>
+      <p>We can show you this on synthetic data: decision cards, short questions with a proposed answer and a deadline, reach the accountable person in one list that hides none. A card that declares itself an access grant, a send, a spend, a delete or a move of data between security zones never takes a default: it waits for an answer.</p>
     </div>
   </section>
   <section class="sec" aria-labelledby="h-record">
     <div class="sec-meta"><span class="no">04</span></div>
     <div class="body">
       <h2 id="h-record">The record you own</h2>
-      <p>Shown working on test data, by named tests: one program with no language model writes the record in git. Each event gets one receipt in a ledger where every receipt locks the one before, so a rewritten history stops the run.</p>
-      <figure class="fig narrow" id="figure-4"><div class="fig-frame" tabindex="0" role="group" aria-label="Figure 4"><img src="/img/papers/opm-fig-07.svg" alt="Every writer appends to its own file. One program with no model writes everything derived. History can only grow." loading="lazy" decoding="async" width="420"></div>
-        <figcaption>Figure 4. Every writer appends to its own file; one program with no model writes everything derived; history can only grow. <a class="fig-status" href="#status">Status of the parts</a></figcaption></figure>
+      <p>The record is yours, kept in git, the version-control system your developers already use.</p>
+      <p>We can show you this on synthetic data: one program with no language model writes the record. Each event gets one receipt, a fingerprint of the entry, in a ledger where every receipt locks the one before.</p>
+      <p>Designed so that the ledger is kept where its history cannot be rewritten, such as a protected branch.</p>
     </div>
   </section>
   <section class="sec" aria-labelledby="h-fit">
     <div class="sec-meta"><span class="no">05</span></div>
     <div class="body">
       <h2 id="h-fit">How it fits what you have</h2>
-      <p>The design is that your tracker keeps the work items, decisions come through one inbox, and nothing is written into a customer’s tracker in version 1. Ygdra is trialling this split in its own work.</p>
-      <figure class="fig narrow" id="figure-5"><div class="fig-frame" tabindex="0" role="group" aria-label="Figure 5"><img src="/img/papers/opm-fig-10.svg" alt="You keep your management system, team method, tracker, git and agent tools. The operating model adds the rules and the record between them." loading="lazy" decoding="async" width="420"></div>
-        <figcaption>Figure 5. You keep your management system, team method, tracker, git and agent tools; the operating model adds the rules and the record between them. <a class="fig-status" href="#status">Status of the parts</a></figcaption></figure>
-    </div>
-  </section>
-  <section class="sec" aria-labelledby="h-own">
-    <div class="sec-meta"><span class="no">06</span></div>
-    <div class="body">
-      <h2 id="h-own">What our own record shows</h2>
-      <p>In Ygdra’s own programme, items took a median of 1.7 hours from go to checked (n=8). The two longest waits, still open after 9 to 10 days (n=2, thin), were decisions that never became a card. That last reading is our inference.</p>
-      <figure class="fig narrow" id="figure-6"><div class="fig-frame" tabindex="0" role="group" aria-label="Figure 6"><img src="/img/papers/opm-fig-12.svg" alt="Four figures from Ygdra&#x27;s own record: 1.7 hours median from go to checked, 4.5 minutes, 25 to 27 hours on hold or in checks, and 9 to 10 days for the longest open waits." loading="lazy" decoding="async" width="420"></div>
-        <figcaption>Figure 6. In our own record, agents build in hours; items wait a day on holds and checks, and the longest waits, still open, are decisions that never became a card. <a class="fig-status" href="#status">Status of the parts</a></figcaption></figure>
-      <p class="next-line">n is the number of cases; thin means fewer than three. Figures as of 4 December 2026.</p>
+      <p>You keep your tracker, your team method and your agent tools.</p>
+      <p>Your tracker is designed to keep the work items, with nothing written into it in the first release; decisions are designed to come through one inbox.</p>
     </div>
   </section>
   <section class="sec" aria-labelledby="h-next">
-    <div class="sec-meta"><span class="no">07</span></div>
+    <div class="sec-meta"><span class="no">06</span></div>
     <div class="body">
       <h2 id="h-next">Next step</h2>
-      <p>Ask for the white paper (9 pages) or a mapping session on one stream of your work. The session installs nothing and promises no pilot. <a href="mailto:hello@ygdra.ai?subject=The%20operating%20model">hello@ygdra.ai</a></p>
-      <p class="next-line">Summary of the operating model white paper v1.2 · 4 December 2026 · reviewed twice by AI reviewers. Next: review by an outside reader.</p>
+      <p>Ask for a mapping session on one stream of your work. The session installs nothing and promises no pilot. <a href="mailto:hello@ygdra.ai?subject=The%20operating%20model">hello@ygdra.ai</a></p>
+      <p class="next-line">Summary of the operating model white paper. Evidence for each statement is available on request.</p>
     </div>
   </section>
-</div><section class="status-sec" id="status" aria-labelledby="h-status"><div class="wrap">
-<h2 id="h-status">Status of what this page shows</h2>
-<p class="status-note">The page describes the design as a whole. This table says, part by part, how far each one has come. Planned: designed and written down. Demonstrated: shown working, by a named test you can ask to see. <a href="/how-it-works/#ladder">How a claim moves up</a></p>
-<div class="tbl-wrap"><table class="tbl"><thead><tr><th scope="col">What</th><th scope="col">Where on this page</th><th scope="col">Status</th></tr></thead>
-<tbody>
-<tr><th scope="row">An act signed by the wrong key, or written from another role’s folder, is refused</th><td data-h="Where on this page"><a href="#h-one">One door for decisions, one record</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
-<tr><th scope="row">Every piece of work is designed to pass six stages, from intent to learn</th><td data-h="Where on this page"><a href="#h-flow">How work flows</a></td><td data-h="Status">Planned</td></tr>
-<tr><th scope="row">Decision cards reach the accountable person in one list that hides none</th><td data-h="Where on this page"><a href="#h-who">Who decides</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
-<tr><th scope="row">One program with no language model writes the record in git</th><td data-h="Where on this page"><a href="#h-record">The record you own</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
-<tr><th scope="row">The design is that your tracker keeps the work items, decisions come through one inbox, and nothing is written into a customer’s tracker in version 1</th><td data-h="Where on this page"><a href="#h-fit">How it fits what you have</a></td><td data-h="Status">Planned</td></tr>
-<tr><th scope="row">The list of open decision cards, and the record in git</th><td data-h="Where on this page"><a href="#figure-1">Figure 1</a></td><td data-h="Status">Demonstrated</td></tr>
-<tr><th scope="row">The chat pane</th><td data-h="Where on this page"><a href="#figure-1">Figure 1</a></td><td data-h="Status">Planned</td></tr>
-<tr><th scope="row">Item changes from your tracker into the record</th><td data-h="Where on this page"><a href="#figure-1">Figure 1</a></td><td data-h="Status">Planned</td></tr>
-<tr><th scope="row">The six stages, the probe verdict and the release</th><td data-h="Where on this page"><a href="#figure-2">Figure 2</a></td><td data-h="Status">Planned. Decided 3 December 2026, not yet in the record’s format</td></tr>
-<tr><th scope="row">Decision cards, answers, deadlines, and the five kinds that never default to yes</th><td data-h="Where on this page"><a href="#figure-3">Figure 3</a></td><td data-h="Status">Demonstrated</td></tr>
-<tr><th scope="row">Stating intent in words and confirming it; defaults on other cards; sampling records later</th><td data-h="Where on this page"><a href="#figure-3">Figure 3</a></td><td data-h="Status">Planned</td></tr>
-<tr><th scope="row">Event files, the record writer and the receipt ledger</th><td data-h="Where on this page"><a href="#figure-4">Figure 4</a></td><td data-h="Status">Demonstrated on synthetic events; not yet run on our own live records</td></tr>
-<tr><th scope="row">The proposer</th><td data-h="Where on this page"><a href="#figure-4">Figure 4</a></td><td data-h="Status">Planned</td></tr>
-<tr><th scope="row">The rules and the record in git</th><td data-h="Where on this page"><a href="#figure-5">Figure 5</a></td><td data-h="Status">Demonstrated</td></tr>
-<tr><th scope="row">Agents working as builders and checkers through your tools; item changes from your tracker</th><td data-h="Where on this page"><a href="#figure-5">Figure 5</a></td><td data-h="Status">Planned</td></tr>
-<tr><th scope="row">Four measurements</th><td data-h="Where on this page"><a href="#figure-6">Figure 6</a></td><td data-h="Status">Measured in Ygdra’s own record, 4 December 2026. Not a capability claim</td></tr>
-</tbody></table></div>
-</div></section>
-</main>
+<p class="next-line status-point">What we can demonstrate today and what is designed is listed at <a href="/how-it-works/#status">how it works</a>.</p>
+</div></main>
 <div class="ground" aria-hidden="true"></div>
 
 <footer class="site-foot"><div class="wrap">

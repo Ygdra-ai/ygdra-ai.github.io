@@ -1,6 +1,6 @@
 # Ygdra
 
-> Ygdra helps industrial engineering and manufacturing companies give their AI agents one official truth under the company’s own control, with its full history. The idea is called context sovereignty. Each page ends with a status table that says what is Planned (designed) or Demonstrated (can be shown on synthetic data).
+> Ygdra helps industrial engineering and manufacturing companies give their AI agents one official truth under the company’s own control, with its full history. The idea is called context sovereignty. One table, at https://ygdra.ai/how-it-works/#status, says part by part what is a Proposal, Planned (designed) or Demonstrated (can be shown on synthetic data).
 
 ## Pages
 

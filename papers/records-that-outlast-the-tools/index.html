@@ -29,7 +29,8 @@
 <link rel="preload" href="/fonts/Archivo-400-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/InstrumentSerif-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/site-v20.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://ygdra.ai/#org", "name": "Ygdra", "url": "https://ygdra.ai/"}, {"@type": "Article", "headline": "Records that outlast the tools", "description": "A design proposal: keep adapting to new AI models, agents and cryptography while every record of who intended, acted and decided stays complete, checkable and yours.", "datePublished": "2026-12-08", "dateModified": "2026-12-08", "inLanguage": "en", "mainEntityOfPage": "https://ygdra.ai/papers/records-that-outlast-the-tools/", "author": {"@id": "https://ygdra.ai/#org"}, "publisher": {"@id": "https://ygdra.ai/#org"}, "image": "https://ygdra.ai/img/share-v2-1200x627.png"}]}</script>
+<meta name="ygdra-release" content="Web v2.5">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://ygdra.ai/#org", "name": "Ygdra", "url": "https://ygdra.ai/"}, {"@type": "Article", "headline": "Records that outlast the tools", "description": "A design proposal: keep adapting to new AI models, agents and cryptography while every record of who intended, acted and decided stays complete, checkable and yours.", "datePublished": "2026-12-08", "dateModified": "2026-12-10", "inLanguage": "en", "mainEntityOfPage": "https://ygdra.ai/papers/records-that-outlast-the-tools/", "author": {"@id": "https://ygdra.ai/#org"}, "publisher": {"@id": "https://ygdra.ai/#org"}, "image": "https://ygdra.ai/img/share-v2-1200x627.png"}]}</script>
 </head>
 <body class="fig-accent">
 
@@ -46,7 +47,7 @@
 </div></header>
 <main id="main" class="doc"><div class="wrap">
   <header class="doc-head">
-    <p class="tb"><span>YGD · PAPER-01</span><span class="tb-title" aria-hidden="true">Records that outlast the tools</span><span>Web v2.4.3</span><span>2026-12-10</span></p>
+    <p class="tb"><span>YGD · PAPER-01</span><span class="tb-title" aria-hidden="true">Records that outlast the tools</span><span>2026-12-10</span></p>
     <h1 class="doc-title">Records that outlast the tools</h1>
     <p class="promise">A design proposal</p>
     <p class="standfirst">How a company can keep adapting to new AI models, agents and even new cryptography, and still hold every record of who intended, who acted and who decided, with its full history.</p>
@@ -55,7 +56,7 @@
     <ul>
       <li>The tools will change many times. The record of what your company knows and decided must stay readable and checkable through every change.</li>
       <li>That takes four things: history that only grows, a name on every act (person or agent), evidence that can be renewed when an algorithm is withdrawn, and a way to do the same across company borders.</li>
-      <li>Most of what follows is a design. The parts that are tested say so.</li>
+      <li>Most of what follows is a design. The parts we can show you on synthetic data say so.</li>
     </ul>
   </aside>
   <section class="sec" aria-labelledby="h-why">
@@ -71,9 +72,8 @@
     <div class="sec-meta"><span class="no">02</span></div>
     <div class="body">
       <h2 id="h-history">History that only grows</h2>
-      <p>We can demonstrate this on synthetic data: Ygdra Core keeps every data load, and a read names the load it was answered from. The same question about the same load returns the same answer, so an old decision can be checked against what was known at the time.</p>
-      <p>We can demonstrate this on synthetic data: every answer an agent receives is logged before it leaves, with a fingerprint, in a log that accepts inserts only.</p>
-      <p>Designed so that each record locks the one before it. A rewritten history is then detected, and processing stops.</p>
+      <p>We can show you this on synthetic data: Ygdra Core keeps every data load, and a read names the load it was answered from. The same question about the same load returns the same answer, so an old decision can be checked against what was known at the time; and every answer an agent receives is logged before it leaves, with a fingerprint, in a log that accepts inserts only.</p>
+      <p>Each record is designed to lock the one before it.</p>
     </div>
   </section>
   <section class="sec" aria-labelledby="h-who">
@@ -81,8 +81,7 @@
     <div class="body">
       <h2 id="h-who">Who acted: a person or an agent</h2>
       <p>As agents take on more work, “who did this” has two answers: the agent that produced the result, and the person who authorised it. A record that mixes them cannot be audited.</p>
-      <p>Designed so that each agent has its own key and signs what it produces, a person named by role signs the authorisation, and the record states both.</p>
-      <p>Designed around one linked chain per decision: the intent, the agent’s assessment, the decision, the person’s authorisation and the evidence of verification.</p>
+      <p>Each agent is designed to have its own key and sign what it produces, a person named by role to sign the authorisation, and the record to state both, in one linked chain per decision: the intent, the agent’s assessment, the decision, the person’s authorisation and the evidence of verification.</p>
     </div>
   </section>
   <section class="sec" aria-labelledby="h-crypto">
@@ -90,8 +89,7 @@
     <div class="body">
       <h2 id="h-crypto">Evidence that survives a change of algorithm</h2>
       <p>Records kept for decades will outlive the cryptography that protects them. On 5 December 2026 two AI developers reported that, while testing unreleased models, their researchers had found weaknesses in some of the cryptography that protects the internet. They said the post-quantum standards of NIST are not affected, and that they are bringing their own migration forward to the first half of 2027. <a class="ref" href="#s1">[1]</a></p>
-      <p>Designed so that each signature names its algorithm, and one record can carry a classical signature and a post-quantum signature (ML-DSA, FIPS 204) together. <a class="ref" href="#s2">[2]</a> The record format that carries both signatures is in Ygdra Core. Next: signing.</p>
-      <p>Designed so that old records are renewed before an algorithm is withdrawn: a trusted timestamp (RFC 3161) proves when a record existed, and a new signature is added over the old one, in the manner of evidence records (RFC 4998). <a class="ref" href="#s3">[3]</a> <a class="ref" href="#s4">[4]</a></p>
+      <p>Each signature is designed to name its algorithm, and one record to carry a classical signature and a post-quantum signature (ML-DSA, FIPS 204) together <a class="ref" href="#s2">[2]</a>, and old records are designed to be renewed before an algorithm is withdrawn: a trusted timestamp (RFC 3161) proves when a record existed, and a new signature is added over the old one, in the manner of evidence records (RFC 4998). <a class="ref" href="#s3">[3]</a> <a class="ref" href="#s4">[4]</a></p>
       <p>We do not call anything on this page quantum-safe. The design goal is narrower and checkable: when an algorithm has to go, the records stay verifiable and nothing is rewritten.</p>
     </div>
   </section>
@@ -100,12 +98,11 @@
     <div class="body">
       <h2 id="h-chain">Across company borders</h2>
       <p>A change at a customer rarely stops at one company. It sets off a wave through the prime contractor, its subcontractors and theirs. Each company must judge the effect on its own work and change its own records. The companies share neither an identity system nor their systems of record. The same happens inside one group whose companies run different CAD, PLM and ERP systems.</p>
-      <figure class="fig"><div class="fig-frame" tabindex="0" role="group" aria-label="Diagram, scrolls sideways on narrow screens"><img id="fig-chain" src="/img/papers/chain-wave-dark.svg" alt="A change at the customer becomes a wave through three tiers of companies; each step has a status that the chain can see. Text description below." loading="lazy" decoding="async" width="1152"></div>
-        <figcaption>One change at the customer becomes a wave; every step has a status the chain can see. <a class="fig-status" href="#status">Status of the parts</a></figcaption>
+      <figure class="fig"><div class="fig-frame" tabindex="0" role="group" aria-label="Figure 1, scrolls sideways on narrow screens"><img id="fig-chain" src="/img/papers/chain-wave-dark.svg" alt="A change at the customer becomes a wave through three tiers of companies; each step has a status that the chain can see. Text description below." loading="lazy" decoding="async" width="1152"></div>
+        <figcaption>Figure 1. One change at the customer becomes a wave; every step has a status the chain can see. <a class="fig-status" href="/how-it-works/#status">Status of the parts</a></figcaption>
         <p class="prose"><strong>Text description.</strong> A customer changes something. A change record travels from company to company along the contract links, cut to what each receiver needs. Each company records one signed status per step. A shared ledger holds a fingerprint, the wave’s id, the status word and the time, and never the content.</p></figure>
-      <p>Designed so that the change travels with its content, and the receiver’s people and agents can judge its effect. Every step has one signed status. The lead company sees what is open, where it is stuck and who holds it, and can ask, set a date, freeze or replace a wave.</p>
-      <p>Designed in two layers that are kept apart: one for the rules (members, keys, thresholds, translation tables) and one for the changes, each change naming the version of the rules it was judged under.</p>
-      <p>Designed without a shared identity system and without a common platform. The lead company keeps the list of members and their keys. The shared ledger can take four forms; a blockchain is one of them.</p>
+      <p>Designed so that the change travels with its content, and the receiver’s people and agents can judge its effect. Designed so that every step has one signed status, and the lead company sees what is open, where it is stuck and who holds it, and can ask, set a date, freeze or replace a wave. The rules (members, keys, thresholds, translation tables) and the changes are designed to be kept in two layers, each change naming the version of the rules it was judged under.</p>
+      <p>The design needs no shared identity system and no common platform: the lead company keeps the list of members and their keys. The shared ledger can take four forms: receipts the two parties exchange, a log the lead company publishes and independent witnesses countersign, a blockchain run by the members, or anchoring in a public blockchain.</p>
       <p><a href="/papers/">Teaser and full paper: proof without a shared directory <span aria-hidden="true">→</span></a></p>
     </div>
   </section>
@@ -130,29 +127,10 @@
       <li id="s3"><span class="no">3</span><span>IETF, RFC 3161, Internet X.509 Public Key Infrastructure Time-Stamp Protocol. <a href="https://www.rfc-editor.org/rfc/rfc3161">rfc-editor.org</a></span></li>
       <li id="s4"><span class="no">4</span><span>IETF, RFC 4998, Evidence Record Syntax. <a href="https://www.rfc-editor.org/rfc/rfc4998">rfc-editor.org</a></span></li>
     </ol>
-    <p class="next-line">Design proposal · version 1.0 · 8 December 2026 · reviewed by AI reviewers. Next: review by an outside reader. Provided for evaluation; no licence or other right is granted by this page.</p>
+    <p class="next-line">Design proposal · 8 December 2026. Evidence for each statement is available on request. Provided for evaluation; no licence or other right is granted by this page.</p>
   </section>
-</div><section class="status-sec" id="status" aria-labelledby="h-status"><div class="wrap">
-<h2 id="h-status">Status of what this page shows</h2>
-<p class="status-note">The page describes the design as a whole. This table says, part by part, how far each one has come. Planned: designed and written down. Demonstrated: shown working, by a named test you can ask to see. <a href="/how-it-works/#ladder">How a claim moves up</a></p>
-<div class="tbl-wrap"><table class="tbl"><thead><tr><th scope="col">What</th><th scope="col">Where on this page</th><th scope="col">Status</th></tr></thead>
-<tbody>
-<tr><th scope="row">Ygdra Core keeps every data load, and a read names the load it was answered from</th><td data-h="Where on this page"><a href="#h-history">History that only grows</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
-<tr><th scope="row">Every answer an agent receives is logged before it leaves, with a fingerprint, in a log that accepts inserts only</th><td data-h="Where on this page"><a href="#h-history">History that only grows</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
-<tr><th scope="row">Each record locks the one before it</th><td data-h="Where on this page"><a href="#h-history">History that only grows</a></td><td data-h="Status">Planned</td></tr>
-<tr><th scope="row">Each agent has its own key and signs what it produces, a person named by role signs the authorisation, and the record states both</th><td data-h="Where on this page"><a href="#h-who">Who acted: a person or an agent</a></td><td data-h="Status">Planned</td></tr>
-<tr><th scope="row">One linked chain per decision: the intent, the agent’s assessment, the decision, the person’s authorisation and the evidence of verification</th><td data-h="Where on this page"><a href="#h-who">Who acted: a person or an agent</a></td><td data-h="Status">Planned</td></tr>
-<tr><th scope="row">Each signature names its algorithm, and one record can carry a classical signature and a post-quantum signature (ML-DSA, FIPS 204) together</th><td data-h="Where on this page"><a href="#h-crypto">Evidence that survives a change of algorithm</a></td><td data-h="Status">Planned</td></tr>
-<tr><th scope="row">Old records are renewed before an algorithm is withdrawn: a trusted timestamp (RFC 3161) proves when a record existed, and a new signature is added over the old one, in the manner of evidence records (RFC 4998)</th><td data-h="Where on this page"><a href="#h-crypto">Evidence that survives a change of algorithm</a></td><td data-h="Status">Planned</td></tr>
-<tr><th scope="row">The change travels with its content, and the receiver’s people and agents can judge its effect</th><td data-h="Where on this page"><a href="#fig-chain">Across company borders</a></td><td data-h="Status">Planned</td></tr>
-<tr><th scope="row">Two layers that are kept apart: one for the rules (members, keys, thresholds, translation tables) and one for the changes, each change naming the version of the rules it was judged under</th><td data-h="Where on this page"><a href="#fig-chain">Across company borders</a></td><td data-h="Status">Planned</td></tr>
-<tr><th scope="row">No shared identity system and no common platform</th><td data-h="Where on this page"><a href="#fig-chain">Across company borders</a></td><td data-h="Status">Planned</td></tr>
-<tr><th scope="row">One change record per link of the chain, travelling with its content</th><td data-h="Where on this page"><a href="#fig-chain">The figure</a></td><td data-h="Status">Planned. A design proposal</td></tr>
-<tr><th scope="row">One signed status per step, visible to the whole chain</th><td data-h="Where on this page"><a href="#fig-chain">The figure</a></td><td data-h="Status">Planned. A design proposal</td></tr>
-<tr><th scope="row">The witness ledger: a hash, the wave, the status word and the time, with no content</th><td data-h="Where on this page"><a href="#fig-chain">The figure</a></td><td data-h="Status">Planned. A design proposal</td></tr>
-</tbody></table></div>
-</div></section>
-</main>
+<p class="next-line status-point">What we can demonstrate today and what is designed is listed at <a href="/how-it-works/#status">how it works</a>.</p>
+</div></main>
 <div class="ground" aria-hidden="true"></div>
 
 <footer class="site-foot"><div class="wrap">

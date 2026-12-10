@@ -29,6 +29,7 @@
 <link rel="preload" href="/fonts/Archivo-400-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/InstrumentSerif-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/site-v20.css">
+<meta name="ygdra-release" content="Web v2.5">
 </head>
 <body class="fig-accent">
 
@@ -45,21 +46,20 @@
 </div></header>
 <main id="main" class="doc"><div class="wrap">
   <header class="doc-head">
-    <p class="tb"><span>YGD · SYSTEM-01</span><span class="tb-title" aria-hidden="true">How Ygdra Core works</span><span>Web v2.4.3</span><span>2026-12-10</span></p>
+    <p class="tb"><span>YGD · SYSTEM-01</span><span class="tb-title" aria-hidden="true">How Ygdra Core works</span><span>2026-12-10</span></p>
     <h1 class="doc-title">How Ygdra Core works</h1>
-    <p class="standfirst">Context, building blocks, one call, trust boundaries, deployment. In that order, each with a text description.</p>
+    <p class="standfirst">From your systems to one agent call: the parts, the boundaries, where it runs and how a person signs off.</p>
   </header>
   <section class="sec" aria-labelledby="h-context">
     <div class="sec-meta"><span class="no">01</span></div>
     <div class="body">
       <h2 id="h-context">Context: Ygdra Core among your systems</h2>
       <figure class="fig" id="fig-01">
-        <p class="fig-id">FIG-01 · System context</p>
-        <div class="fig-frame" tabindex="0" role="group" aria-label="FIG-01 diagram, scrolls sideways on narrow screens"><img src="/img/diagrams/fig-01-context-dark.svg" alt="System context. Text description below." loading="lazy" decoding="async" width="1152"></div>
-        <figcaption>Ygdra Core sits beside your systems. Agents reach it through one read-only door. <a class="fig-status" href="#status">Status of the parts</a></figcaption>
+        <div class="fig-frame" tabindex="0" role="group" aria-label="Figure 1, scrolls sideways on narrow screens"><img src="/img/diagrams/fig-01-context-dark.svg" alt="System context. Text description below." loading="lazy" decoding="async" width="1152"></div>
+        <figcaption>Figure 1. Ygdra Core sits beside your systems. Agents reach it through one read-only door. <a class="fig-status" href="#status">Status of the parts</a></figcaption>
         <p class="prose"><strong>Text description.</strong> A context diagram with Ygdra Core, one customer installation, in the centre. On the left, your source systems send read-only SQL snapshots, your capture pipeline sends capture sets with a manifest, and your directory signs people in. Above, a data owner declares contracts and purposes, a steward runs loads and registers agents, and an auditor reads the call log. On the right, Ygdra Core answers your agent host over MCP, read-only, and an engineer asks the agent host questions. The agent host sends prompts to a model provider of your choice; that hop lies outside Ygdra Core. Diagnostics without data values go to your log workspace.</p>
       </figure>
-      <p>We can demonstrate this on synthetic data: the path from capture set to answer. Designed: sign-in through your directory, and the hosting options in <a href="#h-deploy">deployment</a> below.</p>
+      <p>We can show you this on synthetic data: the path from capture set to answer. Designed to sign people in through your directory; the hosting options are in <a href="#h-deploy">deployment</a> below.</p>
       <p><a href="/papers/explore-freely-govern-at-the-data/">Paper: explore freely, govern at the data <span aria-hidden="true">→</span></a></p>
     </div>
   </section>
@@ -68,13 +68,12 @@
     <div class="body">
       <h2 id="h-blocks">Building blocks inside one customer installation</h2>
       <figure class="fig" id="fig-02">
-        <p class="fig-id">FIG-02 · Inside one customer installation</p>
-        <div class="fig-frame" tabindex="0" role="group" aria-label="FIG-02 diagram, scrolls sideways on narrow screens"><img src="/img/diagrams/fig-02-containers-dark.svg" alt="Inside one customer installation. Text description below." loading="lazy" decoding="async" width="1152"></div>
-        <figcaption>One customer installation: what is inside, what is outside, and six places where data crosses. <a class="fig-status" href="#status">Status of the parts</a></figcaption>
+        <div class="fig-frame" tabindex="0" role="group" aria-label="Figure 2, scrolls sideways on narrow screens"><img src="/img/diagrams/fig-02-containers-dark.svg" alt="Inside one customer installation. Text description below." loading="lazy" decoding="async" width="1152"></div>
+        <figcaption>Figure 2. One customer installation: what is inside, what is outside, and six places where data crosses. <a class="fig-status" href="#status">Status of the parts</a></figcaption>
         <p class="prose"><strong>Text description.</strong> A container diagram of one customer installation inside a trust boundary. Contract and registry files generate the loader, the read API and the door; the registry admits agents. The loader loads capture sets into an insert-only history store and keeps a second copy. The history store feeds the read API and the read-only door. The door writes one row to an insert-only call log before it answers. A guarded write path changes the history store only for acts filed by people. A secret store hands over secrets by reference. Six numbered crossings include the hop from agent host to model provider, outside the installation.</p>
       </figure>
-      <p>One contract generates every surface. We can demonstrate this on synthetic data: the tool list matches the views in the contract, and no surface exists without one. Agents connect through the Model Context Protocol (MCP), the open standard for linking models to tools and data. The door is read-only and runs as a local process beside the agent.</p>
-            <p class="next-line">Next: a remote MCP transport, and the same purpose check and log for the read API.</p>
+      <p>One contract generates every surface. We can show you this on synthetic data: the tool list matches the views in the contract, and no surface exists without one. Agents connect through the Model Context Protocol (MCP), the open standard for linking models to tools and data. The door is read-only and runs as a local process beside the agent.</p>
+            <p>Designed to add a remote MCP transport, and the same purpose check and log for the read API.</p>
     </div>
   </section>
   <section class="sec" aria-labelledby="h-call">
@@ -82,16 +81,15 @@
     <div class="body">
       <h2 id="h-call">One call, end to end</h2>
       <figure class="fig" id="fig-04">
-        <p class="fig-id">FIG-04 · One call, its log row and its replay</p>
-        <div class="fig-frame" tabindex="0" role="group" aria-label="FIG-04 diagram, scrolls sideways on narrow screens"><img src="/img/diagrams/fig-04-audit-trail-dark.svg" alt="One call, its log row and its replay. Text description below." loading="lazy" decoding="async" width="1152"></div>
-        <figcaption>Every answer is logged before it leaves, and a later replay checks it against the same data load. <a class="fig-status" href="#status">Status of the parts</a></figcaption>
-        <p class="prose"><strong>Text description.</strong> A sequence diagram of one agent call, its log row and a replay. The agent host starts the door with an agent id and token; the door checks the registry. After listing tools, the host calls a read tool and the door checks tool, role, purpose and arguments. If refused, it writes a refusal row and returns an error with nothing read. If allowed, it reads at a committed load, hashes the answer and inserts the log row before answering; if that write fails, no answer is sent. Planned: a command that replays the call against the same load and compares the answer hash.</p>
+        <div class="fig-frame" tabindex="0" role="group" aria-label="Figure 3, scrolls sideways on narrow screens"><img src="/img/diagrams/fig-04-audit-trail-dark.svg" alt="One call, its log row and its replay. Text description below." loading="lazy" decoding="async" width="1152"></div>
+        <figcaption>Figure 3. Every answer is logged before it leaves, and a later replay checks it against the same data load. <a class="fig-status" href="#status">Status of the parts</a></figcaption>
+        <p class="prose"><strong>Text description.</strong> A sequence diagram of one agent call, its log row and a replay. The agent host starts the door with an agent id and token; the door checks the registry. After listing tools, the host calls a read tool and the door checks tool, role, purpose and arguments. If refused, it writes a refusal row and returns an error with nothing read. If allowed, it reads at a committed load, hashes the answer and inserts the log row before answering; if that write fails, no answer is sent. A command is designed to replay the call against the same load and compare the answer hash.</p>
       </figure>
       <ol class="steps">
-        <li><span class="no">1</span><div><h3>Start</h3><p>We can demonstrate this on synthetic data: a caller that is not in the registry, or has been removed, does not start.</p></div></li>
-        <li><span class="no">2</span><div><h3>List tools</h3><p>We can demonstrate this on synthetic data: the tool list comes from the contract and is narrowed by the caller’s purposes.</p></div></li>
-        <li><span class="no">3</span><div><h3>Call</h3><p>We can demonstrate this on synthetic data: a call without its purpose is refused before any read, and the refusal is logged.</p></div></li>
-        <li><span class="no">4</span><div><h3>Answer</h3><p>We can demonstrate this on synthetic data: the log row is written first. The answer carries its load id and, per column, how many values are known and unknown.</p></div></li>
+        <li><span class="no">1</span><div><h3>Start</h3><p>We can show you this on synthetic data: a caller that is not in the registry, or has been removed, does not start.</p></div></li>
+        <li><span class="no">2</span><div><h3>List tools</h3><p>The tool list comes from the contract and is narrowed by the caller’s purposes.</p></div></li>
+        <li><span class="no">3</span><div><h3>Call</h3><p>A call without its purpose is refused before any read, and the refusal is logged.</p></div></li>
+        <li><span class="no">4</span><div><h3>Answer</h3><p>The log row is written first. The answer carries its load id and, per column, how many values are known and unknown.</p></div></li>
       </ol>
     </div>
   </section>
@@ -100,19 +98,18 @@
     <div class="body">
       <h2 id="h-flow">Data flow and trust boundaries</h2>
       <figure class="fig" id="fig-03">
-        <p class="fig-id">FIG-03 · The governed path, with trust boundaries</p>
-        <div class="fig-frame" tabindex="0" role="group" aria-label="FIG-03 diagram, scrolls sideways on narrow screens"><img src="/img/diagrams/fig-03-governed-path-dark.svg" alt="The governed path, with trust boundaries. Text description below." loading="lazy" decoding="async" width="1152"></div>
-        <figcaption>From source system to agent: each step, each store and each place data crosses a boundary. <a class="fig-status" href="#status">Status of the parts</a></figcaption>
+        <div class="fig-frame" tabindex="0" role="group" aria-label="Figure 4, scrolls sideways on narrow screens"><img src="/img/diagrams/fig-03-governed-path-dark.svg" alt="The governed path, with trust boundaries. Text description below." loading="lazy" decoding="async" width="1152"></div>
+        <figcaption>Figure 4. From source system to agent: each step, each store and each place data crosses a boundary. <a class="fig-status" href="#status">Status of the parts</a></figcaption>
         <p class="prose"><strong>Text description.</strong> A data-flow diagram of the governed path from source system to agent, with trust boundaries as dash-dot frames. Capture feeds a check-load-verify step that refuses any mismatch; the insert-only history store never rewrites; an as-of read serves committed loads only. The as-of read feeds the read-only door and the read API. The door writes one row per answer, with its hash, to the call log and returns the answer to your agent host; the read API returns pages to your program. The agent host sends answer rows to a model provider, outside Ygdra Core. The auditor reads the call log by query; one auditor view is planned.</p>
       </figure>
-            <div class="tbl-wrap"><table class="tbl"><caption>Six boundaries, each with its own controls</caption><thead><tr><th scope="col">Boundary</th><th scope="col">What crosses</th><th scope="col">What governs it</th><th scope="col">Label</th></tr></thead>
+            <div class="tbl-wrap"><table class="tbl"><caption>Six boundaries, each with its own controls</caption><thead><tr><th scope="col">Boundary</th><th scope="col">What crosses</th><th scope="col">What governs it</th></tr></thead>
         <tbody>
-          <tr><th scope="row">1 Sources to loader</th><td data-h="What crosses">Capture sets, read-only SQL snapshots</td><td data-h="What governs it">Integrity checks; each set refused on any mismatch</td><td data-h="Label"><span class="ev ev-demonstrated">Demonstrated</span></td></tr>
-          <tr><th scope="row">2 Programs to read API</th><td data-h="What crosses">Signed-in GET requests</td><td data-h="What governs it">GET only and a role check. Planned: sign-in at your ingress</td><td data-h="Label"><span class="ev ev-demonstrated">Demonstrated</span></td></tr>
-          <tr><th scope="row">3 Agent host to door</th><td data-h="What crosses">Tool calls and answers</td><td data-h="What governs it">Hashed token, registry, tools per role, log before answer</td><td data-h="Label"><span class="ev ev-demonstrated">Demonstrated</span></td></tr>
-          <tr><th scope="row">4 Agent host to model provider</th><td data-h="What crosses">Prompts that contain answer rows</td><td data-h="What governs it">Your agent platform and your terms with the provider</td><td data-h="Label"><span class="ev ev-planned">Planned</span></td></tr>
-          <tr><th scope="row">5 People to the write path</th><td data-h="What crosses">Acts filed by people</td><td data-h="What governs it">Eight guards and a ledger of refusals</td><td data-h="Label"><span class="ev ev-demonstrated">Demonstrated</span></td></tr>
-          <tr><th scope="row">6 Build to installation</th><td data-h="What crosses">Deployment templates</td><td data-h="What governs it">Templates checked against policy before any change</td><td data-h="Label"><span class="ev ev-planned">Planned</span></td></tr>
+          <tr><th scope="row">1 Sources to loader</th><td data-h="What crosses">Capture sets, read-only SQL snapshots</td><td data-h="What governs it">Integrity checks; each set refused on any mismatch</td></tr>
+          <tr><th scope="row">2 Programs to read API</th><td data-h="What crosses">GET requests</td><td data-h="What governs it">GET only and a role check; designed to sign people in at your ingress</td></tr>
+          <tr><th scope="row">3 Agent host to door</th><td data-h="What crosses">Tool calls and answers</td><td data-h="What governs it">Hashed token, registry, tools per role, log before answer</td></tr>
+          <tr><th scope="row">4 Agent host to model provider</th><td data-h="What crosses">Prompts that contain answer rows</td><td data-h="What governs it">Your agent platform and your terms with the provider</td></tr>
+          <tr><th scope="row">5 People to the write path</th><td data-h="What crosses">Acts filed by people</td><td data-h="What governs it">Eight guards and a ledger of refusals</td></tr>
+          <tr><th scope="row">6 Build to installation</th><td data-h="What crosses">Deployment templates</td><td data-h="What governs it">Templates checked against policy before any change</td></tr>
         </tbody></table></div>
     </div>
   </section>
@@ -120,7 +117,7 @@
     <div class="sec-meta"><span class="no">05</span></div>
     <div class="body">
       <h2 id="h-deploy">Deployment: where it runs</h2>
-      <p>Designed for three options: in your cloud account from a template your team reviews; hosted by Ygdra, one deployment per customer; or on one machine for a demonstration. The templates render and pass policy checks when run offline; applying them to a customer’s cloud account is the step that comes next. Encryption follows your database and cloud settings. Whichever option you choose, the design is that the record can be exported in open formats to storage you control.</p>
+      <p>Designed for three options: in your cloud account from a template your team reviews; hosted by Ygdra, one deployment per customer; or on one machine for a demonstration. Encryption follows your database and cloud settings. Whichever option you choose, the design is that the record can be exported in open formats to storage you control.</p>
     </div>
   </section>
   <section class="sec" aria-labelledby="h-chain">
@@ -128,32 +125,32 @@
     <div class="body">
       <h2 id="h-chain">The contract chain</h2>
       <figure class="fig" id="fig-05">
-        <p class="fig-id">FIG-05 · Contract lifecycle and sign-off</p>
-        <div class="fig-frame" tabindex="0" role="group" aria-label="FIG-05 diagram, scrolls sideways on narrow screens"><img src="/img/diagrams/fig-05-signoff-dark.svg" alt="Contract lifecycle and sign-off. Text description below." loading="lazy" decoding="async" width="1152"></div>
-        <figcaption>A data owner signs before any real data enters, and nothing switches on by default. <a class="fig-status" href="#status">Status of the parts</a></figcaption>
+        <div class="fig-frame" tabindex="0" role="group" aria-label="Figure 5, scrolls sideways on narrow screens"><img src="/img/diagrams/fig-05-signoff-dark.svg" alt="Contract lifecycle and sign-off. Text description below." loading="lazy" decoding="async" width="1152"></div>
+        <figcaption>Figure 5. A data owner signs before any real data enters, and nothing switches on by default. <a class="fig-status" href="#status">Status of the parts</a></figcaption>
         <p class="prose"><strong>Text description.</strong> A swimlane diagram, of how a data contract is signed and switched on, across six roles. The requester states one question and one purpose; a gate asks whether to draft, default no. The developer drafts on synthetic data and runs checks. The data owner reads the contract sheet; the data-protection role checks personal-data views. Then a person, the data owner, signs the version, consumers, purposes and review date; real data enters only here. The platform owner writes the registry entry and tests refused cases. The steward reviews monthly; any change returns to the reading step. At the end the data owner retires the purposes.</p>
       </figure>
-      <p>Designed so that a data-owner role signs what agents may read, and a contract change lapses the sign-off. Today the sheet is signed by hand, and the contract changes through a reviewed change in version control. Next: one command that replays a logged call and reports match or differs.</p>
+      <p>Designed to record the data owner’s sign-off on what agents may read in Ygdra Core, and to lapse it when the contract changes. In the first release the data owner signs the contract sheet by hand, and any change to a contract goes through a reviewed change in version control. Designed to replay a logged call with one command and report a match or a difference.</p>
     </div>
   </section>
   <section class="sec" aria-labelledby="h-workframe">
     <div class="sec-meta"><span class="no">07</span></div>
     <div class="body">
       <h2 id="h-workframe">Ygdra Workframe: the delivery method as a kit</h2>
-      <p>Designed so that a partner can deliver the same way we do. Ygdra Workframe packages the method: working roles, decision cards with defaults, templates, gates and review checks. Authority goes to a named role on evidence, with a scope, a review date and a condition for taking it back. That is old quality practice, applied to people and agents alike. Every document carries a status label, a source for each claim and a sign-off block.</p>
-      <p>Designed so that work runs in six stages: <span class="stages">intent → specify → build → verify → release → learn</span>. A done-when line is written before build. The checker is never the maker. A person signs any write to a system of record. After release, a weekly evidence review feeds what was learned back into the next intent.</p>
-      <p><a href="/notes/quality-systems-govern-agents/">Note N-01: a quality system already knows how to govern agents <span aria-hidden="true">→</span></a></p>
+      <p>Designed to let a partner deliver the same way we do. Ygdra Workframe packages the method: working roles, decision cards with defaults, templates, gates and review checks. Authority goes to a named role on evidence, with a scope, a review date and a condition for taking it back. That is old quality practice, applied to people and agents alike. Every document carries a status label, a source for each claim and a sign-off block.</p>
+      <p>Designed to run work in six stages: <span class="stages">intent → specify → build → verify → release → learn</span>. A done-when line is written before build. The checker is never the maker. A person signs any write to a system of record. After release, a weekly evidence review feeds what was learned back into the next intent.</p>
+      <p><a href="/notes/quality-systems-govern-agents/">Note: a quality system already knows how to govern agents <span aria-hidden="true">→</span></a></p>
     </div>
   </section>
 <section class="sec" id="ladder" aria-labelledby="ladder-h">
     <div class="sec-meta"><span class="no">08</span></div>
     <div class="body">
       <h2 id="ladder-h">The evidence ladder</h2>
-      <p>Each page that makes a claim about the software ends with a status table. A claim moves up a rung only when a record exists.</p>
-      <div class="tbl-wrap"><table class="tbl"><caption>The evidence ladder: a claim moves up one rung only when its record exists</caption><thead><tr><th scope="col">Label</th><th scope="col">What it means</th><th scope="col">How the claim is worded</th></tr></thead>
+      <p>The table at the end of this page lists every part of Ygdra’s products at its level. A claim moves up a rung only when a record exists.</p>
+      <div class="tbl-wrap"><table class="tbl"><caption>The evidence ladder: a claim moves up one rung only when its record exists</caption><thead><tr><th scope="col">Level</th><th scope="col">What it means</th><th scope="col">How the claim is worded</th></tr></thead>
         <tbody>
-          <tr><th scope="row"><span class="ev ev-planned">Planned</span></th><td data-h="What it means">Designed and written down.</td><td data-h="How the claim is worded">“Designed to …” or “Next: …”</td></tr>
-          <tr><th scope="row"><span class="ev ev-demonstrated">Demonstrated</span></th><td data-h="What it means">Shown working on synthetic data, by a named test.</td><td data-h="How the claim is worded">“We can demonstrate this on synthetic data: …”</td></tr>
+          <tr><th scope="row">Proposal</th><td data-h="What it means">A design we propose, written down.</td><td data-h="How the claim is worded">“We propose …” or “Designed so that …”</td></tr>
+          <tr><th scope="row">Planned</th><td data-h="What it means">Designed and written down.</td><td data-h="How the claim is worded">“Designed to …”</td></tr>
+          <tr><th scope="row">Demonstrated</th><td data-h="What it means">Shown working on synthetic data, by a named test; or shown in Ygdra Core’s code.</td><td data-h="How the claim is worded">“We can show you this on synthetic data: …”, or “We can show you this in the code: …”</td></tr>
           <tr><th scope="row">Tested</th><td data-h="What it means">Tested against attacking agents, with the test log.</td><td data-h="How the claim is worded">Reserved until its record exists.</td></tr>
           <tr><th scope="row">Pilot</th><td data-h="What it means">Running at a manufacturer, under a signed gate record.</td><td data-h="How the claim is worded">Reserved until its record exists.</td></tr>
           <tr><th scope="row">In use</th><td data-h="What it means">In daily use at a customer who agrees to say so.</td><td data-h="How the claim is worded">Reserved until its record exists.</td></tr>
@@ -161,32 +158,111 @@
     </div>
   </section>
 </div><section class="status-sec" id="status" aria-labelledby="h-status"><div class="wrap">
-<h2 id="h-status">Status of what this page shows</h2>
-<p class="status-note">The page describes the design as a whole. This table says, part by part, how far each one has come. Planned: designed and written down. Demonstrated: shown working, by a named test you can ask to see. <a href="/how-it-works/#ladder">How a claim moves up</a></p>
-<div class="tbl-wrap"><table class="tbl"><thead><tr><th scope="col">What</th><th scope="col">Where on this page</th><th scope="col">Status</th></tr></thead>
+<h2 id="h-status">Status of the parts</h2>
+<p class="status-note">One table for the whole site: what we can demonstrate today and what is designed, part by part. Proposal: a design we propose. Planned: designed and written down. Demonstrated on synthetic data: shown working by a named test, which you can ask to see. Demonstrated: shown in Ygdra Core’s code, and the row says what the code shows. Evidence for each statement is available on request. <a href="#ladder">How a claim moves up</a></p>
+<details class="status-grp" open><summary>Ygdra Core <span class="n">24 parts</span></summary>
+<div class="tbl-wrap"><table class="tbl master"><thead><tr><th scope="col">What</th><th scope="col">Where shown</th><th scope="col">Status</th></tr></thead>
 <tbody>
-<tr><th scope="row">The path from capture set to answer</th><td data-h="Where on this page"><a href="#fig-01">Context: Ygdra Core among your systems</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
-<tr><th scope="row">Sign-in through your directory</th><td data-h="Where on this page"><a href="#fig-01">Context: Ygdra Core among your systems</a></td><td data-h="Status">Planned</td></tr>
-<tr><th scope="row">The tool list matches the views in the contract, and no surface exists without one</th><td data-h="Where on this page"><a href="#fig-02">Building blocks inside one customer installation</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
-<tr><th scope="row">A caller that is not in the registry, or has been removed, does not start</th><td data-h="Where on this page"><a href="#fig-04">Start</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
-<tr><th scope="row">The tool list comes from the contract and is narrowed by the caller’s purposes</th><td data-h="Where on this page"><a href="#fig-04">List tools</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
-<tr><th scope="row">A call without its purpose is refused before any read, and the refusal is logged</th><td data-h="Where on this page"><a href="#fig-04">Call</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
-<tr><th scope="row">The log row is written first</th><td data-h="Where on this page"><a href="#fig-04">Answer</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
-<tr><th scope="row">Three options: in your cloud account from a template your team reviews; hosted by Ygdra, one deployment per customer; or on one machine for a demonstration</th><td data-h="Where on this page"><a href="#h-deploy">Deployment: where it runs</a></td><td data-h="Status">Planned</td></tr>
-<tr><th scope="row">A data-owner role signs what agents may read, and a contract change lapses the sign-off</th><td data-h="Where on this page"><a href="#fig-05">The contract chain</a></td><td data-h="Status">Planned</td></tr>
-<tr><th scope="row">One command that replays a logged call and reports match or differs</th><td data-h="Where on this page"><a href="#fig-05">The contract chain</a></td><td data-h="Status">Planned</td></tr>
-<tr><th scope="row">A partner can deliver the same way we do</th><td data-h="Where on this page"><a href="#h-workframe">Ygdra Workframe: the delivery method as a kit</a></td><td data-h="Status">Planned</td></tr>
-<tr><th scope="row">Work runs in six stages: intent → specify → build → verify → release → learn</th><td data-h="Where on this page"><a href="#h-workframe">Ygdra Workframe: the delivery method as a kit</a></td><td data-h="Status">Planned</td></tr>
-<tr><th scope="row">System context: Ygdra Core among your systems</th><td data-h="Where on this page"><a href="#fig-01">FIG-01</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
-<tr><th scope="row">One installation: capture, history store, the door, the call log</th><td data-h="Where on this page"><a href="#fig-02">FIG-02</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
-<tr><th scope="row">A call-log row for the read API</th><td data-h="Where on this page"><a href="#fig-02">FIG-02</a></td><td data-h="Status">Planned</td></tr>
-<tr><th scope="row">Sign-in at your ingress, through your directory</th><td data-h="Where on this page"><a href="#fig-02">FIG-02</a></td><td data-h="Status">Planned</td></tr>
-<tr><th scope="row">The governed path from source system to agent</th><td data-h="Where on this page"><a href="#fig-03">FIG-03</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
-<tr><th scope="row">One auditor view of the call log</th><td data-h="Where on this page"><a href="#fig-03">FIG-03</a></td><td data-h="Status">Planned</td></tr>
-<tr><th scope="row">One call and its log row, written before the answer leaves</th><td data-h="Where on this page"><a href="#fig-04">FIG-04</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
-<tr><th scope="row">Replay of a logged call, with a match or a difference reported</th><td data-h="Where on this page"><a href="#fig-04">FIG-04</a></td><td data-h="Status">Planned</td></tr>
-<tr><th scope="row">The contract lifecycle and sign-off, from question to retirement. Today the sheet is signed by hand, and the contract changes through a reviewed change in version control</th><td data-h="Where on this page"><a href="#fig-05">FIG-05</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">The path from capture set to answer, through one governed, read-only door</th><td data-h="Where shown"><a href="/how-it-works/#h-context">How it works · Context</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
+<tr><th scope="row">Each delivery of source data is checked against its manifest and refused on any mismatch</th><td data-h="Where shown"><a href="/#h-record">Home · The record</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
+<tr><th scope="row">Every data load is kept, with its history; each read names the load it answers from, and the same question on the same load returns the same data</th><td data-h="Where shown"><a href="/papers/records-that-outlast-the-tools/#h-history">Records that outlast the tools · History</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
+<tr><th scope="row">One contract generates every surface: the tool list matches the views in the contract, and no surface exists without one</th><td data-h="Where shown"><a href="/how-it-works/#h-blocks">How it works · Building blocks</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
+<tr><th scope="row">Every call is checked: an agent must be registered (its token is stored hashed), sees only the tools for its role and purposes, and a call without its purpose is refused and logged; an agent removed from the registry does not start</th><td data-h="Where shown"><a href="/how-it-works/#h-call">How it works · One call</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
+<tr><th scope="row">One log row per answer, with a fingerprint, written before the answer leaves, in a log that accepts inserts only</th><td data-h="Where shown"><a href="/how-it-works/#h-call">How it works · One call</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
+<tr><th scope="row">Each answer carries its load id and, per column, how many values are known and unknown</th><td data-h="Where shown"><a href="/how-it-works/#h-call">How it works · One call</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
+<tr><th scope="row">Agents cannot change the record: the door has no write tool and no tool that takes SQL, a tool name that is not a read tool is refused as unknown, and the door refuses to start if its database login can write</th><td data-h="Where shown"><a href="/questions/#write-delete">Questions · Can an agent change our data?</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
+<tr><th scope="row">Changes reach the record only as acts that a person files through a guarded write path: eight guards, and a ledger of refusals</th><td data-h="Where shown"><a href="/how-it-works/#h-flow">How it works · Data flow and trust boundaries</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
+<tr><th scope="row">A second copy of every capture set</th><td data-h="Where shown"><a href="/how-it-works/#h-blocks">How it works · Building blocks</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
+<tr><th scope="row">No model inside: a search of Ygdra Core’s code and dependencies finds no model client</th><td data-h="Where shown"><a href="/#h-adapt">Home · Adapt</a></td><td data-h="Status">Demonstrated</td></tr>
+<tr><th scope="row">People sign in through your directory</th><td data-h="Where shown"><a href="/how-it-works/#h-context">How it works · Context</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">The same purpose check and log for the read API</th><td data-h="Where shown"><a href="/how-it-works/#h-blocks">How it works · Building blocks</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">A remote connection to the door, in place of a local process beside the agent</th><td data-h="Where shown"><a href="/how-it-works/#h-blocks">How it works · Building blocks</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">One view of the call log for auditors</th><td data-h="Where shown"><a href="/how-it-works/#h-flow">How it works · Data flow and trust boundaries</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">Replay of a logged call, with a match or a difference reported</th><td data-h="Where shown"><a href="/how-it-works/#h-chain">How it works · The contract chain</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">The data owner’s sign-off on what agents may read is recorded in Ygdra Core, and a contract change lapses it</th><td data-h="Where shown"><a href="/how-it-works/#h-chain">How it works · The contract chain</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">The door’s database login reaches the served views alone</th><td data-h="Where shown"><a href="/questions/#write-delete">Questions · Can an agent change our data?</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">Three hosting options: in your cloud account from a template your team reviews; hosted by Ygdra, one deployment per customer; on one machine for a demonstration</th><td data-h="Where shown"><a href="/how-it-works/#h-deploy">How it works · Deployment</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">Deployment templates checked against policy before any change</th><td data-h="Where shown"><a href="/how-it-works/#h-flow">How it works · Data flow and trust boundaries</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">Open formats in storage you control: with every agent and app switched off, what was written down stays readable by any person and any model</th><td data-h="Where shown"><a href="/#h-adapt">Home · Adapt</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">Sits beside your PLM, ERP and ECAD systems, not inside them and not in their place</th><td data-h="Where shown"><a href="/questions/#replace">Questions · Do we have to replace our PLM or ERP?</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">The record is not tied to any model or agent</th><td data-h="Where shown"><a href="/questions/#ai-changes">Questions · AI changes every month</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">No measure is keyed on a person, and no result is shown for a group under five</th><td data-h="Where shown"><a href="/questions/#monitor">Questions · Will this monitor our staff?</a></td><td data-h="Status">Planned</td></tr>
 </tbody></table></div>
+</details>
+<details class="status-grp"><summary>Ygdra Workframe and the operating model <span class="n">21 parts</span></summary>
+<div class="tbl-wrap"><table class="tbl master"><thead><tr><th scope="col">What</th><th scope="col">Where shown</th><th scope="col">Status</th></tr></thead>
+<tbody>
+<tr><th scope="row">An act signed by the wrong key, or filed outside the signer’s role, is refused</th><td data-h="Where shown"><a href="/papers/operating-model/#h-one">The operating model · One door for decisions</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
+<tr><th scope="row">Decisions reach the accountable person as cards in one list that hides none; access grants, sends, spends, deletes and moves of data between security zones never default to yes</th><td data-h="Where shown"><a href="/papers/operating-model/#h-who">The operating model · Who decides</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
+<tr><th scope="row">A program with no language model writes the record (Workframe record); each entry gets a receipt that locks the one before</th><td data-h="Where shown"><a href="/papers/operating-model/#h-record">The operating model · The record you own</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
+<tr><th scope="row">An item moves through five states, from backlog to done, each mapped to one of five fixed categories</th><td data-h="Where shown"><a href="/papers/operating-model/#h-flow">The operating model · How work flows</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
+<tr><th scope="row">The ledger is kept where its history cannot be rewritten, such as a protected branch</th><td data-h="Where shown"><a href="/papers/operating-model/#h-record">The operating model · The record you own</a></td><td data-h="Status">Proposal</td></tr>
+<tr><th scope="row">Every decision, grant, sign-off and move of data between security zones is signed with a key, and an unsigned act is refused</th><td data-h="Where shown"><a href="/papers/operating-model/#h-one">The operating model · One door for decisions</a></td><td data-h="Status">Proposal</td></tr>
+<tr><th scope="row">A person answers for every release</th><td data-h="Where shown"><a href="/#h-oversight">Home · Oversight</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">The one who checks is never the one who made</th><td data-h="Where shown"><a href="/#h-oversight">Home · Oversight</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">Work passes six stages from intent to learn; an exploratory task ends with a verdict, a deliverable goes on to release</th><td data-h="Where shown"><a href="/papers/operating-model/#h-flow">The operating model · How work flows</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">A person states intent in words in a conversation view, and confirms it</th><td data-h="Where shown"><a href="/papers/operating-model/#h-who">The operating model · Who decides</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">Other decision cards take a default answer by a deadline; records are sampled for checks later</th><td data-h="Where shown"><a href="/papers/operating-model/#h-who">The operating model · Who decides</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">Entries that agents propose are kept apart until the record writer files them</th><td data-h="Where shown"><a href="/papers/operating-model/#h-record">The operating model · The record you own</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">Your tracker keeps the work items and sends item changes into the record; nothing is written into your tracker in the first release</th><td data-h="Where shown"><a href="/papers/operating-model/#h-fit">The operating model · How it fits</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">Agents work as builders and checkers through your tools</th><td data-h="Where shown"><a href="/papers/operating-model/#h-fit">The operating model · How it fits</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">A partner can deliver the same way we do, with Ygdra Workframe</th><td data-h="Where shown"><a href="/how-it-works/#h-workframe">How it works · Ygdra Workframe</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">Five core roles say who does what: an accountable person, a builder, a checker, an auditor and an operator</th><td data-h="Where shown"><a href="/papers/Ygdra_Operating_Model.pdf">The operating model white paper (PDF)</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">Each item carries an intent, a specification and a context, with a line that says when it is done</th><td data-h="Where shown"><a href="/papers/Ygdra_Operating_Model.pdf">The operating model white paper (PDF)</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">Open cards are never capped and are grouped as Pressing, Soon and Can wait</th><td data-h="Where shown"><a href="/papers/Ygdra_Operating_Model.pdf">The operating model white paper (PDF)</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">High-tier work adds the accountable person’s sign-off; in a customer’s zone it always needs a second person</th><td data-h="Where shown"><a href="/papers/Ygdra_Operating_Model.pdf">The operating model white paper (PDF)</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">Where a team has one person, an independent agent session checks low- and medium-tier work</th><td data-h="Where shown"><a href="/papers/Ygdra_Operating_Model.pdf">The operating model white paper (PDF)</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">A pilot of the model in parallel has a signed charter (scope, measure, end date) and a gate record</th><td data-h="Where shown"><a href="/papers/Ygdra_Operating_Model.pdf">The operating model white paper (PDF)</a></td><td data-h="Status">Proposal</td></tr>
+</tbody></table></div>
+</details>
+<details class="status-grp"><summary>The governed AI pilot programme (pilot workspace in Ygdra Workframe) <span class="n">27 parts</span></summary>
+<div class="tbl-wrap"><table class="tbl master"><thead><tr><th scope="col">What</th><th scope="col">Where shown</th><th scope="col">Status</th></tr></thead>
+<tbody>
+<tr><th scope="row">The pilot workspace (rung 0), end to end: a table description, invented rows, the check and the exit to a sealed request package</th><td data-h="Where shown"><a href="/papers/#p-04">Papers · The governed AI pilot programme</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
+<tr><th scope="row">The data generator refuses a table description that breaks its rules</th><td data-h="Where shown"><a href="/papers/#p-04">Papers · The governed AI pilot programme</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
+<tr><th scope="row">The request tool prints a short approval line with the package hash</th><td data-h="Where shown"><a href="/papers/#p-04">Papers · The governed AI pilot programme</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
+<tr><th scope="row">Data comes only from table descriptions; the check reports an unknown file in the data folder, and spreadsheet and database files anywhere in the workspace</th><td data-h="Where shown"><a href="/papers/#p-04">Papers · The governed AI pilot programme</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
+<tr><th scope="row">The check reports connection strings, passwords, secrets on a command line, and a host that is not local when a scheme, a key or a command stands before it</th><td data-h="Where shown"><a href="/papers/#p-04">Papers · The governed AI pilot programme</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
+<tr><th scope="row">The exit refuses a file from the data folder, a file from outside the workspace, and any run with open findings</th><td data-h="Where shown"><a href="/papers/#p-04">Papers · The governed AI pilot programme</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
+<tr><th scope="row">Each package carries a list of file fingerprints and a sealed brief; they show an accidental change and are not tamper-evident</th><td data-h="Where shown"><a href="/papers/#p-04">Papers · The governed AI pilot programme</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
+<tr><th scope="row">The workspace agent may file acts of the lowest class; the check fails on a higher class</th><td data-h="Where shown"><a href="/papers/#p-04">Papers · The governed AI pilot programme</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
+<tr><th scope="row">Only listed skills in the workspace folder; adding one is reviewed</th><td data-h="Where shown"><a href="/papers/#p-04">Papers · The governed AI pilot programme</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
+<tr><th scope="row">A roles file that gives an agent a write credential to a system in daily use is reported</th><td data-h="Where shown"><a href="/papers/#p-04">Papers · The governed AI pilot programme</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
+<tr><th scope="row">An example settings file for the assistant: no bypass of permission checks, deny rules, no tool servers by default</th><td data-h="Where shown"><a href="/papers/#p-04">Papers · The governed AI pilot programme</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
+<tr><th scope="row">The generator keeps a ledger of what it generated</th><td data-h="Where shown"><a href="/papers/#p-04">Papers · The governed AI pilot programme</a></td><td data-h="Status">Demonstrated on synthetic data</td></tr>
+<tr><th scope="row">The data owner approves each description of a company table</th><td data-h="Where shown"><a href="/papers/#p-04">Papers · The governed AI pilot programme</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">A container with outgoing network closed by default</th><td data-h="Where shown"><a href="/papers/#p-04">Papers · The governed AI pilot programme</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">The assistant is instructed to report and propose only</th><td data-h="Where shown"><a href="/papers/#p-04">Papers · The governed AI pilot programme</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">Agents hold no write credential to systems in daily use</th><td data-h="Where shown"><a href="/papers/#p-04">Papers · The governed AI pilot programme</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">A registry entry for the workspace agent: owner role, purposes, a grant with a review date</th><td data-h="Where shown"><a href="/papers/#p-04">Papers · The governed AI pilot programme</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">One supported way out: a result leaves as a proposal and the architecture owner decides</th><td data-h="Where shown"><a href="/papers/#p-04">Papers · The governed AI pilot programme</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">A gate before daily use: gate record, evidence pack, named owner</th><td data-h="Where shown"><a href="/papers/#p-04">Papers · The governed AI pilot programme</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">Roles, not names, by rule: the poster and contact in a brief are named by role</th><td data-h="Where shown"><a href="/papers/#p-04">Papers · The governed AI pilot programme</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">Three further rungs above the pilot workspace, up to daily use; each move up needs a person’s act</th><td data-h="Where shown"><a href="/papers/#p-04">Papers · The governed AI pilot programme</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">An account checklist that lists what an administrator sets on the AI vendor’s business plans: single sign-on, retention, connectors, skills</th><td data-h="Where shown"><a href="/papers/#p-04">Papers · The governed AI pilot programme</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">A route to bring in work done in personal AI accounts: it deletes nothing, reaches into nobody’s account and sends nothing without the person’s yes</th><td data-h="Where shown"><a href="/papers/#p-04">Papers · The governed AI pilot programme</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">An exit that refuses files the check could not read</th><td data-h="Where shown"><a href="/papers/#p-04">Papers · The governed AI pilot programme</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">The exit runs inside the container as well</th><td data-h="Where shown"><a href="/papers/#p-04">Papers · The governed AI pilot programme</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">A test of the workspace against attacking agents</th><td data-h="Where shown"><a href="/papers/#p-04">Papers · The governed AI pilot programme</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">A signed package, so that a deliberate change is shown too</th><td data-h="Where shown"><a href="/papers/#p-04">Papers · The governed AI pilot programme</a></td><td data-h="Status">Proposal</td></tr>
+</tbody></table></div>
+</details>
+<details class="status-grp"><summary>Proposals on records and contracting chains <span class="n">10 parts</span></summary>
+<div class="tbl-wrap"><table class="tbl master"><thead><tr><th scope="col">What</th><th scope="col">Where shown</th><th scope="col">Status</th></tr></thead>
+<tbody>
+<tr><th scope="row">Each record locks the one before it (Ygdra Core record)</th><td data-h="Where shown"><a href="/papers/records-that-outlast-the-tools/#h-history">Records that outlast the tools · History</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">Each agent has its own key and signs what it produces; a person named by role signs the authorisation</th><td data-h="Where shown"><a href="/papers/records-that-outlast-the-tools/#h-who">Records that outlast the tools · Who acted</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">One linked chain per decision: intent, the agent’s assessment, the decision, the authorisation, the evidence of verification</th><td data-h="Where shown"><a href="/papers/records-that-outlast-the-tools/#h-who">Records that outlast the tools · Who acted</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">Each signature names its algorithm; one record can carry a classical and a post-quantum signature (ML-DSA, FIPS 204)</th><td data-h="Where shown"><a href="/papers/records-that-outlast-the-tools/#h-crypto">Records that outlast the tools · Change of algorithm</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">Old records are renewed before an algorithm is withdrawn (RFC 3161 timestamp, RFC 4998 evidence records)</th><td data-h="Where shown"><a href="/papers/records-that-outlast-the-tools/#h-crypto">Records that outlast the tools · Change of algorithm</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">A change travels across a contracting chain with its content, one change record per link</th><td data-h="Where shown"><a href="/papers/records-that-outlast-the-tools/#h-chain">Records that outlast the tools · Across company borders</a></td><td data-h="Status">Proposal</td></tr>
+<tr><th scope="row">One signed status per step, visible to the whole chain</th><td data-h="Where shown"><a href="/papers/records-that-outlast-the-tools/#fig-chain">Records that outlast the tools · Figure 1</a></td><td data-h="Status">Proposal</td></tr>
+<tr><th scope="row">A shared ledger holds a fingerprint, the change, the status word and the time of each step, never the content</th><td data-h="Where shown"><a href="/papers/records-that-outlast-the-tools/#fig-chain">Records that outlast the tools · Figure 1</a></td><td data-h="Status">Proposal</td></tr>
+<tr><th scope="row">Rules and changes kept in two layers; each change names the rules version it was judged under</th><td data-h="Where shown"><a href="/papers/records-that-outlast-the-tools/#h-chain">Records that outlast the tools · Across company borders</a></td><td data-h="Status">Planned</td></tr>
+<tr><th scope="row">Works across companies without a shared identity system or a common platform</th><td data-h="Where shown"><a href="/papers/records-that-outlast-the-tools/#h-chain">Records that outlast the tools · Across company borders</a></td><td data-h="Status">Planned</td></tr>
+</tbody></table></div>
+</details>
+<p class="more"><a href="/contact/">See the path from capture set to logged answer in 30 minutes. Ask for the demonstration <span aria-hidden="true">→</span></a></p>
 </div></section>
 </main>
 <div class="ground" aria-hidden="true"></div>

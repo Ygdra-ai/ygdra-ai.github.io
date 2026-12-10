@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="ygd dark" viewBox="0 0 1152 1022" width="1152" height="1022" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" class="ygd dark" viewBox="0 0 1152 982" width="1152" height="982" role="img" aria-labelledby="t d">
 <title id="t">Inside one customer installation</title>
 <desc id="d">A container diagram of one customer installation inside a trust boundary. Contract and registry files generate the loader, the read API and the door; the registry admits agents. The loader loads capture sets into an insert-only history store and keeps a second copy. The history store feeds the read API and the read-only door. The door writes one row to an insert-only call log before it answers. A guarded write path changes the history store only for acts filed by people. A secret store hands over secrets by reference. Six numbered crossings include the hop from agent host to model provider, outside the installation.</desc>
 <style>.ygd{--bg:#eeebe3;--ink:#15140f;--ink2:#5c5a53;--edge:#15140f;--panel:#e5e2db;--acc:#ff5a1f;--accink:#b8390a;--ok:#656e54;--warn:#9e4e2a;--ash:#6e6c64}
@@ -31,11 +31,8 @@
 .ygd .halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
 .ygd .acct{fill:var(--accink)}
 </style>
-<rect class="bg" x="0" y="0" width="1152" height="1022"/>
-<path class="rule" d="M0,0.5 L1152,0.5 M0,32.5 L1152,32.5"/>
-<text class="m12i" x="24" y="21">FIG-02 · Inside one customer installation</text>
-<text class="m12" x="1128" y="21" text-anchor="end">v1 · 2026-12-02</text>
-<text class="m12i" x="24" y="52">C4 LEVEL 2 · SIX NUMBERED TRUST BOUNDARIES</text>
+<rect class="bg" x="0" y="0" width="1152" height="982"/>
+<g transform="translate(0,-40)">
 <rect class="bnd" x="188" y="96" width="680" height="584"/>
 <rect class="bg" x="198" y="87" width="210" height="18"/>
 <text class="m12" x="204" y="100">One customer installation</text>
@@ -122,5 +119,5 @@
 <rect class="bnd" x="375" y="952" width="36" height="12"/>
 <text class="s12i" x="419" y="962">Trust boundary</text>
 <text class="s12i" x="543.6" y="962">Orange dot: the door</text>
-<text class="s12" x="1128" y="1004" text-anchor="end">Labels as of 2 December 2026.</text>
+</g>
 </svg>
