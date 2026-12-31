@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="ygd light" viewBox="0 0 420 628" width="420" height="628" role="img" aria-labelledby="t-opm-act-phone d-opm-act-phone">
 <title id="t-opm-act-phone">The path of one act</title>
 <desc id="d-opm-act-phone">A flow diagram of one act. A signed act, saying who did what, from which role, signed with a key, goes to the record writer, one program with no language model. If the key and the role agree, the act is filed in the record with its receipt; if either does not, it is refused and nothing is filed. Receipts form a chain in which each locks the one before.</desc>
-<style>.ygd{--bg:#eeebe3;--ink:#15140f;--ink2:#5c5a53;--edge:#15140f;--panel:#e5e2db;--acc:#ff5a1f;--accink:#b8390a;--ok:#656e54;--warn:#9e4e2a;--ash:#6e6c64}
-@media (prefers-color-scheme:dark){.ygd:not(.light){--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}}
-.ygd.dark{--bg:#15140f;--ink:#eeebe3;--ink2:#a19f9a;--edge:#a19f9a;--panel:#1e3a44;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#6e6c64}
+<style>.ygd{--bg:#fafbfd;--ink:#181e2a;--ink2:#434955;--edge:#181e2a;--panel:#e4eaf1;--acc:#ff5a1f;--accink:#b8390a;--ok:#656e54;--warn:#9e4e2a;--ash:#69707c}
+@media (prefers-color-scheme:dark){.ygd:not(.light){--bg:#181e2a;--ink:#fafbfd;--ink2:#adb4bf;--edge:#adb4bf;--panel:#1e2532;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#69707c}}
+.ygd.dark{--bg:#181e2a;--ink:#fafbfd;--ink2:#adb4bf;--edge:#adb4bf;--panel:#1e2532;--acc:#ff5a1f;--accink:#ff5a1f;--ok:#93a07a;--warn:#c5957f;--ash:#69707c}
 .ygd .bg{fill:var(--bg)}
 .ygd .panel{fill:var(--panel);stroke:var(--edge);stroke-width:1}
 .ygd .plain{fill:var(--bg);stroke:var(--edge);stroke-width:1}
@@ -26,8 +26,8 @@
 .ygd .s13{font-size:13px;font-weight:400}
 .ygd .s12{font-size:12px;font-weight:400;fill:var(--ink2)}
 .ygd .s12i{font-size:12px;font-weight:400}
-.ygd .m12{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;fill:var(--ink2)}
-.ygd .m12i{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+.ygd .m12{font-family:Archivo, 'Helvetica Neue', Arial, sans-serif;font-size:13px;font-weight:500;fill:var(--ink2)}
+.ygd .m12i{font-family:Archivo, 'Helvetica Neue', Arial, sans-serif;font-size:13px;font-weight:500}
 .ygd .halo{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
 .ygd .acct{fill:var(--accink)}
 .ygd .base{fill:var(--panel);stroke:var(--ink);stroke-width:2}

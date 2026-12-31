@@ -1,25 +1,33 @@
 # Ygdra
 
-> Ygdra helps industrial engineering and manufacturing companies give their AI agents one official truth under the company’s own control, with its full history. The idea is called context sovereignty. One table, at https://ygdra.ai/how-it-works/#status, says part by part what is a Proposal, Planned (designed) or Demonstrated (can be shown on synthetic data).
+> Ygdra is software, being built so that industrial companies govern how AI agents read and use their engineering data, and keep a record of what the AI read, what it could not find, and who decided. One table, at https://ygdra.ai/how-it-works/#status, says where each part stands, from Defined (1) to In production (6). The highest level today is Tested on invented data and test systems (4).
 
 ## Pages
 
-- [https://ygdra.ai/](https://ygdra.ai/): Home: what Ygdra is, in one screen
-- [https://ygdra.ai/how-it-works/](https://ygdra.ai/how-it-works/): How Ygdra Core works: the governed read-only door for AI agents, with diagrams and the evidence ladder
-- [https://ygdra.ai/papers/](https://ygdra.ai/papers/): All papers and notes
-- [https://ygdra.ai/notes/](https://ygdra.ai/notes/): All notes
-- [https://ygdra.ai/papers/explore-freely-govern-at-the-data/](https://ygdra.ai/papers/explore-freely-govern-at-the-data/): Paper: why control at the tool fails for AI agents, and how control at the data gives people freedom to explore
-- [https://ygdra.ai/papers/records-that-outlast-the-tools/](https://ygdra.ai/papers/records-that-outlast-the-tools/): Design proposal: records that stay complete and checkable through changes of AI tools and of cryptography
-- [https://ygdra.ai/papers/operating-model/](https://ygdra.ai/papers/operating-model/): How people and AI agents work together: one door for decisions, one record
-- [https://ygdra.ai/notes/two-questions-after-a-week-of-ai-news/](https://ygdra.ai/notes/two-questions-after-a-week-of-ai-news/): Note of 8 December 2026 on AI and encryption, and on agents that leave their task
-- [https://ygdra.ai/notes/quality-systems-govern-agents/](https://ygdra.ai/notes/quality-systems-govern-agents/): Note: quality-system rules that fit AI agents
-- [https://ygdra.ai/questions/](https://ygdra.ai/questions/): Questions and answers on agents, data, hosting, exit and licences
-- [https://ygdra.ai/licensing/](https://ygdra.ai/licensing/): Licences: Apache License 2.0 and Business Source License 1.1
-- [https://ygdra.ai/context-sovereignty/](https://ygdra.ai/context-sovereignty/): The idea of context sovereignty, with its four-question test
-- [https://ygdra.ai/levels/](https://ygdra.ai/levels/): Three competitive advantage levels of AI
-- [https://ygdra.ai/glossary/](https://ygdra.ai/glossary/): Terms
-- [https://ygdra.ai/about/](https://ygdra.ai/about/): About Ygdra
-- [https://ygdra.ai/contact/](https://ygdra.ai/contact/): Contact
+- [Ygdra · AI agents on your engineering data, under your control](https://ygdra.ai/): The AI suggested it. Who decided? Ygdra is being built to keep the record: what the AI read, what it could not find, and who decided.
+- [The right bike, the wrong part · Ygdra](https://ygdra.ai/example/): A race mechanic orders a spare part by the bike’s number. The bike was changed after it was built. An invented story in nine scenes: what five AI agents read, and who decided.
+- [One machine, one changed motor · Ygdra](https://ygdra.ai/machine/): A customer's machine stopped. The cable on order was for a motor that was no longer in it. What the AI agent found, what it could not find, and who decided.
+- [How it works · Ygdra](https://ygdra.ai/how-it-works/): Your systems keep their work. Agents read through one door. Your people decide what each agent may do. And where each part stands.
+- [Papers · Ygdra](https://ygdra.ai/papers/): Papers and notes on AI agents, engineering records and who decides. One sentence on each.
+- [Explore freely, govern at the data · Ygdra](https://ygdra.ai/papers/explore-freely-govern-at-the-data/): How a company lets people try new AI agents and still knows what read what: put the control at the data, not at the tool.
+- [Records that outlast the tools: AI, audit trails, post-quantum](https://ygdra.ai/papers/records-that-outlast-the-tools/): A design proposal: keep adapting to new AI models, agents and cryptography while every record of who intended, acted and decided stays complete, checkable and yours.
+- [The operating model for people and AI agents, in brief · Ygdra](https://ygdra.ai/papers/operating-model/): How people and AI agents work together in the Ygdra operating model: one place for decisions, one record of who intended, who checked and who decided.
+- [A quality system already knows how to govern agents · Ygdra](https://ygdra.ai/notes/quality-systems-govern-agents/): Authority earned on evidence and withdrawn on failure is old quality practice: switching rules in acceptance sampling, and certifying-staff authorisation in aircraft maintenance. The same rules fit AI agents.
+- [Two AI stories in one week, two questions for industry · Ygdra](https://ygdra.ai/notes/two-questions-after-a-week-of-ai-news/): This week’s news on AI and encryption, and on an agent that left its task, leaves two questions for every industrial company.
+- [For researchers · Ygdra](https://ygdra.ai/researchers/): Where do the sources meet? Three approaches compared, and a comparison we propose on invented data.
+- [About Ygdra](https://ygdra.ai/about/): Why Ygdra exists, what the founder believes, and how to reach us.
+- [Licensing · Ygdra](https://ygdra.ai/licensing/): Which licence each part of Ygdra software carries, in place or chosen, how contributions are to come in, and what our agreements are to be based on.
+- [Context sovereignty · Ygdra](https://ygdra.ai/context-sovereignty/): Your understanding stays yours: what it means that a company owns the understanding its AI agents work from, with four questions to ask any vendor.
+- [Competitive advantage levels of AI · Ygdra](https://ygdra.ai/levels/): A company can use AI at three levels. Only the third, AI on what only you know, puts a company ahead.
+- [Ygdra · Context sovereignty](https://ygdra.ai/fi/): Ainoa tekoälyetu, jota kilpailija ei voi ostaa, on oma ymmärryksenne tuotteistanne ja työstänne.
+- [Tietoa · Ygdra](https://ygdra.ai/fi/tietoa/): Ygdra on perustajavetoinen ja toimii Helsingissä. Ygdran on perustanut Juha Lamminkari. Yhteys hello@ygdra.ai.
+
+## Papers as PDF
+
+- https://ygdra.ai/papers/Ygdra_Governed_AI_Pilot_Programme.pdf
+- https://ygdra.ai/papers/Ygdra_One_change_many_companies.pdf
+- https://ygdra.ai/papers/Ygdra_One_change_many_companies_in_brief.pdf
+- https://ygdra.ai/papers/Ygdra_Operating_Model.pdf
 
 ## Contact
 
