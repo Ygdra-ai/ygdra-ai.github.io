@@ -19,7 +19,8 @@
 - [Licensing · Ygdra](https://ygdra.ai/licensing/): Which licence each part of Ygdra software carries, in place or chosen, how contributions are to come in, and what our agreements are to be based on.
 - [Context sovereignty · Ygdra](https://ygdra.ai/context-sovereignty/): Your understanding stays yours: what it means that a company owns the understanding its AI agents work from, with four questions to ask any vendor.
 - [Competitive advantage levels of AI · Ygdra](https://ygdra.ai/levels/): A company can use AI at three levels. Only the third, AI on what only you know, puts a company ahead.
-- [Ygdra · Context sovereignty](https://ygdra.ai/fi/): Ainoa tekoälyetu, jota kilpailija ei voi ostaa, on oma ymmärryksenne tuotteistanne ja työstänne.
+- [Ygdra · Tekoälyagentit suunnittelutietonne äärellä, teidän hallinnassanne](https://ygdra.ai/fi/): Tekoäly ehdotti. Kuka päätti? Ygdraa rakennetaan pitämään kirjaa siitä, mitä tekoäly luki, mitä se ei löytänyt ja kuka päätti.
+- [Oikea pyörä, väärä osa · Ygdra](https://ygdra.ai/fi/example/): Kisamekaanikko tilaa varaosan pyörän numerolla. Pyörää muutettiin sen jälkeen, kun se rakennettiin. Keksitty tarina yhdeksässä kohtauksessa: mitä viisi tekoälyagenttia luki ja kuka päätti.
 - [Tietoa · Ygdra](https://ygdra.ai/fi/tietoa/): Ygdra on perustajavetoinen ja toimii Helsingissä. Ygdran on perustanut Juha Lamminkari. Yhteys hello@ygdra.ai.
 
 ## Papers as PDF
